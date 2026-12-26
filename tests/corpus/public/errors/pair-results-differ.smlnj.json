@@ -1,0 +1,40 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 26,
+      "headline": "right-hand-side of clause does not agree with function result type [tycon mismatch]",
+      "text": "right-hand-side of clause does not agree with function result type [tycon mismatch]\n  expression:  'Z[INT] * bool\n  result type:  'Z[INT] * string\n  in declaration: lookup = (fn 0 => (0,\"zero\")  | n => (n,n > 0))"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 6,
+      "column": 14,
+      "endLine": 6,
+      "endColumn": 48,
+      "headline": "types of if branches do not agree [tycon mismatch]",
+      "text": "types of if branches do not agree [tycon mismatch]\n  then branch: 'Z[INT] * bool\n  else branch: 'Z[INT] * string\n  in expression: if b then (1,true) else (1,\"no\")"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 138,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

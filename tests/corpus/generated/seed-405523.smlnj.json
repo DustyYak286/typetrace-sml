@@ -1,0 +1,34 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 51,
+      "endLine": 5,
+      "endColumn": 97,
+      "headline": "types of rules do not agree [overload - bad instantiation]",
+      "text": "types of rules do not agree [overload - bad instantiation]\n  earlier rule(s): bool -> real * real\n  this rule: bool -> real * 'Z[INT]\n  in rule: _ => (2.5,7)"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 20,
+      "endLine": 5,
+      "endColumn": 98,
+      "headline": "case object and rules do not agree [overload - bad instantiation]",
+      "text": "case object and rules do not agree [overload - bad instantiation]\n  rule domain: string * real\n  object: string * 'Z[INT]\n  in expression: (case (\"hi\",0)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of (z3,z4) => (case false                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of true => (z4,z4)   | _ => (2.5,7)))"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

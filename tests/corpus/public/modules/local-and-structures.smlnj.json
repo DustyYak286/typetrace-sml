@@ -1,0 +1,66 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "m",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 2,
+      "name": "v",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 5,
+      "name": "ver",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Stats : sig\n  val mean : real list -> real\n  val variance : real list -> real\nend"
+      ]
+    },
+    {
+      "offset": 382,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 418,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 458,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Util : sig\n  val version : int\n  exception Invalid of string\n  val check : bool -> string -> unit\nend"
+      ]
+    },
+    {
+      "offset": 591,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 623,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

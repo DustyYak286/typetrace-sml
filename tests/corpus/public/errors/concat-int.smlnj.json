@@ -1,0 +1,81 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "labelFixed",
+      "type": "int -> string",
+      "normalized": "int -> string"
+    },
+    {
+      "chunk": 2,
+      "name": "tag",
+      "type": "string -> string",
+      "normalized": "string -> string"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 23,
+      "endLine": 3,
+      "endColumn": 34,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: string * string\n  operand:         string * int\n  in expression: \"item \" ^ n"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 7,
+      "column": 5,
+      "endLine": 7,
+      "endColumn": 14,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: string\n  operand:         'Z[INT]\n  in expression: tag 3"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 9,
+      "column": 5,
+      "endLine": 9,
+      "endColumn": 28,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: string * string\n  operand:         string * 'Z[INT]\n  in expression: \"total: \" ^ 3"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 118,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 163,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 188,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 215,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

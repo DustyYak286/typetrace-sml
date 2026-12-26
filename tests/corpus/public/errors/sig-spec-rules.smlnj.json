@@ -1,0 +1,497 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 6,
+      "name": "eqOnly",
+      "type": "''a -> ''a",
+      "normalized": "''a -> ''a"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 9,
+      "column": 5,
+      "endLine": 9,
+      "endColumn": 40,
+      "headline": "operator and operand do not agree [equality type required]",
+      "text": "operator and operand do not agree [equality type required]\n  operator domain: ''Z * ''Z\n  operand:         Reals.t * Reals.t\n  in expression: C nil = C nil"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 14,
+      "column": 5,
+      "endLine": 14,
+      "endColumn": 41,
+      "headline": "operator and operand do not agree [equality type required]",
+      "text": "operator and operand do not agree [equality type required]\n  operator domain: ''Z * ''Z\n  operand:         Funs.t * Funs.t\n  in expression: F NONE = F NONE"
+    },
+    {
+      "chunk": 8,
+      "severity": "error",
+      "line": 21,
+      "column": 45,
+      "endLine": 21,
+      "endColumn": 67,
+      "headline": "operator and operand do not agree [equality type required]",
+      "text": "operator and operand do not agree [equality type required]\n  operator domain: ''Z\n  operand:         X.t\n  in expression: eqOnly (C nil)"
+    },
+    {
+      "chunk": 13,
+      "severity": "error",
+      "line": 31,
+      "column": 22,
+      "endLine": 31,
+      "endColumn": 41,
+      "headline": "duplicate type variable name: a",
+      "text": "duplicate type variable name: a"
+    },
+    {
+      "chunk": 14,
+      "severity": "error",
+      "line": 33,
+      "column": 23,
+      "endLine": 33,
+      "endColumn": 51,
+      "headline": "duplicate type variable name: a",
+      "text": "duplicate type variable name: a"
+    },
+    {
+      "chunk": 14,
+      "severity": "error",
+      "line": 33,
+      "column": 23,
+      "endLine": 33,
+      "endColumn": 51,
+      "headline": "duplicate type variable name: b",
+      "text": "duplicate type variable name: b"
+    },
+    {
+      "chunk": 15,
+      "severity": "error",
+      "line": 35,
+      "column": 24,
+      "endLine": 35,
+      "endColumn": 47,
+      "headline": "duplicate type variable name: a",
+      "text": "duplicate type variable name: a"
+    },
+    {
+      "chunk": 16,
+      "severity": "error",
+      "line": 37,
+      "column": 26,
+      "endLine": 37,
+      "endColumn": 75,
+      "headline": "duplicate type variable name: a",
+      "text": "duplicate type variable name: a"
+    },
+    {
+      "chunk": 16,
+      "severity": "error",
+      "line": 37,
+      "column": 26,
+      "endLine": 37,
+      "endColumn": 75,
+      "headline": "duplicate type variable name: b",
+      "text": "duplicate type variable name: b"
+    },
+    {
+      "chunk": 17,
+      "severity": "error",
+      "line": 39,
+      "column": 23,
+      "endLine": 39,
+      "endColumn": 73,
+      "headline": "duplicate type variable name: a",
+      "text": "duplicate type variable name: a"
+    },
+    {
+      "chunk": 19,
+      "severity": "error",
+      "line": 44,
+      "column": 24,
+      "endLine": 44,
+      "endColumn": 70,
+      "headline": "duplicate specifications for variable or constructor Red in signature",
+      "text": "duplicate specifications for variable or constructor Red in signature"
+    },
+    {
+      "chunk": 20,
+      "severity": "error",
+      "line": 46,
+      "column": 25,
+      "endLine": 46,
+      "endColumn": 73,
+      "headline": "duplicate specifications for variable or constructor Green in signature",
+      "text": "duplicate specifications for variable or constructor Green in signature"
+    },
+    {
+      "chunk": 22,
+      "severity": "error",
+      "line": 49,
+      "column": 25,
+      "endLine": 49,
+      "endColumn": 55,
+      "headline": "duplicate specifications for variable or constructor Red in signature",
+      "text": "duplicate specifications for variable or constructor Red in signature"
+    },
+    {
+      "chunk": 23,
+      "severity": "error",
+      "line": 53,
+      "column": 23,
+      "endLine": 53,
+      "endColumn": 49,
+      "headline": "datatype \"t\" has forbidden constructor name: \"false\"",
+      "text": "datatype \"t\" has forbidden constructor name: \"false\""
+    },
+    {
+      "chunk": 23,
+      "severity": "error",
+      "line": 53,
+      "column": 23,
+      "endLine": 53,
+      "endColumn": 49,
+      "headline": "datatype \"t\" has forbidden constructor name: \"true\"",
+      "text": "datatype \"t\" has forbidden constructor name: \"true\""
+    },
+    {
+      "chunk": 24,
+      "severity": "error",
+      "line": 55,
+      "column": 23,
+      "endLine": 55,
+      "endColumn": 61,
+      "headline": "datatype \"u\" has forbidden constructor name: \"it\"",
+      "text": "datatype \"u\" has forbidden constructor name: \"it\""
+    },
+    {
+      "chunk": 24,
+      "severity": "error",
+      "line": 55,
+      "column": 23,
+      "endLine": 55,
+      "endColumn": 61,
+      "headline": "datatype \"u\" has forbidden constructor name: \"nil\"",
+      "text": "datatype \"u\" has forbidden constructor name: \"nil\""
+    },
+    {
+      "chunk": 24,
+      "severity": "error",
+      "line": 55,
+      "column": 23,
+      "endLine": 55,
+      "endColumn": 61,
+      "headline": "datatype \"u\" has forbidden constructor name: \"ref\"",
+      "text": "datatype \"u\" has forbidden constructor name: \"ref\""
+    },
+    {
+      "chunk": 26,
+      "severity": "error",
+      "line": 60,
+      "column": 25,
+      "endLine": 60,
+      "endColumn": 52,
+      "headline": "datatype t has duplicate constructor name(s): B,A",
+      "text": "datatype t has duplicate constructor name(s): B,A"
+    },
+    {
+      "chunk": 27,
+      "severity": "error",
+      "line": 62,
+      "column": 23,
+      "endLine": 62,
+      "endColumn": 56,
+      "headline": "duplicate datacon names in datatype declaration: B",
+      "text": "duplicate datacon names in datatype declaration: B"
+    },
+    {
+      "chunk": 27,
+      "severity": "error",
+      "line": 62,
+      "column": 23,
+      "endLine": 62,
+      "endColumn": 56,
+      "headline": "duplicate specifications for variable or constructor B in signature",
+      "text": "duplicate specifications for variable or constructor B in signature"
+    },
+    {
+      "chunk": 28,
+      "severity": "error",
+      "line": 64,
+      "column": 26,
+      "endLine": 64,
+      "endColumn": 51,
+      "headline": "duplicate type names in type declaration: t",
+      "text": "duplicate type names in type declaration: t"
+    },
+    {
+      "chunk": 28,
+      "severity": "error",
+      "line": 64,
+      "column": 26,
+      "endLine": 64,
+      "endColumn": 51,
+      "headline": "duplicate specifications for type constructor t in signature",
+      "text": "duplicate specifications for type constructor t in signature"
+    },
+    {
+      "chunk": 29,
+      "severity": "error",
+      "line": 66,
+      "column": 23,
+      "endLine": 66,
+      "endColumn": 64,
+      "headline": "datatype t has duplicate constructor name(s): A",
+      "text": "datatype t has duplicate constructor name(s): A"
+    },
+    {
+      "chunk": 29,
+      "severity": "error",
+      "line": 66,
+      "column": 23,
+      "endLine": 66,
+      "endColumn": 64,
+      "headline": "duplicate datacon names in datatype declaration: A",
+      "text": "duplicate datacon names in datatype declaration: A"
+    },
+    {
+      "chunk": 29,
+      "severity": "error",
+      "line": 66,
+      "column": 23,
+      "endLine": 66,
+      "endColumn": 64,
+      "headline": "duplicate specifications for variable or constructor A in signature",
+      "text": "duplicate specifications for variable or constructor A in signature"
+    },
+    {
+      "chunk": 29,
+      "severity": "error",
+      "line": 66,
+      "column": 23,
+      "endLine": 66,
+      "endColumn": 64,
+      "headline": "duplicate specifications for variable or constructor A in signature",
+      "text": "duplicate specifications for variable or constructor A in signature"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature REALS = sig\n  datatype t = C of real list\nend"
+      ]
+    },
+    {
+      "offset": 323,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Reals : REALS"
+      ]
+    },
+    {
+      "offset": 390,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 443,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature FUNS = sig\n  datatype t = F of (int -> int) option\nend"
+      ]
+    },
+    {
+      "offset": 508,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Funs : FUNS"
+      ]
+    },
+    {
+      "offset": 583,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 637,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 740,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ABSTRACT = sig\n  type u\n  datatype t = C of u list\nend"
+      ]
+    },
+    {
+      "offset": 803,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 887,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature EQ = sig\n  eqtype e\n  datatype t = C of e list * e option\nend"
+      ]
+    },
+    {
+      "offset": 957,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor CompareEq(X: sig\n  eqtype e\n  datatype t = C of e list * e option\nend) : sig\n  val same : X.t\nend"
+      ]
+    },
+    {
+      "offset": 1033,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature TREE = sig\n  datatype 'a tree = Leaf | Node of 'a tree list * 'a\nend"
+      ]
+    },
+    {
+      "offset": 1112,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor CompareTree(X: sig\n  datatype 'a tree = Leaf | Node of 'a tree list * 'a\nend) : sig\n  val same : int X.tree\nend"
+      ]
+    },
+    {
+      "offset": 1192,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1301,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1368,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1431,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1522,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1608,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype color = Green | Red"
+      ]
+    },
+    {
+      "offset": 1700,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1786,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1875,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature COLORS3 = sig\n  datatype color = datatype color\nend"
+      ]
+    },
+    {
+      "offset": 1936,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 2007,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 2153,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 2230,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature NAMES = sig\n  val true : int\n  val it : int\n  exception nil\n  exception ref\nend"
+      ]
+    },
+    {
+      "offset": 2313,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 2453,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 2525,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 2592,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 2672,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature FINE = sig\n  datatype t = A | B\n  datatype u = C | D\nend"
+      ]
+    }
+  ]
+}

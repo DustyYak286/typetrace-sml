@@ -1,0 +1,24 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 4,
+      "column": 3,
+      "endLine": 6,
+      "endColumn": 20,
+      "headline": "types of rules do not agree [tycon mismatch]",
+      "text": "types of rules do not agree [tycon mismatch]\n  earlier rule(s): 'Z list -> string\n  this rule: 'Y option -> string\n  in rule: SOME y => \"one\""
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

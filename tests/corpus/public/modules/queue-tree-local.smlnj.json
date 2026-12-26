@@ -1,0 +1,194 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "q1",
+      "type": "int Queue.q",
+      "normalized": "int Queue.q"
+    },
+    {
+      "chunk": 3,
+      "name": "x1",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "q2",
+      "type": "int Queue.q",
+      "normalized": "int Queue.q"
+    },
+    {
+      "chunk": 4,
+      "name": "safe",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 7,
+      "name": "t1",
+      "type": "IT.tree",
+      "normalized": "IT.tree"
+    },
+    {
+      "chunk": 9,
+      "name": "t2",
+      "type": "ST.tree",
+      "normalized": "ST.tree"
+    },
+    {
+      "chunk": 11,
+      "name": "t3",
+      "type": "tree",
+      "normalized": "tree"
+    },
+    {
+      "chunk": 12,
+      "name": "t4",
+      "type": "tree",
+      "normalized": "tree"
+    },
+    {
+      "chunk": 15,
+      "name": "shx",
+      "type": "Sh.A.t",
+      "normalized": "Sh.A.t"
+    },
+    {
+      "chunk": 17,
+      "name": "four",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature Q = sig\n  type 'a q\n  exception Empty\n  val empty : 'a q\n  val push : 'a * 'a q -> 'a q\n  val pop : 'a q -> 'a * 'a q\nend"
+      ]
+    },
+    {
+      "offset": 243,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Queue : Q"
+      ]
+    },
+    {
+      "offset": 493,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 531,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 560,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 615,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor MkTree(O: sig\n  type t\n  val lt : t * t -> bool\nend) : sig\n  type tree\n  val insert : O.t * <resultStr>.tree -> <resultStr>.tree\nend"
+      ]
+    },
+    {
+      "offset": 899,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IT : sig\n  datatype tree = Leaf | Node of <resultStr>.tree * O.t * <resultStr>.tree\n  val insert : O.t * <resultStr>.tree -> <resultStr>.tree\nend"
+      ]
+    },
+    {
+      "offset": 962,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 995,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure ST : sig\n  datatype tree = Leaf | Node of <resultStr>.tree * O.t * <resultStr>.tree\n  val insert : O.t * <resultStr>.tree -> <resultStr>.tree\nend"
+      ]
+    },
+    {
+      "offset": 1078,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1120,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "opening IT\n  datatype tree = Leaf | Node of <resultStr>.tree * O.t * <resultStr>.tree\n  val insert : O.t * <resultStr>.tree -> <resultStr>.tree"
+      ]
+    },
+    {
+      "offset": 1129,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1154,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1169,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature SH = sig\n  structure A : sig\n                  type t\n                  val x : t\n                end\n  structure B : sig\n                  type t\n                  val y : t\n                end\n  \n  sharing B = A\nend"
+      ]
+    },
+    {
+      "offset": 1285,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Sh : SH"
+      ]
+    },
+    {
+      "offset": 1413,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1431,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Pub : sig\n  val four : int\nend"
+      ]
+    },
+    {
+      "offset": 1554,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

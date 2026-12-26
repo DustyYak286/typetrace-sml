@@ -1,0 +1,62 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "whole",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 7,
+      "column": 5,
+      "endLine": 7,
+      "endColumn": 28,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: int * int\n  operand:         int * real\n  in expression: amount + 3.5"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Outer : sig\n  structure Inner : <sig>\nend"
+      ]
+    },
+    {
+      "offset": 162,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Inner : sig\n  val amount : real\nend"
+      ]
+    },
+    {
+      "offset": 209,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "opening Outer\n  structure Inner : sig\n                      val amount : int\n                    end",
+        "opening Inner\n  val amount : real"
+      ]
+    },
+    {
+      "offset": 227,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 251,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

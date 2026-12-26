@@ -1,0 +1,202 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "newAccount",
+      "type": "string -> account",
+      "normalized": "string -> account"
+    },
+    {
+      "chunk": 2,
+      "name": "deposit",
+      "type": "account * int -> unit",
+      "normalized": "account * int -> unit"
+    },
+    {
+      "chunk": 3,
+      "name": "balance",
+      "type": "account -> int",
+      "normalized": "account -> int"
+    },
+    {
+      "chunk": 4,
+      "name": "acct",
+      "type": "account",
+      "normalized": "account"
+    },
+    {
+      "chunk": 6,
+      "name": "b",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 7,
+      "name": "arr",
+      "type": "int array",
+      "normalized": "int array"
+    },
+    {
+      "chunk": 9,
+      "name": "elem",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 10,
+      "name": "len",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 11,
+      "name": "arraySum",
+      "type": "int array -> int",
+      "normalized": "int array -> int"
+    },
+    {
+      "chunk": 12,
+      "name": "total",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 13,
+      "name": "vec",
+      "type": "int vector",
+      "normalized": "int vector"
+    },
+    {
+      "chunk": 14,
+      "name": "third",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 15,
+      "name": "cells",
+      "type": "int ref list",
+      "normalized": "int ref list"
+    },
+    {
+      "chunk": 17,
+      "name": "values",
+      "type": "int list",
+      "normalized": "int list"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type account = {balance:int ref, owner:string}"
+      ]
+    },
+    {
+      "offset": 128,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 193,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 257,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 300,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 329,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 358,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 380,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 410,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 445,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 476,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 504,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 545,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 571,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 608,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 641,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 672,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 714,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

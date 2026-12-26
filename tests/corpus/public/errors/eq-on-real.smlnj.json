@@ -1,0 +1,24 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 25,
+      "endLine": 3,
+      "endColumn": 32,
+      "headline": "operator and operand do not agree [equality type required]",
+      "text": "operator and operand do not agree [equality type required]\n  operator domain: ''Z * ''Z\n  operand:         real * real\n  in expression: x = 0.0"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

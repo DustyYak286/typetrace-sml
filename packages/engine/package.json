@@ -1,0 +1,19 @@
+{
+  "name": "@typetrace/engine",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "SML type checker that records every inference step. No UI code lives here.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./fixtures/*": "./fixtures/*.ts"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  }
+}

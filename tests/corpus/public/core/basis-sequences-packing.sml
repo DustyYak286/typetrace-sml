@@ -1,0 +1,20 @@
+(* Monomorphic containers, slices, matrices, and binary packing use distinct Basis types. *)
+val letters = CharVector.fromList [#"a", #"b"];
+val chars = CharArray.fromList [#"c"];
+val bytes = Byte.stringToBytes "abc";
+val octets = Word8Array.fromList [Word8.fromInt 4];
+val vecSlice = VectorSlice.full;
+val arrSlice = ArraySlice.full;
+val charsSlice = CharArraySlice.full chars;
+val textSlice = CharVectorSlice.full letters;
+val bytesSlice = Word8VectorSlice.full bytes;
+val octetsSlice = Word8ArraySlice.full octets;
+val unpack = Byte.unpackString octetsSlice;
+val makeMatrix = Array2.array;
+val dimensions = Array2.dimensions;
+val writeLittle = PackWord32Little.update;
+val readBig = PackWord32Big.subVec;
+val packReal = PackReal64Little.toBytes;
+val unpackReal = PackReal64Big.fromBytes;
+val stream = TextIO.getInstream (TextIO.openString "ok");
+val first = TextIO.StreamIO.input1 stream;

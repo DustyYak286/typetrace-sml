@@ -1,0 +1,34 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 53,
+      "endLine": 5,
+      "endColumn": 87,
+      "headline": "case object and rules do not agree [overload - bad instantiation]",
+      "text": "case object and rules do not agree [overload - bad instantiation]\n  rule domain: 'Z * 'Y\n  object: 'X[INT]\n  in expression: (case 0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of (z22,z23) => \"b\" * \"\")"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 82,
+      "endLine": 5,
+      "endColumn": 82,
+      "headline": "overloaded variable not defined at type",
+      "text": "overloaded variable not defined at type\n  symbol: *\n  type: string"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "escaped",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 3,
+      "name": "word",
+      "type": "string",
+      "normalized": "string"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 4,
+      "column": 16,
+      "endLine": 4,
+      "endColumn": 16,
+      "headline": "illegal non-printing character in string",
+      "text": "illegal non-printing character in string"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 7,
+      "column": 9,
+      "endLine": 7,
+      "endColumn": 13,
+      "headline": "character constant not length 1",
+      "text": "character constant not length 1"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 170,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 192,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 218,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

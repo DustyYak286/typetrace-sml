@@ -1,0 +1,69 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "startsWithAFixed",
+      "type": "string -> bool",
+      "normalized": "string -> bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 5,
+      "endLine": 3,
+      "endColumn": 19,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: string * string\n  operand:         string * char\n  in expression: \"a\" ^ #\"b\""
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 21,
+      "endLine": 5,
+      "endColumn": 44,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: char * char\n  operand:         char * string\n  in expression: String.sub (s,0) = \"a\""
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 5,
+      "endLine": 8,
+      "endColumn": 19,
+      "headline": "pattern and expression in val dec do not agree [tycon mismatch]",
+      "text": "pattern and expression in val dec do not agree [tycon mismatch]\n  pattern:    char\n  expression:    string\n  in declaration: c : char = \"c\""
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 93,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 150,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 201,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

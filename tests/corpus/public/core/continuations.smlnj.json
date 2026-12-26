@@ -1,0 +1,56 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "sumK",
+      "type": "int list * (int -> 'a) -> 'a",
+      "normalized": "int list * (int -> 'a) -> 'a"
+    },
+    {
+      "chunk": 1,
+      "name": "searchK",
+      "type": "('a -> bool) * 'a list * ('a -> 'b) * (unit -> 'b) -> 'b",
+      "normalized": "('a -> bool) * 'a list * ('a -> 'b) * (unit -> 'b) -> 'b"
+    },
+    {
+      "chunk": 2,
+      "name": "findEven",
+      "type": "int list -> int option",
+      "normalized": "int list -> int option"
+    },
+    {
+      "chunk": 3,
+      "name": "factK",
+      "type": "int * (int -> 'a) -> 'a",
+      "normalized": "int * (int -> 'a) -> 'a"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 110,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 228,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 302,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

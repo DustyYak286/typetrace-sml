@@ -1,0 +1,69 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "eitherFixed",
+      "type": "'a list * 'b list -> bool",
+      "normalized": "'a list * 'b list -> bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 19,
+      "endLine": 3,
+      "endColumn": 34,
+      "headline": "operand of andalso is not of type bool [overload - bad instantiation]",
+      "text": "operand of andalso is not of type bool [overload - bad instantiation]\n  operand: 'Z[INT]\n  in expression: a andalso (b + 1)"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 20,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: bool\n  operand:         'Z[INT]\n  in expression: not 0"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 7,
+      "column": 34,
+      "endLine": 7,
+      "endColumn": 51,
+      "headline": "operand of orelse is not of type bool [tycon mismatch]",
+      "text": "operand of orelse is not of type bool [tycon mismatch]\n  operand: int list\n  in expression: xs orelse (null ys)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 123,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 156,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 220,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

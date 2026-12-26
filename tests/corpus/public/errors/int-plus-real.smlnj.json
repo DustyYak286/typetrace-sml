@@ -1,0 +1,65 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "area",
+      "type": "real -> real",
+      "normalized": "real -> real"
+    },
+    {
+      "chunk": 3,
+      "name": "totalFixed",
+      "type": "int * real -> real",
+      "normalized": "int * real -> real"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 15,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: real\n  operand:         'Z[INT]\n  in expression: area 2"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 33,
+      "endLine": 6,
+      "endColumn": 38,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: int * int\n  operand:         int * real\n  in expression: n + x"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 86,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 114,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 165,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

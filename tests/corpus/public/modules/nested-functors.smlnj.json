@@ -1,0 +1,136 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 4,
+      "name": "c1",
+      "type": "int * int ListColl.t",
+      "normalized": "int * int ListColl.t"
+    },
+    {
+      "chunk": 5,
+      "name": "n1",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 6,
+      "name": "l1",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 8,
+      "name": "c2",
+      "type": "int * string ?.t",
+      "normalized": "int * string ?.t"
+    },
+    {
+      "chunk": 11,
+      "name": "pl",
+      "type": "int ListColl.t",
+      "normalized": "int ListColl.t"
+    },
+    {
+      "chunk": 12,
+      "name": "prr",
+      "type": "bool CL.t",
+      "normalized": "bool CL.t"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature COLL = sig\n  type 'a t\n  val empty : 'a t\n  val add : 'a * 'a t -> 'a t\n  val toList : 'a t -> 'a list\nend"
+      ]
+    },
+    {
+      "offset": 181,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure ListColl : COLL"
+      ]
+    },
+    {
+      "offset": 301,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Counted(C: sig\n  type 'a t\n  val empty : 'a t\n  val add : 'a * 'a t -> 'a t\n  val toList : 'a t -> 'a list\nend) : sig\n  structure Inner : <sig>\n  type 'a t\n  val empty : int * 'a C.t\n  val add : 'a * (int * 'a C.t) -> int * 'a C.t\n  val toList : 'a * 'b C.t -> 'b list\n  val size : 'a * 'b -> 'a\nend"
+      ]
+    },
+    {
+      "offset": 519,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure CL : sig\n  structure Inner : <sig>\n  type 'a t = int * 'a ListColl.t\n  val empty : int * 'a C.t\n  val add : 'a * (int * 'a C.t) -> int * 'a C.t\n  val toList : 'a * 'b C.t -> 'b list\n  val size : 'a * 'b -> 'a\nend"
+      ]
+    },
+    {
+      "offset": 554,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 585,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 606,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 629,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure CC : sig\n  structure Inner : <sig>\n  type 'a t = int * 'a ?.t\n  val empty : int * 'a C.t\n  val add : 'a * (int * 'a C.t) -> int * 'a C.t\n  val toList : 'a * 'b C.t -> 'b list\n  val size : 'a * 'b -> 'a\nend"
+      ]
+    },
+    {
+      "offset": 681,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 714,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Pair(<param>: sig\n  structure L : <sig>\n  structure R : <sig>\nend) : sig\n  val left : 'a -> 'a t\n  val right : 'a -> 'a t\nend"
+      ]
+    },
+    {
+      "offset": 866,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure PR : sig\n  val left : 'a -> 'a t\n  val right : 'a -> 'a t\nend"
+      ]
+    },
+    {
+      "offset": 929,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 949,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 8,
+      "name": "it",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 4,
+      "column": 1,
+      "endLine": 4,
+      "endColumn": 39,
+      "headline": "datatype \"answer\" has forbidden constructor name: \"false\"",
+      "text": "datatype \"answer\" has forbidden constructor name: \"false\""
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 4,
+      "column": 1,
+      "endLine": 4,
+      "endColumn": 39,
+      "headline": "datatype \"answer\" has forbidden constructor name: \"true\"",
+      "text": "datatype \"answer\" has forbidden constructor name: \"true\""
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 6,
+      "column": 1,
+      "endLine": 6,
+      "endColumn": 48,
+      "headline": "datatype \"stack\" has forbidden constructor name: \"nil\"",
+      "text": "datatype \"stack\" has forbidden constructor name: \"nil\""
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 8,
+      "column": 1,
+      "endLine": 8,
+      "endColumn": 27,
+      "headline": "datatype \"cell\" has forbidden constructor name: \"ref\"",
+      "text": "datatype \"cell\" has forbidden constructor name: \"ref\""
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 10,
+      "column": 1,
+      "endLine": 10,
+      "endColumn": 13,
+      "headline": "exception name \"it\" is forbidden",
+      "text": "exception name \"it\" is forbidden"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 12,
+      "column": 1,
+      "endLine": 12,
+      "endColumn": 24,
+      "headline": "exception name \"nil\" is forbidden",
+      "text": "exception name \"nil\" is forbidden"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 14,
+      "column": 1,
+      "endLine": 14,
+      "endColumn": 22,
+      "headline": "found data constructor instead of exception",
+      "text": "found data constructor instead of exception"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 146,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 207,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 247,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 273,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 310,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 345,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype ok = False | Nil | True"
+      ]
+    },
+    {
+      "offset": 379,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "exception Ref of int"
+      ]
+    },
+    {
+      "offset": 401,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

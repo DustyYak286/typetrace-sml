@@ -1,0 +1,53 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "half",
+      "type": "real -> real",
+      "normalized": "real -> real"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 22,
+      "endLine": 3,
+      "endColumn": 33,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: real * real\n  operand:         real * 'Z[INT]\n  in expression: (a + b) / 2"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 15,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: real\n  operand:         'Z[INT]\n  in expression: half 3"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 112,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 134,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

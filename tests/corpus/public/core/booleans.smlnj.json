@@ -1,0 +1,164 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "t",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 1,
+      "name": "f",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 2,
+      "name": "both",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 3,
+      "name": "either",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 4,
+      "name": "between",
+      "type": "int * int * int -> bool",
+      "normalized": "int * int * int -> bool"
+    },
+    {
+      "chunk": 5,
+      "name": "isVowel",
+      "type": "char -> bool",
+      "normalized": "char -> bool"
+    },
+    {
+      "chunk": 6,
+      "name": "xor",
+      "type": "bool * bool -> bool",
+      "normalized": "bool * bool -> bool"
+    },
+    {
+      "chunk": 7,
+      "name": "max",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    },
+    {
+      "chunk": 8,
+      "name": "classify",
+      "type": "int -> string",
+      "normalized": "int -> string"
+    },
+    {
+      "chunk": 9,
+      "name": "differs",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 10,
+      "name": "realLess",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 11,
+      "name": "charOrder",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 12,
+      "name": "implies",
+      "type": "bool * bool -> bool",
+      "normalized": "bool * bool -> bool"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 72,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 87,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 111,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 136,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 187,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 277,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 334,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 375,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 460,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 482,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 508,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 537,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

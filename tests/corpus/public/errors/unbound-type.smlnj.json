@@ -1,0 +1,64 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 17,
+      "endLine": 3,
+      "endColumn": 24,
+      "headline": "unbound type constructor: intlist",
+      "text": "unbound type constructor: intlist"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 9,
+      "endLine": 5,
+      "endColumn": 12,
+      "headline": "unbound type constructor: Int",
+      "text": "unbound type constructor: Int"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 15,
+      "endLine": 8,
+      "endColumn": 19,
+      "headline": "unbound type constructor: Tree",
+      "text": "unbound type constructor: Tree"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 117,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 146,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype tree = Leaf | Node of tree * int * tree"
+      ]
+    },
+    {
+      "offset": 196,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

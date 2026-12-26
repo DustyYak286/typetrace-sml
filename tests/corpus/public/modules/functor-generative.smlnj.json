@@ -1,0 +1,136 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 5,
+      "name": "b",
+      "type": "IntBox.box",
+      "normalized": "IntBox.box"
+    },
+    {
+      "chunk": 6,
+      "name": "s",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 7,
+      "name": "x",
+      "type": "IntElem.t",
+      "normalized": "IntElem.t"
+    },
+    {
+      "chunk": 8,
+      "name": "b2",
+      "type": "IntBox2.box",
+      "normalized": "IntBox2.box"
+    },
+    {
+      "chunk": 11,
+      "name": "p",
+      "type": "IntPair.pair",
+      "normalized": "IntPair.pair"
+    },
+    {
+      "chunk": 12,
+      "name": "f",
+      "type": "IntElem.t",
+      "normalized": "IntElem.t"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ELEM = sig\n  type t\n  val show : t -> string\nend"
+      ]
+    },
+    {
+      "offset": 107,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Box(E: sig\n  type t\n  val show : t -> string\nend) : sig\n  type box\n  val open_ : <resultStr>.box -> E.t\n  val show : <resultStr>.box -> string\nend"
+      ]
+    },
+    {
+      "offset": 239,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntElem : sig\n  type t = int\n  val show : int -> string\nend"
+      ]
+    },
+    {
+      "offset": 309,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntBox : sig\n  datatype box = Box of E.t\n  val open_ : <resultStr>.box -> E.t\n  val show : <resultStr>.box -> string\nend"
+      ]
+    },
+    {
+      "offset": 343,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntBox2 : sig\n  datatype box = Box of E.t\n  val open_ : <resultStr>.box -> E.t\n  val show : <resultStr>.box -> string\nend"
+      ]
+    },
+    {
+      "offset": 378,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 401,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 424,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 448,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 472,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Pair(E: sig\n  type t\n  val show : t -> string\nend) : sig\n  type pair\n  val make : E.t * E.t -> pair\n  val first : pair -> E.t\nend"
+      ]
+    },
+    {
+      "offset": 649,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntPair : sig\n  type pair = IntElem.t * IntElem.t\n  val make : E.t * E.t -> pair\n  val first : pair -> E.t\nend"
+      ]
+    },
+    {
+      "offset": 686,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 715,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

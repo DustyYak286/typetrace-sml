@@ -1,0 +1,120 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "next",
+      "type": "color -> color",
+      "normalized": "color -> color"
+    },
+    {
+      "chunk": 3,
+      "name": "isWeekend",
+      "type": "day -> bool",
+      "normalized": "day -> bool"
+    },
+    {
+      "chunk": 4,
+      "name": "toString",
+      "type": "color -> string",
+      "normalized": "color -> string"
+    },
+    {
+      "chunk": 5,
+      "name": "c",
+      "type": "color",
+      "normalized": "color"
+    },
+    {
+      "chunk": 6,
+      "name": "compareInts",
+      "type": "int * int -> string",
+      "normalized": "int * int -> string"
+    },
+    {
+      "chunk": 7,
+      "name": "flip",
+      "type": "order -> order",
+      "normalized": "order -> order"
+    },
+    {
+      "chunk": 8,
+      "name": "o1",
+      "type": "order",
+      "normalized": "order"
+    },
+    {
+      "chunk": 9,
+      "name": "sameColor",
+      "type": "bool",
+      "normalized": "bool"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype color = Blue | Green | Red"
+      ]
+    },
+    {
+      "offset": 114,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype day = Fri | Mon | Sat | Sun | Thu | Tue | Wed"
+      ]
+    },
+    {
+      "offset": 170,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 234,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 309,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 391,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 416,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 536,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 608,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 644,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 9,
+      "endLine": 3,
+      "endColumn": 24,
+      "headline": "unbound structure: Missing in path Missing.convert",
+      "text": "unbound structure: Missing in path Missing.convert"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 9,
+      "endLine": 6,
+      "endColumn": 28,
+      "headline": "unbound structure: Missing in path Box.Missing.convert",
+      "text": "unbound structure: Missing in path Box.Missing.convert"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 9,
+      "endLine": 8,
+      "endColumn": 19,
+      "headline": "unbound variable or constructor: absent in path Box.absent",
+      "text": "unbound variable or constructor: absent in path Box.absent"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 10,
+      "column": 10,
+      "endLine": 10,
+      "endColumn": 22,
+      "headline": "unbound structure: Missing in path Missing.item",
+      "text": "unbound structure: Missing in path Missing.item"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 120,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Box : sig\n  val item : int\nend"
+      ]
+    },
+    {
+      "offset": 161,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 204,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 236,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

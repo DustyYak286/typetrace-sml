@@ -1,0 +1,56 @@
+name: Nightly random programs
+
+# 10,000 random programs: each is run through SML/NJ
+# 110.99.3 and the engine, and the engine must agree on every one. Each night
+# uses new seeds; the step summary lists the disagreements and the shrunk
+# repros are uploaded as an artifact. Reproduce one locally with
+#   pnpm gen --count=1 --seed=<seed>
+
+on:
+  # The daily run is off until the known disagreements over SML/NJ's bracketed
+  # error tag are fixed (docs/ROADMAP.md, section 1). To turn it on again:
+  #   schedule:
+  #     - cron: '17 7 * * *'
+  workflow_dispatch:
+    inputs:
+      count:
+        description: Number of programs
+        default: '10000'
+      seed:
+        description: First seed (empty for one derived from the date)
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  random-programs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - name: Install SML/NJ 110.99.3 (the oracle of record)
+        uses: ./.github/actions/setup-smlnj
+      - run: pnpm install --frozen-lockfile
+      - name: Random programs vs SML/NJ and the engine
+        shell: bash
+        env:
+          COUNT: ${{ inputs.count || '10000' }}
+          SEED: ${{ inputs.seed }}
+        run: |
+          # Seeds seed .. seed+count-1; a new block of 10,000 every day.
+          if [ -z "$SEED" ]; then SEED=$(( $(date -u +%s) / 86400 * 10000 )); fi
+          pnpm gen --count="$COUNT" --seed="$SEED" --shrink=10 --out=gen-repros --markdown \
+            | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Upload shrunk repros
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gen-repros
+          path: gen-repros/
+          if-no-files-found: ignore

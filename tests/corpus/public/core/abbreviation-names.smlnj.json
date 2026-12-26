@@ -1,0 +1,166 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 4,
+      "name": "origin",
+      "type": "point",
+      "normalized": "point"
+    },
+    {
+      "chunk": 5,
+      "name": "title",
+      "type": "label",
+      "normalized": "label"
+    },
+    {
+      "chunk": 7,
+      "name": "circle",
+      "type": "point * real -> shape",
+      "normalized": "point * real -> shape"
+    },
+    {
+      "chunk": 9,
+      "name": "e",
+      "type": "entry",
+      "normalized": "entry"
+    },
+    {
+      "chunk": 10,
+      "name": "make",
+      "type": "key * value -> entry",
+      "normalized": "key * value -> entry"
+    },
+    {
+      "chunk": 11,
+      "name": "readInt",
+      "type": "(char,'a) StringCvt.reader -> (int,'a) StringCvt.reader",
+      "normalized": "(char,'a) StringCvt.reader -> (int,'a) StringCvt.reader"
+    },
+    {
+      "chunk": 12,
+      "name": "scanner",
+      "type": "StringCvt.radix -> (char,'a) StringCvt.reader -> (int,'a) StringCvt.reader",
+      "normalized": "StringCvt.radix -> (char,'a) StringCvt.reader -> (int,'a) StringCvt.reader"
+    },
+    {
+      "chunk": 13,
+      "name": "parse",
+      "type": "string -> int option",
+      "normalized": "string -> int option"
+    },
+    {
+      "chunk": 14,
+      "name": "zero",
+      "type": "StringCvt.cs",
+      "normalized": "StringCvt.cs"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type name = string"
+      ]
+    },
+    {
+      "offset": 260,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type label = name"
+      ]
+    },
+    {
+      "offset": 279,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type 'a pair = 'a * 'a"
+      ]
+    },
+    {
+      "offset": 303,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type point = real pair"
+      ]
+    },
+    {
+      "offset": 327,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 361,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 386,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype shape = Circle of (real * real) * real | Square of (real * real) * real"
+      ]
+    },
+    {
+      "offset": 453,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 475,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype entry = Entry of string * string list",
+        "type key = string",
+        "type value = key list"
+      ]
+    },
+    {
+      "offset": 621,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 666,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 684,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 775,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 799,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 841,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

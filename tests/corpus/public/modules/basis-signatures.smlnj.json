@@ -1,0 +1,452 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "x",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 2,
+      "name": "y",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "s",
+      "type": "int -> string",
+      "normalized": "int -> string"
+    },
+    {
+      "chunk": 5,
+      "name": "l",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 6,
+      "name": "h",
+      "type": "'a list -> 'a",
+      "normalized": "'a list -> 'a"
+    },
+    {
+      "chunk": 8,
+      "name": "o1",
+      "type": "int option",
+      "normalized": "int option"
+    },
+    {
+      "chunk": 9,
+      "name": "o2",
+      "type": "('a -> 'b) -> 'a option -> 'b option",
+      "normalized": "('a -> 'b) -> 'a option -> 'b option"
+    },
+    {
+      "chunk": 11,
+      "name": "e",
+      "type": "string -> char list",
+      "normalized": "string -> char list"
+    },
+    {
+      "chunk": 12,
+      "name": "sz",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 14,
+      "name": "up",
+      "type": "char",
+      "normalized": "char"
+    },
+    {
+      "chunk": 16,
+      "name": "r",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 18,
+      "name": "root",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 20,
+      "name": "notB",
+      "type": "bool -> bool",
+      "normalized": "bool -> bool"
+    },
+    {
+      "chunk": 22,
+      "name": "z",
+      "type": "(int * bool) list",
+      "normalized": "(int * bool) list"
+    },
+    {
+      "chunk": 31,
+      "name": "j",
+      "type": "J.int",
+      "normalized": "J.int"
+    },
+    {
+      "chunk": 32,
+      "name": "jj",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 42,
+      "name": "doubled",
+      "type": "int list list",
+      "normalized": "int list list"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure I : INTEGER"
+      ]
+    },
+    {
+      "offset": 166,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 187,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 207,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 227,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure L : LIST_2015?"
+      ]
+    },
+    {
+      "offset": 255,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 293,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 307,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure O : OPTION_2015?"
+      ]
+    },
+    {
+      "offset": 339,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 358,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 374,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Str : STRING_2015?"
+      ]
+    },
+    {
+      "offset": 408,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 429,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 454,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure C : CHAR"
+      ]
+    },
+    {
+      "offset": 482,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 507,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure R : REAL_2022?"
+      ]
+    },
+    {
+      "offset": 535,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 556,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure M : MATH_2022?"
+      ]
+    },
+    {
+      "offset": 584,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 607,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure B : BOOL"
+      ]
+    },
+    {
+      "offset": 635,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 653,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure LP : LIST_PAIR_2015?"
+      ]
+    },
+    {
+      "offset": 691,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 721,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure W : WORD_2016?"
+      ]
+    },
+    {
+      "offset": 749,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure V : VECTOR_2015?"
+      ]
+    },
+    {
+      "offset": 780,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure A : ARRAY_2015?"
+      ]
+    },
+    {
+      "offset": 809,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure T : TEXT_IO"
+      ]
+    },
+    {
+      "offset": 841,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure SC : STRING_CVT"
+      ]
+    },
+    {
+      "offset": 880,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure SS : SUBSTRING"
+      ]
+    },
+    {
+      "offset": 918,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Rnd : RANDOM"
+      ]
+    },
+    {
+      "offset": 951,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure J : INTEGER"
+      ]
+    },
+    {
+      "offset": 1017,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1038,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1061,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure I2 : INTEGER"
+      ]
+    },
+    {
+      "offset": 1146,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure L2 : LIST_2015?"
+      ]
+    },
+    {
+      "offset": 1167,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure T2 : TEXT_IO?"
+      ]
+    },
+    {
+      "offset": 1190,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure G2 : sig\n  type unit = unit\n  type exn = exn\n  exception Bind\n  exception Match\n  exception Subscript\n  exception Size\n  exception Overflow\n  exception Chr\n  exception Div\n  exception Domain\n  exception Span\n  exception Fail of string\n  datatype order = EQUAL | GREATER | LESS\n  val ! : 'a ref -> 'a\n  val := : 'a ref * 'a -> unit\n  val o : ('a -> 'c) * ('b -> 'a) -> 'b -> 'c\n  val before : 'a * unit -> 'a\n  val ignore : 'a -> unit\n  val exnName : exn -> string\n  val exnMessage : exn -> string\nend"
+      ]
+    },
+    {
+      "offset": 1214,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure P2 : PRINTCONTROL?"
+      ]
+    },
+    {
+      "offset": 1244,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Ctl : CONTROL"
+      ]
+    },
+    {
+      "offset": 1269,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Cm : CM"
+      ]
+    },
+    {
+      "offset": 1288,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Twice(L: sig\n  datatype list = datatype list\n  exception Empty\n  val null : 'a list -> bool\n  val hd : 'a list -> 'a\n  val tl : 'a list -> 'a list\n  val last : 'a list -> 'a\n  val getItem : 'a list -> ('a * 'a list) option\n  val nth : 'a list * int -> 'a\n  val take : 'a list * int -> 'a list\n  val drop : 'a list * int -> 'a list\n  val length : 'a list -> int\n  val rev : 'a list -> 'a list\n  val @ : 'a list * 'a list -> 'a list\n  val concat : 'a list list -> 'a list\n  val revAppend : 'a list * 'a list -> 'a list\n  val app : ('a -> unit) -> 'a list -> unit\n  val map : ('a -> 'b) -> 'a list -> 'b list\n  val mapPartial : ('a -> 'b option) -> 'a list -> 'b list\n  val find : ('a -> bool) -> 'a list -> 'a option\n  val filter : ('a -> bool) -> 'a list -> 'a list\n  val partition : ('a -> bool) -> 'a list -> 'a list * 'a list\n  val foldr : ('a * 'b -> 'b) -> 'b -> 'a list -> 'b\n  val foldl : ('a * 'b -> 'b) -> 'b -> 'a list -> 'b\n  val exists : ('a -> bool) -> 'a list -> bool\n  val all : ('a -> bool) -> 'a list -> bool\n  val tabulate : int * (int -> 'a) -> 'a list\n  val collate : ('a * 'a -> order) -> 'a list * 'a list -> order\n  val unfoldl : ('a -> ('b * 'a) option) -> 'a -> 'b list\n  val unfoldr : ('a -> ('b * 'a) option) -> 'a -> 'b list\n  val reduce : ('a * 'a -> 'a) -> 'a -> 'a list -> 'a\n  val appi : (int * 'a -> unit) -> 'a list -> unit\n  val mapi : (int * 'a -> 'b) -> 'a list -> 'b list\n  val mapPartiali : (int * 'a -> 'b option) -> 'a list -> 'b list\n  val foldli : (int * 'a * 'b -> 'b) -> 'b -> 'a list -> 'b\n  val foldri : (int * 'a * 'b -> 'b) -> 'b -> 'a list -> 'b\n  val findi : (int * 'a -> bool) -> 'a list -> (int * 'a) option\n  val revMap : ('a -> 'b) -> 'a list -> 'b list\n  val revMapi : (int * 'a -> 'b) -> 'a list -> 'b list\n  val revMapPartial : ('a -> 'b option) -> 'a list -> 'b list\n  val revMapPartiali : (int * 'a -> 'b option) -> 'a list -> 'b list\n  val concatMap : ('a -> 'b list) -> 'a list -> 'b list\n  val concatMapi : (int * 'a -> 'b list) -> 'a list -> 'b list\n  val foldMapl : ('a * 'c -> 'c) -> ('b -> 'a) -> 'c -> 'b list -> 'c\n  val foldMapr : ('a * 'c -> 'c) -> ('b -> 'a) -> 'c -> 'b list -> 'c\n  val splitAt : 'a list * int -> 'a list * 'a list\n  val update : 'a list * int * 'a -> 'a list\n  val sub : 'a list * int -> 'a\nend) : sig\n  val twice : ('a -> 'b) -> 'a list list -> 'b list list\nend"
+      ]
+    },
+    {
+      "offset": 1418,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure ListTwice : sig\n  val twice : ('a -> 'b) -> 'a list list -> 'b list list\nend"
+      ]
+    },
+    {
+      "offset": 1454,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1515,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature CHAR = sig\n  eqtype char\n  eqtype string\n  val chr : int -> char\n  val ord : char -> int\n  val minChar : char\n  val maxChar : char\n  val maxOrd : int\n  val pred : char -> char\n  val succ : char -> char\n  val < : char * char -> bool\n  val <= : char * char -> bool\n  val > : char * char -> bool\n  val >= : char * char -> bool\n  val compare : char * char -> order\n  val scan : (char,'a) StringCvt.reader -> (char,'a) StringCvt.reader\n  val fromString : String.string -> char option\n  val toString : char -> String.string\n  val fromCString : String.string -> char option\n  val toCString : char -> String.string\n  val contains : string -> char -> bool\n  val notContains : string -> char -> bool\n  val isLower : char -> bool\n  val isUpper : char -> bool\n  val isDigit : char -> bool\n  val isAlpha : char -> bool\n  val isHexDigit : char -> bool\n  val isAlphaNum : char -> bool\n  val isPrint : char -> bool\n  val isSpace : char -> bool\n  val isPunct : char -> bool\n  val isGraph : char -> bool\n  val isCntrl : char -> bool\n  val isAscii : char -> bool\n  val toUpper : char -> char\n  val toLower : char -> char\nend"
+      ]
+    },
+    {
+      "offset": 1604,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure C3 : CHAR"
+      ]
+    },
+    {
+      "offset": 1635,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature LIST_2015 = sig\n  datatype list = datatype list\n  exception Empty\n  val null : 'a list -> bool\n  val hd : 'a list -> 'a\n  val tl : 'a list -> 'a list\n  val last : 'a list -> 'a\n  val getItem : 'a list -> ('a * 'a list) option\n  val nth : 'a list * int -> 'a\n  val take : 'a list * int -> 'a list\n  val drop : 'a list * int -> 'a list\n  val length : 'a list -> int\n  val rev : 'a list -> 'a list\n  val @ : 'a list * 'a list -> 'a list\n  val concat : 'a list list -> 'a list\n  val revAppend : 'a list * 'a list -> 'a list\n  val app : ('a -> unit) -> 'a list -> unit\n  val map : ('a -> 'b) -> 'a list -> 'b list\n  val mapPartial : ('a -> 'b option) -> 'a list -> 'b list\n  val find : ('a -> bool) -> 'a list -> 'a option\n  val filter : ('a -> bool) -> 'a list -> 'a list\n  val partition : ('a -> bool) -> 'a list -> 'a list * 'a list\n  val foldr : ('a * 'b -> 'b) -> 'b -> 'a list -> 'b\n  val foldl : ('a * 'b -> 'b) -> 'b -> 'a list -> 'b\n  val exists : ('a -> bool) -> 'a list -> bool\n  val all : ('a -> bool) -> 'a list -> bool\n  val tabulate : int * (int -> 'a) -> 'a list\n  val collate : ('a * 'a -> order) -> 'a list * 'a list -> order\n  val unfoldl : ('a -> ('b * 'a) option) -> 'a -> 'b list\n  val unfoldr : ('a -> ('b * 'a) option) -> 'a -> 'b list\n  val reduce : ('a * 'a -> 'a) -> 'a -> 'a list -> 'a\n  val appi : (int * 'a -> unit) -> 'a list -> unit\n  val mapi : (int * 'a -> 'b) -> 'a list -> 'b list\n  val mapPartiali : (int * 'a -> 'b option) -> 'a list -> 'b list\n  val foldli : (int * 'a * 'b -> 'b) -> 'b -> 'a list -> 'b\n  val foldri : (int * 'a * 'b -> 'b) -> 'b -> 'a list -> 'b\n  val findi : (int * 'a -> bool) -> 'a list -> (int * 'a) option\n  val revMap : ('a -> 'b) -> 'a list -> 'b list\n  val revMapi : (int * 'a -> 'b) -> 'a list -> 'b list\n  val revMapPartial : ('a -> 'b option) -> 'a list -> 'b list\n  val revMapPartiali : (int * 'a -> 'b option) -> 'a list -> 'b list\n  val concatMap : ('a -> 'b list) -> 'a list -> 'b list\n  val concatMapi : (int * 'a -> 'b list) -> 'a list -> 'b list\n  val foldMapl : ('a * 'c -> 'c) -> ('b -> 'a) -> 'c -> 'b list -> 'c\n  val foldMapr : ('a * 'c -> 'c) -> ('b -> 'a) -> 'c -> 'b list -> 'c\n  val splitAt : 'a list * int -> 'a list * 'a list\n  val update : 'a list * int * 'a -> 'a list\n  val sub : 'a list * int -> 'a\nend"
+      ]
+    },
+    {
+      "offset": 1661,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure L3 : LIST_2015?"
+      ]
+    }
+  ]
+}

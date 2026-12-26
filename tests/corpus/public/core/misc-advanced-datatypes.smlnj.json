@@ -1,0 +1,150 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "evalE",
+      "type": "expr -> int",
+      "normalized": "expr -> int"
+    },
+    {
+      "chunk": 1,
+      "name": "countS",
+      "type": "stmt -> int",
+      "normalized": "stmt -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "r",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 4,
+      "name": "sizeRose",
+      "type": "'a rose -> int",
+      "normalized": "'a rose -> int"
+    },
+    {
+      "chunk": 5,
+      "name": "tree",
+      "type": "int rose",
+      "normalized": "int rose"
+    },
+    {
+      "chunk": 6,
+      "name": "s",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 7,
+      "name": "start",
+      "type": "counter",
+      "normalized": "counter"
+    },
+    {
+      "chunk": 7,
+      "name": "tick",
+      "type": "counter -> counter",
+      "normalized": "counter -> counter"
+    },
+    {
+      "chunk": 7,
+      "name": "read",
+      "type": "counter -> int",
+      "normalized": "counter -> int"
+    },
+    {
+      "chunk": 8,
+      "name": "c",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 10,
+      "name": "lt",
+      "type": "order",
+      "normalized": "order"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype expr = Block of stmt list | Num of int | Plus of expr * expr",
+        "datatype stmt = Assign of string * expr | Print of expr"
+      ]
+    },
+    {
+      "offset": 180,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 381,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 455,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a rose = Rose of 'a * 'a rose list",
+        "type 'a forest = 'a rose list"
+      ]
+    },
+    {
+      "offset": 532,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 616,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 679,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 702,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type counter"
+      ]
+    },
+    {
+      "offset": 807,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 841,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype ordering = EQUAL | GREATER | LESS"
+      ]
+    },
+    {
+      "offset": 877,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

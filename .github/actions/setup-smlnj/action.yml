@@ -1,0 +1,36 @@
+name: Set up SML/NJ
+description: >
+  Install an SML/NJ release from smlnj.org (cached between runs), put it on
+  PATH and set SMLNJ_BIN for the oracle. The oracle of record
+  uses 110.99.3.
+inputs:
+  version:
+    description: SML/NJ release to install
+    default: '110.99.3'
+runs:
+  using: composite
+  steps:
+    - id: cache
+      uses: actions/cache@v4
+      with:
+        path: ~/smlnj-${{ inputs.version }}
+        key: smlnj-${{ inputs.version }}-${{ runner.os }}-${{ runner.arch }}-v1
+    - if: steps.cache.outputs.cache-hit != 'true'
+      name: Build SML/NJ ${{ inputs.version }} from smlnj.org
+      shell: bash
+      run: |
+        set -euo pipefail
+        dir="$HOME/smlnj-${{ inputs.version }}"
+        mkdir -p "$dir"
+        cd "$dir"
+        curl -fsSL --retry 5 -o config.tgz "https://smlnj.org/dist/working/${{ inputs.version }}/config.tgz"
+        tar -xzf config.tgz
+        config/install.sh -default 64
+    - name: Put SML/NJ ${{ inputs.version }} on PATH
+      shell: bash
+      run: |
+        set -euo pipefail
+        bin="$HOME/smlnj-${{ inputs.version }}/bin"
+        echo "$bin" >> "$GITHUB_PATH"
+        echo "SMLNJ_BIN=$bin/sml" >> "$GITHUB_ENV"
+        "$bin/sml" @SMLversion

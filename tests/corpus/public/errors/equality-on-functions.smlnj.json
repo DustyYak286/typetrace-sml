@@ -1,0 +1,85 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "same",
+      "type": "''a * ''a -> bool",
+      "normalized": "''a * ''a -> bool"
+    },
+    {
+      "chunk": 3,
+      "name": "sameAt",
+      "type": "('a -> ''b) * ('a -> ''b) * 'a -> bool",
+      "normalized": "('a -> ''b) * ('a -> ''b) * 'a -> bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 2,
+      "column": 21,
+      "endLine": 2,
+      "endColumn": 21,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 36,
+      "headline": "operator and operand do not agree [equality type required]",
+      "text": "operator and operand do not agree [equality type required]\n  operator domain: ''Z * ''Z\n  operand:         ('Y -> 'Y) * ('X -> 'X)\n  in expression: same ((fn x => x),(fn x => x))"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 46,
+      "headline": "operator and operand do not agree [equality type required]",
+      "text": "operator and operand do not agree [equality type required]\n  operator domain: ''Z * ''Z\n  operand:         ('Y[INT] -> 'Y[INT]) * ('X[INT] -> 'X[INT])\n  in expression: (fn x => x + 1) = (fn y => y + 1)"
+    },
+    {
+      "chunk": 3,
+      "severity": "warning",
+      "line": 7,
+      "column": 28,
+      "endLine": 7,
+      "endColumn": 28,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 106,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 155,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 214,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

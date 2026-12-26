@@ -1,0 +1,128 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "it",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 1,
+      "name": "it",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 2,
+      "name": "it",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 3,
+      "name": "it",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 4,
+      "name": "it",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 5,
+      "name": "it",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 6,
+      "name": "it",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 7,
+      "name": "it",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 8,
+      "name": "it",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 9,
+      "name": "it",
+      "type": "unit",
+      "normalized": "unit"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 85,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 93,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 113,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 122,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 133,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 157,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 172,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 202,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 231,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

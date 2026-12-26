@@ -1,0 +1,80 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "deal",
+      "type": "'a list * 'a list * 'a list -> 'a list * 'a list",
+      "normalized": "'a list * 'a list * 'a list -> 'a list * 'a list"
+    },
+    {
+      "chunk": 1,
+      "name": "weave",
+      "type": "int list * int list -> int list",
+      "normalized": "int list * int list -> int list"
+    },
+    {
+      "chunk": 2,
+      "name": "sort",
+      "type": "int list -> int list",
+      "normalized": "int list -> int list"
+    },
+    {
+      "chunk": 3,
+      "name": "sorted",
+      "type": "int list -> bool",
+      "normalized": "int list -> bool"
+    },
+    {
+      "chunk": 4,
+      "name": "s",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 5,
+      "name": "ok",
+      "type": "bool",
+      "normalized": "bool"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 166,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 362,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 520,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 605,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 638,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

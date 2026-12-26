@@ -1,0 +1,66 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 15,
+      "column": 1,
+      "endLine": 22,
+      "endColumn": 4,
+      "headline": "type code does not match definitional specification",
+      "text": "type code does not match definitional specification"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 25,
+      "column": 1,
+      "endLine": 32,
+      "endColumn": 4,
+      "headline": "type code does not match definitional specification",
+      "text": "type code does not match definitional specification"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 25,
+      "column": 1,
+      "endLine": 32,
+      "endColumn": 4,
+      "headline": "value type in structure does not match signature spec",
+      "text": "value type in structure does not match signature spec\n    name: add\n  spec:   'a ?.Loose.ledger -> 'a ?.Loose.line -> 'a ?.Loose.ledger\n  actual: 'a list -> 'a -> 'a list"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature LEDGER = sig\n  type code = int\n  type 'a line = 'a * code\n  type 'a ledger\n  val blank : 'a ledger\n  val add : 'a ledger -> 'a line -> 'a ledger\n  val newest : 'a ledger -> code option\nend"
+      ]
+    },
+    {
+      "offset": 492,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 727,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 916,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure ByNumber : LEDGER"
+      ]
+    }
+  ]
+}

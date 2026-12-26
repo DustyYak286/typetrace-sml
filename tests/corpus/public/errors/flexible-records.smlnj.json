@@ -1,0 +1,93 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "a2",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "second",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 5,
+      "name": "c2",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 5,
+      "endLine": 3,
+      "endColumn": 19,
+      "headline": "operator and operand do not agree [record labels]",
+      "text": "operator and operand do not agree [record labels]\n  operator domain: {a:'Y; 'Z}\n  operand:         {b:'X[INT]}\n  in expression: (fn {a=a,...} => a) {b=1}"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 22,
+      "headline": "operator and operand do not agree [record labels]",
+      "text": "operator and operand do not agree [record labels]\n  operator domain: {3:'Y; 'Z}\n  operand:         'X[INT] * 'W[INT]\n  in expression: (fn {3=3,...} => 3) (1,2)"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 9,
+      "column": 9,
+      "endLine": 9,
+      "endColumn": 38,
+      "headline": "case object and rules do not agree [record labels]",
+      "text": "case object and rules do not agree [record labels]\n  rule domain: {a:'Y; 'Z}\n  object: {b:'X[INT]}\n  in expression: (case {b=1}                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of {a=a,...} => a)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 124,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 152,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 187,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 211,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 262,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

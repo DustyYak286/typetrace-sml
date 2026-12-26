@@ -1,0 +1,165 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "three",
+      "type": "IntPair.left",
+      "normalized": "IntPair.left"
+    },
+    {
+      "chunk": 4,
+      "name": "swapped",
+      "type": "IntPair.left * IntPair.left",
+      "normalized": "IntPair.left * IntPair.left"
+    },
+    {
+      "chunk": 6,
+      "name": "four",
+      "type": "Seen.right",
+      "normalized": "Seen.right"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 7,
+      "severity": "error",
+      "line": 31,
+      "column": 1,
+      "endLine": 36,
+      "endColumn": 4,
+      "headline": "type sharing violation: left # right",
+      "text": "type sharing violation: left # right"
+    },
+    {
+      "chunk": 11,
+      "severity": "error",
+      "line": 45,
+      "column": 1,
+      "endLine": 50,
+      "endColumn": 4,
+      "headline": "type sharing violation: left # right",
+      "text": "type sharing violation: left # right"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature PAIR = sig\n  type left\n  type right\n  val swap : left * left -> left * left\n  \n  sharing type right = left\nend"
+      ]
+    },
+    {
+      "offset": 243,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature INT_PAIR = sig\n  type left = int\n  type right\n  val swap : left * left -> left * left\n  \n  sharing type right = left\nend"
+      ]
+    },
+    {
+      "offset": 293,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntPair : INT_PAIR"
+      ]
+    },
+    {
+      "offset": 402,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 433,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 468,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Seen : INT_PAIR"
+      ]
+    },
+    {
+      "offset": 573,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 600,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 751,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Swapper(P: sig\n  type left = int\n  type right\n  val swap : left * left -> left * left\n  \n  sharing type right = left\nend) : sig\n  val back : P.left\nend"
+      ]
+    },
+    {
+      "offset": 820,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Back : sig\n  val back : P.left\nend"
+      ]
+    },
+    {
+      "offset": 856,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature BOTH = sig\n  type left = int\n  type right = string\n  val swap : left * left -> left * left\n  \n  sharing type right = left\nend"
+      ]
+    },
+    {
+      "offset": 1009,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1164,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Label(X: sig\n  type t = int\n  val name : string\nend) : sig\n  val label : X.t * string\nend"
+      ]
+    },
+    {
+      "offset": 1353,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype suit = Hearts | Spades"
+      ]
+    },
+    {
+      "offset": 1438,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Cards : sig\n  datatype suit = datatype suit = Hearts | Spades\n  type card\nend"
+      ]
+    },
+    {
+      "offset": 1576,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Deck : sig\n  datatype suit = datatype suit = Hearts | Spades\n  type card\nend"
+      ]
+    }
+  ]
+}

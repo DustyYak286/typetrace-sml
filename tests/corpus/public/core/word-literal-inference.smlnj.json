@@ -1,0 +1,80 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "small",
+      "type": "word",
+      "normalized": "word"
+    },
+    {
+      "chunk": 1,
+      "name": "byte",
+      "type": "Word8.word",
+      "normalized": "Word8.word"
+    },
+    {
+      "chunk": 2,
+      "name": "choose",
+      "type": "word -> bool",
+      "normalized": "word -> bool"
+    },
+    {
+      "chunk": 3,
+      "name": "chooseByte",
+      "type": "Word8.word -> bool",
+      "normalized": "Word8.word -> bool"
+    },
+    {
+      "chunk": 4,
+      "name": "words",
+      "type": "word list",
+      "normalized": "word list"
+    },
+    {
+      "chunk": 5,
+      "name": "integers",
+      "type": "IntInf.int list",
+      "normalized": "IntInf.int list"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 102,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 131,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 173,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 240,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 264,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

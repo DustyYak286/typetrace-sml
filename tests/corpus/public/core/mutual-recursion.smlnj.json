@@ -1,0 +1,86 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "even",
+      "type": "int -> bool",
+      "normalized": "int -> bool"
+    },
+    {
+      "chunk": 0,
+      "name": "odd",
+      "type": "int -> bool",
+      "normalized": "int -> bool"
+    },
+    {
+      "chunk": 1,
+      "name": "evens",
+      "type": "'a list -> 'a list",
+      "normalized": "'a list -> 'a list"
+    },
+    {
+      "chunk": 1,
+      "name": "odds",
+      "type": "'a list -> 'a list",
+      "normalized": "'a list -> 'a list"
+    },
+    {
+      "chunk": 2,
+      "name": "countDown",
+      "type": "int -> int list",
+      "normalized": "int -> int list"
+    },
+    {
+      "chunk": 2,
+      "name": "countUp",
+      "type": "int -> int list",
+      "normalized": "int -> int list"
+    },
+    {
+      "chunk": 3,
+      "name": "e",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 4,
+      "name": "picked",
+      "type": "int list",
+      "normalized": "int list"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 149,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 250,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 372,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 389,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

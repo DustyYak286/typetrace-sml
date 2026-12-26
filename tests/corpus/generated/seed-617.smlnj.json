@@ -1,0 +1,34 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 11,
+      "endLine": 5,
+      "endColumn": 50,
+      "headline": "types of rules do not agree [tycon mismatch]",
+      "text": "types of rules do not agree [tycon mismatch]\n  earlier rule(s): bool -> bool\n  this rule: bool -> string\n  in rule: _ => \"sml\""
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 60,
+      "headline": "expression does not match constraint [tycon mismatch]",
+      "text": "expression does not match constraint [tycon mismatch]\n  expression: bool\n  constraint: string\n  in expression: (case false                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of true => true   | _ => \"sml\"): string"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

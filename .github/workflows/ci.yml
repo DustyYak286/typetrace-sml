@@ -1,0 +1,74 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  # Also started by the "Oracle snapshots" workflow after it pushes refreshed
+  # snapshots (pushes made with GITHUB_TOKEN do not start workflows).
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - name: Install SML/NJ 110.99.3 (the oracle of record)
+        uses: ./.github/actions/setup-smlnj
+      - run: pnpm install --frozen-lockfile
+      - name: Format
+        run: pnpm format:check
+      - name: Typecheck
+        run: pnpm typecheck
+      - name: required.json only grows (append-only ratchet)
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.base_ref }}
+        run: |
+          git fetch --no-tags --depth=1 origin "+refs/heads/$BASE:refs/remotes/origin/$BASE"
+          pnpm ratchet "origin/$BASE"
+      - name: Unit and differential tests
+        run: pnpm test
+      - name: Oracle snapshots are up to date
+        run: |
+          pnpm oracle verify --public || {
+            echo "::error::Snapshots are stale or were made by another SML/NJ. The 'Oracle snapshots' workflow refreshes them with 110.99.3 on branch pushes; pull its commit (or run it from the Actions tab)."
+            exit 1
+          }
+      - name: Build the website
+        run: pnpm --filter @typetrace/web build
+      - name: End-to-end tests (once apps/web has an e2e script)
+        run: |
+          if node -e "process.exit(require('./apps/web/package.json').scripts?.e2e ? 0 : 1)"; then
+            pnpm --filter @typetrace/web exec playwright install --with-deps chromium
+            pnpm --filter @typetrace/web e2e
+          else
+            echo "apps/web has no e2e script yet; skipping"
+          fi
+      - name: Scoreboard (informational)
+        run: pnpm scoreboard
+
+  oracle-versions:
+    # Informational: how Ubuntu's SML/NJ 110.79 (its
+    # package) differs from the 110.99.3 snapshots. See docs/ORACLE-QUIRKS.md.
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - name: Install SML/NJ 110.79 (Ubuntu)
+        run: sudo apt-get update && sudo apt-get install -y smlnj && sml @SMLversion
+      - run: pnpm install --frozen-lockfile
+      - name: Differences between 110.79 and the snapshots
+        run: pnpm oracle diff --public --markdown | tee -a "$GITHUB_STEP_SUMMARY"

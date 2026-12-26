@@ -1,0 +1,151 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "len",
+      "type": "'a list -> int",
+      "normalized": "'a list -> int"
+    },
+    {
+      "chunk": 1,
+      "name": "sum",
+      "type": "int list -> int",
+      "normalized": "int list -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "append",
+      "type": "'a list * 'a list -> 'a list",
+      "normalized": "'a list * 'a list -> 'a list"
+    },
+    {
+      "chunk": 3,
+      "name": "reverse",
+      "type": "'a list -> 'a list",
+      "normalized": "'a list -> 'a list"
+    },
+    {
+      "chunk": 4,
+      "name": "member",
+      "type": "''a * ''a list -> bool",
+      "normalized": "''a * ''a list -> bool"
+    },
+    {
+      "chunk": 5,
+      "name": "zip",
+      "type": "'a list * 'b list -> ('a * 'b) list",
+      "normalized": "'a list * 'b list -> ('a * 'b) list"
+    },
+    {
+      "chunk": 6,
+      "name": "lookAndSay",
+      "type": "int list -> int list",
+      "normalized": "int list -> int list"
+    },
+    {
+      "chunk": 7,
+      "name": "xs",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 8,
+      "name": "strs",
+      "type": "string list",
+      "normalized": "string list"
+    },
+    {
+      "chunk": 9,
+      "name": "nested",
+      "type": "int list list",
+      "normalized": "int list list"
+    },
+    {
+      "chunk": 10,
+      "name": "empty",
+      "type": "'a list",
+      "normalized": "'a list"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 4,
+      "severity": "warning",
+      "line": 16,
+      "column": 29,
+      "endLine": 16,
+      "endColumn": 29,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 72,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 119,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 193,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 317,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 399,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 494,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 744,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 770,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 793,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 825,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

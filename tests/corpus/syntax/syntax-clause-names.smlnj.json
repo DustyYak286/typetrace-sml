@@ -1,0 +1,37 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "lenFixed",
+      "type": "'a list -> int",
+      "normalized": "'a list -> int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 34,
+      "headline": "clauses do not all have same function name",
+      "text": "clauses do not all have same function name"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 120,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

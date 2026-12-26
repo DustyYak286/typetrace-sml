@@ -1,0 +1,64 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 9,
+      "column": 1,
+      "endLine": 13,
+      "endColumn": 4,
+      "headline": "type id must be an equality type",
+      "text": "type id must be an equality type"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 21,
+      "column": 5,
+      "endLine": 21,
+      "endColumn": 39,
+      "headline": "operator and operand do not agree [equality type required]",
+      "text": "operator and operand do not agree [equality type required]\n  operator domain: ''Z * ''Z\n  operand:         Token.token * Token.token\n  in expression: Token.make 1 = Token.make 1"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ID = sig\n  eqtype id\n  val make : int -> id\nend"
+      ]
+    },
+    {
+      "offset": 222,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 319,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature TOKEN = sig\n  type token\n  val make : int -> token\nend"
+      ]
+    },
+    {
+      "offset": 385,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Token : TOKEN"
+      ]
+    },
+    {
+      "offset": 456,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

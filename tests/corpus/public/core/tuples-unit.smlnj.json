@@ -1,0 +1,188 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "p",
+      "type": "int * string",
+      "normalized": "int * string"
+    },
+    {
+      "chunk": 1,
+      "name": "q",
+      "type": "bool * (real * char) * int list",
+      "normalized": "bool * (real * char) * int list"
+    },
+    {
+      "chunk": 2,
+      "name": "first",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "second",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 4,
+      "name": "inner",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 5,
+      "name": "swap",
+      "type": "'a * 'b -> 'b * 'a",
+      "normalized": "'a * 'b -> 'b * 'a"
+    },
+    {
+      "chunk": 6,
+      "name": "addPair",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    },
+    {
+      "chunk": 7,
+      "name": "fst3",
+      "type": "'a * 'b * 'c -> 'a",
+      "normalized": "'a * 'b * 'c -> 'a"
+    },
+    {
+      "chunk": 8,
+      "name": "nest",
+      "type": "'a -> ('a * 'a) * 'a",
+      "normalized": "'a -> ('a * 'a) * 'a"
+    },
+    {
+      "chunk": 9,
+      "name": "u",
+      "type": "unit",
+      "normalized": "unit"
+    },
+    {
+      "chunk": 10,
+      "name": "ignoreArg",
+      "type": "unit -> int",
+      "normalized": "unit -> int"
+    },
+    {
+      "chunk": 11,
+      "name": "five",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 12,
+      "name": "asRecord",
+      "type": "string * string",
+      "normalized": "string * string"
+    },
+    {
+      "chunk": 13,
+      "name": "same",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 14,
+      "name": "distance",
+      "type": "(real * real) * (real * real) -> real",
+      "normalized": "(real * real) * (real * real) -> real"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 78,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 112,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 130,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 149,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 172,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 198,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 226,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 250,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 276,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 288,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 310,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 335,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 370,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 404,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

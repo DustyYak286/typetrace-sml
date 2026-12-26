@@ -1,0 +1,193 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "id",
+      "type": "'a -> 'a",
+      "normalized": "'a -> 'a"
+    },
+    {
+      "chunk": 1,
+      "name": "idList",
+      "type": "?.X1 list -> ?.X1 list",
+      "normalized": "?.X1 list -> ?.X1 list"
+    },
+    {
+      "chunk": 2,
+      "name": "idListEta",
+      "type": "'a list -> 'a list",
+      "normalized": "'a list -> 'a list"
+    },
+    {
+      "chunk": 3,
+      "name": "idListFun",
+      "type": "'a list -> 'a list",
+      "normalized": "'a list -> 'a list"
+    },
+    {
+      "chunk": 4,
+      "name": "empties",
+      "type": "'a list",
+      "normalized": "'a list"
+    },
+    {
+      "chunk": 5,
+      "name": "noneVal",
+      "type": "'a option",
+      "normalized": "'a option"
+    },
+    {
+      "chunk": 6,
+      "name": "r",
+      "type": "?.X1 option ref",
+      "normalized": "?.X1 option ref"
+    },
+    {
+      "chunk": 7,
+      "name": "appended",
+      "type": "?.X1 list",
+      "normalized": "?.X1 list"
+    },
+    {
+      "chunk": 8,
+      "name": "pair",
+      "type": "('a -> 'a) * int list",
+      "normalized": "('a -> 'a) * int list"
+    },
+    {
+      "chunk": 9,
+      "name": "used",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 10,
+      "name": "partial",
+      "type": "?.X1 list -> ?.X1 list",
+      "normalized": "?.X1 list -> ?.X1 list"
+    },
+    {
+      "chunk": 11,
+      "name": "partialFixed",
+      "type": "int list -> int list",
+      "normalized": "int list -> int list"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "warning",
+      "line": 3,
+      "column": 5,
+      "endLine": 3,
+      "endColumn": 20,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 6,
+      "severity": "warning",
+      "line": 8,
+      "column": 5,
+      "endLine": 8,
+      "endColumn": 17,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 7,
+      "severity": "warning",
+      "line": 9,
+      "column": 5,
+      "endLine": 9,
+      "endColumn": 23,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 10,
+      "severity": "warning",
+      "line": 12,
+      "column": 5,
+      "endLine": 12,
+      "endColumn": 41,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 93,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 114,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 150,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 180,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 198,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 218,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 236,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 260,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 299,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 331,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 373,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

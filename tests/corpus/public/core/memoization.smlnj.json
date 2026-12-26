@@ -1,0 +1,103 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "memoize",
+      "type": "(''a -> 'b) -> ''a -> 'b",
+      "normalized": "(''a -> 'b) -> ''a -> 'b"
+    },
+    {
+      "chunk": 1,
+      "name": "slowSquare",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "fastSquare",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 3,
+      "name": "a",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 4,
+      "name": "b",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 5,
+      "name": "fib",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 6,
+      "name": "f40",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 7,
+      "column": 38,
+      "endLine": 7,
+      "endColumn": 38,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 286,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 318,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 355,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 378,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 401,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 657,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

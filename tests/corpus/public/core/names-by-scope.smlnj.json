@@ -1,0 +1,121 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "describe",
+      "type": "exn -> string",
+      "normalized": "exn -> string"
+    },
+    {
+      "chunk": 4,
+      "name": "isRed",
+      "type": "Color.t -> bool",
+      "normalized": "Color.t -> bool"
+    },
+    {
+      "chunk": 6,
+      "name": "area",
+      "type": "shape -> int",
+      "normalized": "shape -> int"
+    },
+    {
+      "chunk": 7,
+      "name": "<>",
+      "type": "'a * 'b -> bool",
+      "normalized": "'a * 'b -> bool"
+    },
+    {
+      "chunk": 8,
+      "name": "differ",
+      "type": "'a -> 'b -> bool",
+      "normalized": "'a -> 'b -> bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 4,
+      "severity": "warning",
+      "line": 10,
+      "column": 33,
+      "endLine": 10,
+      "endColumn": 54,
+      "headline": "match nonexhaustive",
+      "text": "match nonexhaustive\n          Red => ...\n  "
+    },
+    {
+      "chunk": 6,
+      "severity": "warning",
+      "line": 12,
+      "column": 61,
+      "endLine": 12,
+      "endColumn": 75,
+      "headline": "match nonexhaustive",
+      "text": "match nonexhaustive\n          Circle => ...\n  "
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Stack : sig\n  exception Empty\nend"
+      ]
+    },
+    {
+      "offset": 265,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Queue : sig\n  exception Empty\nend"
+      ]
+    },
+    {
+      "offset": 311,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 416,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Color : sig\n  datatype t = Blue | Green | Red\nend"
+      ]
+    },
+    {
+      "offset": 478,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 537,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype shape = Circle | Square"
+      ]
+    },
+    {
+      "offset": 571,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 648,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 674,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

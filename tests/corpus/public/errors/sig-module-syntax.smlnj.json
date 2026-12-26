@@ -1,0 +1,245 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 21,
+      "name": "same",
+      "type": "A1.d list",
+      "normalized": "A1.d list"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 8,
+      "column": 1,
+      "endLine": 8,
+      "endColumn": 82,
+      "headline": "type v does not match definitional specification",
+      "text": "type v does not match definitional specification"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 15,
+      "column": 5,
+      "endLine": 15,
+      "endColumn": 35,
+      "headline": "operator and operand do not agree [equality type required]",
+      "text": "operator and operand do not agree [equality type required]\n  operator domain: ''Z * ''Z\n  operand:         Reals.t * Reals.t\n  in expression: R nil = R nil"
+    },
+    {
+      "chunk": 8,
+      "severity": "error",
+      "line": 21,
+      "column": 18,
+      "endLine": 21,
+      "endColumn": 40,
+      "headline": "unbound functor: Id in path Hidden.Id",
+      "text": "unbound functor: Id in path Hidden.Id"
+    },
+    {
+      "chunk": 10,
+      "severity": "error",
+      "line": 26,
+      "column": 21,
+      "endLine": 26,
+      "endColumn": 42,
+      "headline": "unbound functor: Idd in path Make.Idd",
+      "text": "unbound functor: Idd in path Make.Idd"
+    },
+    {
+      "chunk": 11,
+      "severity": "error",
+      "line": 28,
+      "column": 25,
+      "endLine": 28,
+      "endColumn": 46,
+      "headline": "unbound structure: Maker in path Maker.Id",
+      "text": "unbound structure: Maker in path Maker.Id"
+    },
+    {
+      "chunk": 14,
+      "severity": "error",
+      "line": 37,
+      "column": 19,
+      "endLine": 37,
+      "endColumn": 55,
+      "headline": "value type in structure does not match signature spec",
+      "text": "value type in structure does not match signature spec\n    name: y\n  spec:   string\n  actual: int"
+    },
+    {
+      "chunk": 20,
+      "severity": "error",
+      "line": 50,
+      "column": 13,
+      "endLine": 50,
+      "endColumn": 25,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: A1.d * A1.d list\n  operand:         A1.d * A2.d list\n  in expression: B1.v :: D :: nil"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature WRAP = sig\n  datatype t = C of u\n  type u = int\n  type v = bool\nend"
+      ]
+    },
+    {
+      "offset": 292,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 387,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Good : WRAP"
+      ]
+    },
+    {
+      "offset": 472,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature REALS = sig\n  datatype t = R of u\n  type u = real list\nend"
+      ]
+    },
+    {
+      "offset": 618,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Reals : REALS"
+      ]
+    },
+    {
+      "offset": 704,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 752,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Make : sig\n  functor Id : <fctsig>\n  val version : int\nend"
+      ]
+    },
+    {
+      "offset": 885,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Hidden : sig\n  val version : int\nend"
+      ]
+    },
+    {
+      "offset": 938,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 991,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Kept : sig end"
+      ]
+    },
+    {
+      "offset": 1030,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1139,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1198,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Outer(X: sig\n  type t\nend) : sig\n  functor Inner : <fctsig>\nend"
+      ]
+    },
+    {
+      "offset": 1392,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Strings : sig\n  functor Inner : <fctsig>\nend"
+      ]
+    },
+    {
+      "offset": 1448,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1516,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Right : sig\n  val z : X.t list\nend"
+      ]
+    },
+    {
+      "offset": 1576,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Outer2(X: sig end) : sig\n  type d\n  functor Inner : <fctsig>\nend"
+      ]
+    },
+    {
+      "offset": 1760,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure A1 : sig\n  datatype d = D\n  functor Inner : <fctsig>\nend"
+      ]
+    },
+    {
+      "offset": 1796,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure A2 : sig\n  datatype d = D\n  functor Inner : <fctsig>\nend"
+      ]
+    },
+    {
+      "offset": 1832,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure B1 : sig\n  val v : <resultStr>.d\nend"
+      ]
+    },
+    {
+      "offset": 1870,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1908,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

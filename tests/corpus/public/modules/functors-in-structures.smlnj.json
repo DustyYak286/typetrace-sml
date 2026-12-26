@@ -1,0 +1,216 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "p",
+      "type": "P.u",
+      "normalized": "P.u"
+    },
+    {
+      "chunk": 6,
+      "name": "c",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 16,
+      "name": "z",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 17,
+      "name": "sum",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 21,
+      "name": "v",
+      "type": "O3.d",
+      "normalized": "O3.d"
+    },
+    {
+      "chunk": 22,
+      "name": "n",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Make : sig\n  functor Pair : <fctsig>\n  val version : int\nend"
+      ]
+    },
+    {
+      "offset": 329,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure P : sig\n  type u = int * int\n  val y : u\nend"
+      ]
+    },
+    {
+      "offset": 391,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 404,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Two : sig\n  functor G : <fctsig>\n  functor F : <fctsig>\n  structure H : <sig>\nend"
+      ]
+    },
+    {
+      "offset": 587,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure L : sig\n  type v = string list\nend"
+      ]
+    },
+    {
+      "offset": 638,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure C : sig\n  val next : int\nend"
+      ]
+    },
+    {
+      "offset": 773,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 790,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Q : sig\n  functor Pair : <fctsig>\n  val version : int\n  structure R : <sig>\nend"
+      ]
+    },
+    {
+      "offset": 933,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "opening Two\n  functor G : (Y: <sig>) : <sig>\n  functor F : (X: <sig>) : <sig>\n  structure H : sig\n                  type v = bool list\n                end"
+      ]
+    },
+    {
+      "offset": 943,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure M : sig\n  val a : int\nend"
+      ]
+    },
+    {
+      "offset": 973,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Outer(X: sig end) : sig\n  functor Inner : <fctsig>\nend"
+      ]
+    },
+    {
+      "offset": 1107,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure O : sig\n  functor Inner : <fctsig>\nend"
+      ]
+    },
+    {
+      "offset": 1141,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure I : sig\n  val z : int\nend"
+      ]
+    },
+    {
+      "offset": 1177,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Outer2(X: sig\n  type t\n  val x : t\nend) : sig\n  functor Inner : <fctsig>\nend"
+      ]
+    },
+    {
+      "offset": 1481,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure O2 : sig\n  functor Inner : <fctsig>\nend"
+      ]
+    },
+    {
+      "offset": 1540,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure I2 : sig\n  val z : X.t list\nend"
+      ]
+    },
+    {
+      "offset": 1588,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1602,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1635,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Outer3(X: sig end) : sig\n  type d\n  functor Inner : <fctsig>\nend"
+      ]
+    },
+    {
+      "offset": 1836,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure O3 : sig\n  datatype d = D of int\n  functor Inner : <fctsig>\nend"
+      ]
+    },
+    {
+      "offset": 1872,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure I3 : sig\n  val v : <resultStr>.d\nend"
+      ]
+    },
+    {
+      "offset": 1910,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1924,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

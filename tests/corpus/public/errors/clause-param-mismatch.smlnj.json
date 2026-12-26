@@ -1,0 +1,40 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 26,
+      "headline": "parameter or result constraints of clauses do not agree [overload - bad instantiation]",
+      "text": "parameter or result constraints of clauses do not agree [overload - bad instantiation]\n  this clause:      'Z list -> 'Y\n  previous clauses:      'X[INT] -> 'Y\n  in declaration: describe = (fn 0 => \"zero\"  | nil => \"empty\")"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 7,
+      "endColumn": 16,
+      "headline": "match redundant",
+      "text": "match redundant\n          (x,y) => ...\n    -->   x => ...\n  "
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 138,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

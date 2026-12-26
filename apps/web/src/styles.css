@@ -1,0 +1,1517 @@
+/* TypeTrace website styles. Colours are tokens so light and dark share every rule. */
+
+:root {
+  color-scheme: light;
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-sunken: #f0f2f5;
+  --fg: #1b1d22;
+  --muted: #5f6672;
+  --line: #e1e4e9;
+  --line-strong: #c9ced6;
+  --accent: #3b5bdb;
+  --accent-fg: #ffffff;
+  --accent-soft: rgba(59, 91, 219, 0.14);
+  --focus-bg: rgba(59, 91, 219, 0.16);
+  --expected: #0c8577;
+  --expected-bg: rgba(12, 133, 119, 0.15);
+  --actual: #c2410c;
+  --actual-bg: rgba(194, 65, 12, 0.14);
+  --error: #d92d2d;
+  --error-bg: rgba(217, 45, 45, 0.1);
+  --warning: #b7791f;
+  --warning-bg: rgba(232, 164, 0, 0.14);
+  --ok: #237032;
+  --selection: rgba(59, 91, 219, 0.22);
+  --active-line: rgba(0, 0, 0, 0.025);
+  --bracket-match: rgba(59, 91, 219, 0.2);
+  --tv-hl: rgba(194, 37, 92, 0.16);
+  --shadow: 0 6px 24px rgba(20, 24, 33, 0.12);
+
+  --syn-keyword: #7c3aed;
+  --syn-comment: #858b96;
+  --syn-string: #2f7d32;
+  --syn-number: #b4530a;
+  --syn-type: #0a6372;
+  --syn-tyvar: #c2255c;
+  --syn-constructor: #1864ab;
+  --syn-namespace: #5c6bc0;
+  --syn-definition: #1b1d22;
+  --syn-operator: #495057;
+  --syn-punctuation: #7d858f;
+
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace;
+  --radius: 12px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --bg: #0f1115;
+    --surface: #171a1f;
+    --surface-raised: #1f232a;
+    --surface-sunken: #13161a;
+    --fg: #e6e8eb;
+    --muted: #9ba2ad;
+    --line: #2a2f37;
+    --line-strong: #3a414b;
+    --accent: #7d97ff;
+    --accent-fg: #0f1115;
+    --accent-soft: rgba(125, 151, 255, 0.16);
+    --focus-bg: rgba(125, 151, 255, 0.22);
+    --expected: #3cc8b4;
+    --expected-bg: rgba(60, 200, 180, 0.18);
+    --actual: #ff9255;
+    --actual-bg: rgba(255, 146, 85, 0.18);
+    --error: #ff6b6b;
+    --error-bg: rgba(255, 107, 107, 0.14);
+    --warning: #f2c94c;
+    --warning-bg: rgba(242, 201, 76, 0.14);
+    --ok: #69db7c;
+    --selection: rgba(125, 151, 255, 0.3);
+    --active-line: rgba(255, 255, 255, 0.03);
+    --bracket-match: rgba(125, 151, 255, 0.28);
+    --tv-hl: rgba(247, 131, 172, 0.22);
+    --shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+
+    --syn-keyword: #c4a7ff;
+    --syn-comment: #7d8590;
+    --syn-string: #8fd18f;
+    --syn-number: #ffb070;
+    --syn-type: #66d9e8;
+    --syn-tyvar: #f783ac;
+    --syn-constructor: #74c0fc;
+    --syn-namespace: #a5b0ff;
+    --syn-definition: #ffffff;
+    --syn-operator: #c1c7cf;
+    --syn-punctuation: #8b939c;
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0f1115;
+  --surface: #171a1f;
+  --surface-raised: #1f232a;
+  --surface-sunken: #13161a;
+  --fg: #e6e8eb;
+  --muted: #9ba2ad;
+  --line: #2a2f37;
+  --line-strong: #3a414b;
+  --accent: #7d97ff;
+  --accent-fg: #0f1115;
+  --accent-soft: rgba(125, 151, 255, 0.16);
+  --focus-bg: rgba(125, 151, 255, 0.22);
+  --expected: #3cc8b4;
+  --expected-bg: rgba(60, 200, 180, 0.18);
+  --actual: #ff9255;
+  --actual-bg: rgba(255, 146, 85, 0.18);
+  --error: #ff6b6b;
+  --error-bg: rgba(255, 107, 107, 0.14);
+  --warning: #f2c94c;
+  --warning-bg: rgba(242, 201, 76, 0.14);
+  --ok: #69db7c;
+  --selection: rgba(125, 151, 255, 0.3);
+  --active-line: rgba(255, 255, 255, 0.03);
+  --bracket-match: rgba(125, 151, 255, 0.28);
+  --tv-hl: rgba(247, 131, 172, 0.22);
+  --shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+
+  --syn-keyword: #c4a7ff;
+  --syn-comment: #7d8590;
+  --syn-string: #8fd18f;
+  --syn-number: #ffb070;
+  --syn-type: #66d9e8;
+  --syn-tyvar: #f783ac;
+  --syn-constructor: #74c0fc;
+  --syn-namespace: #a5b0ff;
+  --syn-definition: #ffffff;
+  --syn-operator: #c1c7cf;
+  --syn-punctuation: #8b939c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  /* Show -> and <> exactly as typed, never as ligature arrows. */
+  font-variant-ligatures: none;
+  font-feature-settings:
+    'liga' 0,
+    'calt' 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+code,
+kbd,
+pre {
+  font-family: var(--font-mono);
+  font-size: 0.93em;
+}
+
+kbd {
+  display: inline-block;
+  padding: 0 5px;
+  border: 1px solid var(--line-strong);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  background: var(--surface-sunken);
+  font-size: 0.85em;
+  line-height: 1.5;
+}
+
+button,
+select,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.tt-btn,
+.tt-stepper button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.tt-icon {
+  flex: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.tt-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.tt-muted {
+  color: var(--muted);
+}
+
+/* ---- buttons --------------------------------------------------------------- */
+
+.tt-btn,
+.tt-stepper button,
+.tt-apply {
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  border-radius: 8px;
+  padding: 5px 12px;
+  min-height: 34px;
+}
+
+.tt-btn:hover:not(:disabled),
+.tt-stepper button:hover:not(:disabled),
+.tt-apply:hover {
+  border-color: var(--accent);
+}
+
+.tt-icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+  font-size: 15px;
+}
+
+.tt-link {
+  border: none;
+  background: none;
+  padding: 0;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* ---- layout ---------------------------------------------------------------- */
+
+.tt-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.tt-top {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.tt-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tt-logo {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: var(--accent);
+  color: var(--accent-fg);
+  font: 600 20px/1 var(--font-mono);
+}
+
+.tt-brand h1 {
+  font-size: 18px;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.tt-tagline {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.tt-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.tt-toast {
+  position: absolute;
+  right: 16px;
+  top: calc(100% + 8px);
+  z-index: 10;
+  max-width: min(520px, calc(100vw - 32px));
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-raised);
+  box-shadow: var(--shadow);
+  font-size: 13.5px;
+}
+
+.tt-toast input {
+  width: 100%;
+  margin-top: 4px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  padding: 4px 6px;
+  background: var(--surface-sunken);
+}
+
+.tt-main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 16px;
+  align-items: start;
+  align-content: start;
+}
+
+.tt-left,
+.tt-right {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.tt-right {
+  transition: opacity 120ms;
+}
+
+.tt-stale {
+  opacity: 0.55;
+}
+
+.tt-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.tt-card h2 {
+  font-size: 15px;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .tt-main {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 12px;
+  }
+}
+
+@media (max-width: 520px) {
+  .tt-top {
+    padding: 10px 12px;
+  }
+  .tt-tagline {
+    display: none;
+  }
+  .tt-stepper {
+    gap: 4px;
+  }
+  .tt-stepper button {
+    padding: 5px 8px;
+  }
+  .tt-step-count {
+    min-width: 0;
+    padding: 0 4px;
+  }
+  .tt-showall {
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+}
+
+/* ---- editor ---------------------------------------------------------------- */
+
+.tt-editor-card {
+  overflow: hidden;
+}
+
+.tt-editor .cm-editor {
+  min-height: 220px;
+  max-height: 65vh;
+}
+
+.tt-editor .cm-scroller {
+  overflow: auto;
+}
+
+.tt-status {
+  border-top: 1px solid var(--line);
+  padding: 6px 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Only "Checking…" ever shows here; the live region stays in the page for screen readers. */
+.tt-status:empty {
+  padding: 0;
+  border-top: none;
+}
+
+.tt-hl-focus {
+  background: var(--focus-bg);
+  box-shadow: inset 0 -2px 0 var(--accent);
+  border-radius: 2px;
+}
+
+.tt-hl-preview {
+  outline: 1px dashed var(--accent);
+  outline-offset: 1px;
+  border-radius: 2px;
+}
+
+.tt-hl-expected {
+  background: var(--expected-bg);
+  box-shadow: inset 0 -2px 0 var(--expected);
+}
+
+.tt-hl-actual {
+  background: var(--actual-bg);
+  box-shadow: inset 0 -2px 0 var(--actual);
+}
+
+.tt-hl-error {
+  text-decoration: underline wavy var(--error);
+  text-decoration-skip-ink: none;
+  text-underline-offset: 4px;
+}
+
+.tt-hl-warning {
+  text-decoration: underline wavy var(--warning);
+  text-decoration-skip-ink: none;
+  text-underline-offset: 4px;
+}
+
+.tt-hl-suspect {
+  outline: 2px solid var(--error);
+  outline-offset: 1px;
+  border-radius: 2px;
+  background: var(--error-bg);
+}
+
+.tt-point {
+  display: inline-block;
+  width: 0.7ch;
+  height: 1.1em;
+  vertical-align: text-bottom;
+  border-radius: 2px;
+  background: var(--error);
+  opacity: 0.75;
+}
+
+.tt-point-warning {
+  background: var(--warning);
+}
+
+.tt-hl-dim {
+  opacity: 0.35;
+  transition: opacity 120ms;
+}
+
+.tt-hover {
+  padding: 6px 10px;
+  font-size: 13.5px;
+  max-width: min(560px, 90vw);
+}
+
+.tt-hover-code {
+  color: var(--fg);
+}
+
+.tt-hover-colon {
+  color: var(--muted);
+}
+
+.tt-hover-type {
+  color: var(--syn-type);
+  font-weight: 600;
+}
+
+/* ---- types (REPL output) --------------------------------------------------- */
+
+.tt-bindings {
+  padding: 12px 14px;
+}
+
+.tt-bindings-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.tt-bindings-head .tt-link {
+  font-size: 13px;
+}
+
+.tt-bindings ul {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+
+.tt-bindings .tt-binding,
+.tt-bindings .tt-reveal {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: none;
+  padding: 3px 6px;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+}
+
+/* Signatures and structures print over several lines, like the REPL. */
+/* Types SML/NJ would not bind (it stops at the first error): kept, but muted. */
+.tt-bindings .tt-bindings-stop {
+  margin: 8px 0 4px;
+  padding: 6px 8px;
+  border-left: 3px solid var(--line-strong);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.tt-bindings .tt-binding-stopped {
+  opacity: 0.75;
+}
+
+.tt-stop-note {
+  margin: -4px 0 10px;
+  font-size: 13px;
+}
+
+.tt-bindings code {
+  white-space: pre-wrap;
+}
+
+.tt-bindings .tt-binding:hover {
+  background: var(--accent-soft);
+}
+
+/* ---- derivation ------------------------------------------------------------ */
+
+.tt-derivation {
+  padding: 12px 14px 14px;
+}
+
+.tt-derivation-title {
+  margin: 4px 0 10px !important;
+  font-size: 16px !important;
+}
+
+.tt-decs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  /* About three rows of chips; long programs scroll inside. */
+  max-height: 104px;
+  overflow-y: auto;
+  padding: 2px 2px 8px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--line);
+}
+
+.tt-dec {
+  flex: none;
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 13px;
+}
+
+.tt-dec[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.tt-dec-icon {
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.tt-dec-error .tt-dec-icon {
+  color: var(--error);
+}
+
+.tt-dec-warning .tt-dec-icon {
+  color: var(--warning);
+}
+
+.tt-stepper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.tt-stepper .tt-step-next {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-fg);
+  font-weight: 600;
+}
+
+.tt-step-count {
+  min-width: 88px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.tt-step-count strong {
+  color: var(--fg);
+}
+
+.tt-showall {
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.tt-progress {
+  height: 3px;
+  margin: -1px 0 0;
+  border-radius: 2px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.tt-progress span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width 120ms;
+}
+
+/* A type in the Types card, blurred until the student presses it or reaches the last step. */
+.tt-reveal {
+  position: relative;
+  border: none;
+  background: none;
+  padding: 2px 4px;
+  border-radius: 6px;
+  text-align: left;
+}
+
+.tt-reveal code {
+  filter: blur(5px);
+  user-select: none;
+}
+
+.tt-reveal:hover {
+  background: var(--surface-sunken);
+}
+
+.tt-reveal::after {
+  content: attr(data-tip);
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 4px);
+  transform: translateX(-50%);
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--fg);
+  color: var(--surface);
+  font: 600 12px/1.6 var(--font-sans);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 100ms;
+  z-index: 3;
+}
+
+.tt-reveal:hover::after,
+.tt-reveal:focus-visible::after {
+  opacity: 1;
+}
+
+/* Over the start of the (full-width) row, where the text is. */
+.tt-bindings .tt-reveal::after {
+  left: 6px;
+  transform: none;
+}
+
+/* The panel holds the floating rule label (.tt-rule). */
+.tt-trace {
+  position: relative;
+}
+
+/*
+ * The lines: fact on the left, why it holds on the right
+ * notes. A long derivation scrolls inside its box instead of stretching the page.
+ */
+.tt-lines {
+  position: relative;
+  container-type: inline-size;
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 4px 0;
+  max-height: max(260px, 56vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.tt-line {
+  position: relative;
+  display: grid;
+  /* The li's font is monospace so --fact-w (in ch) measures the facts exactly. */
+  font: 13.5px/1.5 var(--font-mono);
+  grid-template-columns: min(var(--fact-w, 30ch), 62%) minmax(0, 1fr);
+  column-gap: 16px;
+  align-items: baseline;
+  padding: 3px 8px 3px 0;
+  border-left: 3px solid transparent;
+  border-radius: 0 8px 8px 0;
+}
+
+.tt-line + .tt-line {
+  margin-top: 1px;
+}
+
+.tt-line-main {
+  display: flex;
+  gap: 1ch;
+  align-items: baseline;
+  border: none;
+  background: none;
+  padding: 0;
+  font: inherit;
+  text-align: left;
+  min-width: 0;
+}
+
+.tt-num {
+  flex: none;
+  width: 4ch;
+  text-align: right;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.tt-fact {
+  min-width: 0;
+}
+
+.tt-fact code {
+  font-size: inherit;
+}
+
+.tt-fact-code {
+  color: var(--fg);
+}
+
+.tt-fact-type {
+  color: var(--syn-type);
+}
+
+.tt-tv {
+  color: var(--syn-tyvar);
+  font-weight: 600;
+  border-radius: 3px;
+}
+
+.tt-fact-rel {
+  color: var(--muted);
+}
+
+.tt-fact-clash .tt-fact-type,
+.tt-fact-clash .tt-tv,
+.tt-fact-clash .tt-fact-rel {
+  color: var(--error);
+  font-weight: 600;
+}
+
+.tt-why {
+  font: 13px/1.5 var(--font-sans);
+  color: var(--muted);
+}
+
+.tt-refs {
+  white-space: nowrap;
+}
+
+.tt-refs-from {
+  font-size: 12px;
+}
+
+.tt-ref {
+  border: none;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-radius: 5px;
+  padding: 0 4px;
+  margin-right: 3px;
+  font: 12px var(--font-mono);
+}
+
+.tt-line-current .tt-ref {
+  background: var(--surface);
+}
+
+.tt-ref:hover {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+
+/* The rule of a hovered line (not the current one), over its top right corner. */
+.tt-rule {
+  position: absolute;
+  right: 8px;
+  transform: translateY(calc(-100% + 2px));
+  z-index: 2;
+  padding: 1px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface-raised);
+  box-shadow: var(--shadow);
+  color: var(--fg);
+  font: 12px/1.5 var(--font-sans);
+  white-space: nowrap;
+  pointer-events: none;
+  /* A short wait, so moving the mouse across the lines does not flash labels. */
+  animation: tt-rule-in 80ms 350ms both;
+}
+
+@keyframes tt-rule-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* The current line's rule, spelled out under it. */
+.tt-line-rule {
+  grid-column: 1 / -1;
+  margin: 4px 0 3px 5ch;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: var(--surface);
+  font: 13px/1.45 var(--font-sans);
+  color: var(--muted);
+}
+
+.tt-line-rule strong {
+  color: var(--fg);
+  font-weight: 600;
+}
+
+.tt-line-current {
+  background: var(--focus-bg);
+  border-left-color: var(--accent);
+}
+
+.tt-line-current .tt-why {
+  color: var(--fg);
+}
+
+.tt-line-future {
+  opacity: 0.4;
+}
+
+.tt-line-preview:not(.tt-line-current) {
+  background: var(--surface-sunken);
+  border-left-color: var(--line-strong);
+}
+
+.tt-line-clash {
+  border-left-color: var(--error);
+}
+
+.tt-line-clash.tt-line-current {
+  background: var(--error-bg);
+}
+
+/* Clause headers in a fun with several clauses. */
+.tt-sec {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  align-items: baseline;
+  margin: 10px 0 3px;
+  padding: 6px 0 0 calc(5ch + 3px);
+  border-top: 1px dashed var(--line);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.tt-sec:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+.tt-sec code {
+  color: var(--fg);
+  font-size: 12px;
+}
+
+.tt-sec-future {
+  opacity: 0.4;
+}
+
+/* A narrow panel (a phone, or a small window): the reason goes under its fact. */
+@container (max-width: 520px) {
+  .tt-line {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tt-why {
+    padding-left: 5ch;
+  }
+  .tt-line-rule {
+    margin-left: 5ch;
+  }
+  .tt-sec {
+    padding-left: 0;
+  }
+}
+
+/* ---- type variables ------------------------------------------------------- */
+
+.tt-vars {
+  margin-top: 14px;
+}
+
+.tt-vars h3 {
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+
+.tt-vars p {
+  margin: 0;
+  font-size: 13.5px;
+}
+
+.tt-vars table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 13.5px;
+}
+
+.tt-vars th,
+.tt-vars td {
+  text-align: left;
+  padding: 4px 8px 4px 0;
+  border-bottom: 1px solid var(--line);
+  vertical-align: baseline;
+}
+
+.tt-vars thead th {
+  font-weight: 500;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.tt-vars tbody th {
+  width: 3.5em;
+  padding-left: 6px;
+}
+
+.tt-vars td:last-child {
+  width: 3.5em;
+  padding-right: 0;
+}
+
+.tt-vars-role {
+  color: var(--muted);
+}
+
+.tt-vars-unknown {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.tt-vars-poly {
+  color: var(--ok);
+}
+
+.tt-vars-touched > * {
+  background: var(--focus-bg);
+}
+
+.tt-vars-same > * {
+  opacity: 0.65;
+}
+
+.tt-vars-final {
+  margin-top: 10px !important;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--surface-sunken);
+}
+
+/* ---- notices --------------------------------------------------------------- */
+
+.tt-notice {
+  padding: 16px;
+}
+
+.tt-notice p {
+  margin: 6px 0 0;
+}
+
+.tt-notice-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.tt-notice-crash {
+  border-color: var(--error);
+}
+
+/* ---- diagnostics ----------------------------------------------------------- */
+
+.tt-diags {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tt-diag {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--error);
+  border-radius: var(--radius);
+}
+
+.tt-diag-warning {
+  border-left-color: var(--warning);
+}
+
+.tt-diag-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  border: none;
+  background: none;
+  text-align: left;
+  padding: 10px 14px;
+}
+
+.tt-diag-kind {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--error);
+}
+
+.tt-diag-warning .tt-diag-kind {
+  color: var(--warning);
+}
+
+.tt-diag-message {
+  font-size: 15.5px;
+  font-weight: 600;
+}
+
+.tt-diag-body {
+  padding: 0 14px 12px;
+}
+
+.tt-diag-body h3 {
+  margin: 0 0 4px;
+  font-size: 13.5px;
+}
+
+.tt-diag-detail {
+  margin: 0 0 10px;
+}
+
+.tt-conflict {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+  .tt-conflict {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.tt-evidence {
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+
+.tt-evidence-expected {
+  border-top: 3px solid var(--expected);
+}
+
+.tt-evidence-actual {
+  border-top: 3px solid var(--actual);
+}
+
+.tt-evidence h3 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tt-evidence-expected h3 code {
+  color: var(--expected);
+}
+
+.tt-evidence-actual h3 code {
+  color: var(--actual);
+}
+
+.tt-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  flex: none;
+}
+
+.tt-evidence-expected .tt-swatch {
+  background: var(--expected);
+}
+
+.tt-evidence-actual .tt-swatch {
+  background: var(--actual);
+}
+
+.tt-evidence-summary {
+  margin: 0 0 6px;
+  font-size: 13.5px;
+}
+
+.tt-evidence ol,
+.tt-suspects ol,
+.tt-fixes ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tt-evidence-step,
+.tt-suspect {
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: none;
+  border-radius: 6px;
+  padding: 4px 6px;
+  font-size: 13px;
+}
+
+.tt-evidence-expected .tt-evidence-step:hover {
+  background: var(--expected-bg);
+}
+
+.tt-evidence-actual .tt-evidence-step:hover {
+  background: var(--actual-bg);
+}
+
+.tt-where {
+  color: var(--muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.tt-suspects {
+  margin-bottom: 12px;
+}
+
+.tt-suspect {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tt-suspect:hover {
+  background: var(--error-bg);
+}
+
+.tt-suspect-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  align-items: center;
+}
+
+.tt-score {
+  width: 64px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--surface-sunken);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.tt-score span {
+  display: block;
+  height: 100%;
+  background: var(--error);
+}
+
+.tt-suspect-why {
+  color: var(--muted);
+}
+
+.tt-suspects li + li {
+  border-top: 1px solid var(--line);
+}
+
+.tt-most-likely {
+  font-size: 11.5px;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 0 8px;
+  color: var(--ok);
+  border: 1px solid var(--ok);
+}
+
+.tt-fixes {
+  margin-bottom: 10px;
+}
+
+.tt-fix {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  align-items: center;
+  padding: 4px 6px 6px;
+  font-size: 13.5px;
+}
+
+/* A fix under its suspect is indented, so it reads as belonging to it. */
+.tt-suspects .tt-fix {
+  padding-left: 18px;
+}
+
+.tt-fix code {
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: var(--surface-sunken);
+}
+
+.tt-confidence {
+  font-size: 11.5px;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 1px 8px;
+  background: var(--surface-sunken);
+  border: 1px solid var(--line);
+}
+
+.tt-confidence-likely {
+  color: var(--ok);
+  border-color: var(--ok);
+}
+
+.tt-fix-title {
+  flex: 1;
+  min-width: 12em;
+}
+
+.tt-apply {
+  min-height: 30px;
+  padding: 2px 12px;
+  font-weight: 600;
+}
+
+.tt-diag-actions {
+  margin-bottom: 8px;
+  font-size: 13.5px;
+}
+
+.tt-diag-more {
+  margin-bottom: 6px;
+}
+
+.tt-diag-more .tt-diag-detail {
+  margin: 4px 0 8px;
+  font-size: 14px;
+}
+
+.tt-diag-more summary,
+.tt-smlnj summary {
+  cursor: pointer;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.tt-smlnj pre {
+  margin: 6px 0 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--surface-sunken);
+  border: 1px solid var(--line);
+  overflow-x: auto;
+  font-size: 12.5px;
+}
+
+/* ---- help dialog ----------------------------------------------------------- */
+
+.tt-help {
+  width: min(680px, calc(100vw - 24px));
+  max-height: calc(100vh - 48px);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--fg);
+  box-shadow: var(--shadow);
+}
+
+.tt-help::backdrop {
+  background: rgba(10, 12, 16, 0.45);
+}
+
+.tt-help-body {
+  padding: 16px 20px 20px;
+}
+
+.tt-help-body header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tt-help-body h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.tt-help-body h3 {
+  margin: 16px 0 6px;
+  font-size: 15px;
+}
+
+.tt-help-tips {
+  margin: 8px 0 0;
+  padding-left: 1.2em;
+  font-size: 14px;
+}
+
+.tt-help-tips li {
+  margin: 2px 0;
+}
+
+.tt-help-rules {
+  margin: 0;
+  padding-left: 1.4em;
+  font-size: 14px;
+}
+
+.tt-help-rules li {
+  margin: 3px 0;
+}
+
+.tt-help details {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.tt-help summary {
+  cursor: pointer;
+  color: var(--muted);
+}
+
+.tt-keys td {
+  padding: 3px 12px 3px 0;
+  font-size: 14px;
+}
+
+/* ---- examples dialog ------------------------------------------------------- */
+
+.tt-examples-dialog .tt-help-body {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 50px);
+  padding-bottom: 0;
+}
+
+.tt-ex-search {
+  padding: 10px 0 4px;
+}
+
+.tt-ex-search input {
+  width: 100%;
+  min-height: 38px;
+  padding: 6px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+}
+
+.tt-ex-search p {
+  margin: 6px 0 0;
+  font-size: 13px;
+}
+
+.tt-ex-list {
+  overflow-y: auto;
+  padding-bottom: 16px;
+}
+
+.tt-ex-list h3 {
+  position: sticky;
+  top: 0;
+  margin: 10px 0 4px;
+  padding: 4px 0;
+  background: var(--surface);
+  font-size: 13px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.tt-ex-list ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tt-ex-item {
+  display: block;
+  width: 100%;
+  padding: 7px 10px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: none;
+  color: var(--fg);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.tt-ex-item:hover,
+.tt-ex-item:focus-visible {
+  background: var(--surface-sunken);
+}
+
+.tt-ex-item[aria-current='true'] {
+  border-color: var(--accent);
+}
+
+.tt-ex-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+}
+
+.tt-ex-label {
+  font-weight: 600;
+}
+
+.tt-ex-topic {
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--surface-sunken);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.tt-ex-desc {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 13.5px;
+}

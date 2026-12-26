@@ -1,0 +1,19 @@
+(* Datatypes with type parameters: one, two and nested. *)
+datatype 'a box = Box of 'a;
+datatype ('a, 'b) either = Left of 'a | Right of 'b;
+datatype 'a pairList = PNil | PCons of 'a * 'a * 'a pairList;
+fun unbox (Box x) = x;
+fun mapBox f (Box x) = Box (f x);
+fun either (f, g) (Left x) = f x
+  | either (f, g) (Right y) = g y;
+fun lefts [] = []
+  | lefts (Left x :: rest) = x :: lefts rest
+  | lefts (Right _ :: rest) = lefts rest;
+fun countPairs PNil = 0
+  | countPairs (PCons (_, _, rest)) = 1 + countPairs rest;
+val b = Box 3;
+val bs = mapBox Int.toString b;
+val e1 : (int, string) either = Left 1;
+val mixed = [Left 1, Right "two", Left 3];
+val ls = lefts mixed;
+val nested = Box (Box [1, 2]);

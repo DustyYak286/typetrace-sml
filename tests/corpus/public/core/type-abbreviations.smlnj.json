@@ -1,0 +1,179 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 4,
+      "name": "origin",
+      "type": "unit -> point",
+      "normalized": "unit -> point"
+    },
+    {
+      "chunk": 5,
+      "name": "move",
+      "type": "point * int * int -> point",
+      "normalized": "point * int * int -> point"
+    },
+    {
+      "chunk": 6,
+      "name": "swapPair",
+      "type": "'a pair -> 'a pair",
+      "normalized": "'a pair -> 'a pair"
+    },
+    {
+      "chunk": 7,
+      "name": "p",
+      "type": "point",
+      "normalized": "point"
+    },
+    {
+      "chunk": 8,
+      "name": "q",
+      "type": "point",
+      "normalized": "point"
+    },
+    {
+      "chunk": 9,
+      "name": "names",
+      "type": "name list",
+      "normalized": "name list"
+    },
+    {
+      "chunk": 10,
+      "name": "tbl",
+      "type": "(string,int) table",
+      "normalized": "(string,int) table"
+    },
+    {
+      "chunk": 11,
+      "name": "lookup",
+      "type": "''a * (''a,'b) table -> (''a * 'b) option",
+      "normalized": "''a * (''a,'b) table -> (''a * 'b) option"
+    },
+    {
+      "chunk": 12,
+      "name": "found",
+      "type": "(string * int) option",
+      "normalized": "(string * int) option"
+    },
+    {
+      "chunk": 14,
+      "name": "isPos",
+      "type": "intPred",
+      "normalized": "intPred"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 11,
+      "severity": "warning",
+      "line": 13,
+      "column": 69,
+      "endLine": 13,
+      "endColumn": 69,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type point = int * int"
+      ]
+    },
+    {
+      "offset": 85,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type 'a pair = 'a * 'a"
+      ]
+    },
+    {
+      "offset": 109,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type ('a,'b) table = ('a * 'b) list"
+      ]
+    },
+    {
+      "offset": 147,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type name = string"
+      ]
+    },
+    {
+      "offset": 167,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 199,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 261,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 313,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 337,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 361,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 402,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 446,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 524,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 555,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type intPred = int -> bool"
+      ]
+    },
+    {
+      "offset": 583,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

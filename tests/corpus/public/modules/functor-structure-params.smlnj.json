@@ -1,0 +1,88 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 5,
+      "name": "c",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 8,
+      "name": "four",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature SCORED = sig\n  type item\n  val score : item -> int\nend"
+      ]
+    },
+    {
+      "offset": 125,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Length : SCORED"
+      ]
+    },
+    {
+      "offset": 202,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Distance : SCORED"
+      ]
+    },
+    {
+      "offset": 280,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Both(<param>: sig\n  structure A : <sig>\n  structure B : <sig>\nend) : sig\n  type item\n  val score : item -> int\nend"
+      ]
+    },
+    {
+      "offset": 448,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Mixed : SCORED"
+      ]
+    },
+    {
+      "offset": 543,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 576,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Twice(<param>: sig\n  val f : int -> int\nend) : sig\n  val twice : int -> int\nend"
+      ]
+    },
+    {
+      "offset": 650,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure AddTwo : sig\n  val twice : int -> int\nend"
+      ]
+    },
+    {
+      "offset": 701,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

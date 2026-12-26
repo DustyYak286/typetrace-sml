@@ -1,0 +1,40 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 26,
+      "endLine": 3,
+      "endColumn": 29,
+      "headline": "overloaded variable not defined at type",
+      "text": "overloaded variable not defined at type\n  symbol: div\n  type: real"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 13,
+      "endLine": 5,
+      "endColumn": 16,
+      "headline": "overloaded variable not defined at type",
+      "text": "overloaded variable not defined at type\n  symbol: mod\n  type: real"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 87,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

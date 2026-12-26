@@ -1,0 +1,119 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "c1",
+      "type": "order",
+      "normalized": "order"
+    },
+    {
+      "chunk": 4,
+      "name": "c2",
+      "type": "order",
+      "normalized": "order"
+    },
+    {
+      "chunk": 5,
+      "name": "cmp",
+      "type": "StrOrd.t * StrOrd.t -> order",
+      "normalized": "StrOrd.t * StrOrd.t -> order"
+    },
+    {
+      "chunk": 8,
+      "name": "s1",
+      "type": "IntSet.set",
+      "normalized": "IntSet.set"
+    },
+    {
+      "chunk": 9,
+      "name": "yes",
+      "type": "bool",
+      "normalized": "bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 7,
+      "severity": "warning",
+      "line": 40,
+      "column": 31,
+      "endLine": 40,
+      "endColumn": 31,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ORD = sig\n  type t\n  val compare : t * t -> order\nend"
+      ]
+    },
+    {
+      "offset": 119,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntOrd : ORD?"
+      ]
+    },
+    {
+      "offset": 219,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure StrOrd : ORD?"
+      ]
+    },
+    {
+      "offset": 329,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 362,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 398,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 424,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature SET = sig\n  type elem\n  type set\n  val empty : set\n  val insert : elem * set -> set\n  val member : elem * set -> bool\nend"
+      ]
+    },
+    {
+      "offset": 558,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntSet : SET?"
+      ]
+    },
+    {
+      "offset": 790,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 833,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

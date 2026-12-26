@@ -1,0 +1,68 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 6,
+      "name": "text",
+      "type": "string",
+      "normalized": "string"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ELEM = sig\n  type t\n  val toString : t -> string\nend"
+      ]
+    },
+    {
+      "offset": 140,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature CONTAINER = sig\n  type elem\n  type c\n  val single : elem -> c\n  val items : c -> elem list\nend"
+      ]
+    },
+    {
+      "offset": 246,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Show(<param>: sig\n  structure E : <sig>\n  structure C : <sig>\n  \n  sharing type C.elem = E.t\nend) : sig\n  val show : c -> string\nend"
+      ]
+    },
+    {
+      "offset": 439,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntElem : sig\n  type t = int\n  val toString : int -> string\nend"
+      ]
+    },
+    {
+      "offset": 512,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntBag : sig\n  type elem = int\n  type c = int list\n  val single : 'a -> 'a list\n  val items : 'a -> 'a\nend"
+      ]
+    },
+    {
+      "offset": 612,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure ShowInts : sig\n  val show : c -> string\nend"
+      ]
+    },
+    {
+      "offset": 684,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

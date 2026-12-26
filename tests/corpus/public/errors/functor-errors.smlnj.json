@@ -1,0 +1,157 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 11,
+      "name": "ok",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 5,
+      "column": 17,
+      "endLine": 5,
+      "endColumn": 154,
+      "headline": "type sharing violation: A.t # B.t",
+      "text": "type sharing violation: A.t # B.t"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 7,
+      "column": 1,
+      "endLine": 7,
+      "endColumn": 37,
+      "headline": "unbound left hand side in where type: u",
+      "text": "unbound left hand side in where type: u"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 9,
+      "column": 16,
+      "endLine": 9,
+      "endColumn": 20,
+      "headline": "unbound signature: NOPE",
+      "text": "unbound signature: NOPE"
+    },
+    {
+      "chunk": 6,
+      "severity": "error",
+      "line": 12,
+      "column": 1,
+      "endLine": 12,
+      "endColumn": 68,
+      "headline": "value type in structure does not match signature spec",
+      "text": "value type in structure does not match signature spec\n    name: v\n  spec:   int\n  actual: string"
+    },
+    {
+      "chunk": 8,
+      "severity": "error",
+      "line": 15,
+      "column": 5,
+      "endLine": 15,
+      "endColumn": 29,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: Op.t * Op.t\n  operand:         'Z[INT] * 'Y[INT]\n  in expression: Op.compare (1,2)"
+    },
+    {
+      "chunk": 10,
+      "severity": "error",
+      "line": 18,
+      "column": 16,
+      "endLine": 18,
+      "endColumn": 43,
+      "headline": "unmatched value specification: compare",
+      "text": "unmatched value specification: compare"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ORD = sig\n  type t\n  val compare : t * t -> order\nend"
+      ]
+    },
+    {
+      "offset": 279,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor F(<param>: sig\n  structure A : <sig>\n  structure B : <sig>\n  \n  sharing type B.t = A.t\nend) : sig end"
+      ]
+    },
+    {
+      "offset": 364,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 531,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 581,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 628,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature NS = sig\n  structure S : sig\n                  val v : int\n                end\nend"
+      ]
+    },
+    {
+      "offset": 686,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 767,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Op : ORD"
+      ]
+    },
+    {
+      "offset": 840,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 882,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor H(X: sig\n  type t\n  val compare : t * t -> order\nend) : sig\n  val c : X.t * X.t -> order\nend"
+      ]
+    },
+    {
+      "offset": 934,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 990,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

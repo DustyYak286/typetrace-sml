@@ -1,0 +1,88 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "match",
+      "type": "regexp * char list * (char list -> bool) -> bool",
+      "normalized": "regexp * char list * (char list -> bool) -> bool"
+    },
+    {
+      "chunk": 2,
+      "name": "accepts",
+      "type": "regexp -> string -> bool",
+      "normalized": "regexp -> string -> bool"
+    },
+    {
+      "chunk": 3,
+      "name": "ab",
+      "type": "regexp",
+      "normalized": "regexp"
+    },
+    {
+      "chunk": 4,
+      "name": "yes",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 5,
+      "name": "no",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 6,
+      "name": "either",
+      "type": "bool",
+      "normalized": "bool"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype regexp = Char of char | One | Plus of regexp * regexp | Star of regexp | Times of regexp * regexp | Zero"
+      ]
+    },
+    {
+      "offset": 191,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 612,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 674,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 720,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 749,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 775,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

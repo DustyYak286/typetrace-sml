@@ -1,0 +1,81 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "lookup2",
+      "type": "''a * (''a,'b) table -> (''a * 'b) option",
+      "normalized": "''a * (''a,'b) table -> (''a * 'b) option"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 40,
+      "endLine": 5,
+      "endColumn": 76,
+      "headline": "operator and operand do not agree [UBOUND match]",
+      "text": "operator and operand do not agree [UBOUND match]\n  operator domain: (''Z * 'Y) list\n  operand:         ('k,'v) table\n  in expression: (List.find (fn (k',_) => k' = k)) tbl"
+    },
+    {
+      "chunk": 2,
+      "severity": "warning",
+      "line": 6,
+      "column": 76,
+      "endLine": 6,
+      "endColumn": 76,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 58,
+      "endLine": 8,
+      "endColumn": 63,
+      "headline": "operator and operand do not agree [UBOUND match]",
+      "text": "operator and operand do not agree [UBOUND match]\n  operator domain: ''Z * ''Z\n  operand:         ''Z * 'a\n  in expression: y = x"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 37,
+      "endLine": 8,
+      "endColumn": 67,
+      "headline": "operator and operand do not agree [UBOUND match]",
+      "text": "operator and operand do not agree [UBOUND match]\n  operator domain: ''Z list\n  operand:         'a list\n  in expression: (List.exists (fn y => y = x)) xs"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type ('a,'b) table = ('a * 'b) list"
+      ]
+    },
+    {
+      "offset": 171,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 260,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 345,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

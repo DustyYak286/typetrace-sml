@@ -1,0 +1,111 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 8,
+      "name": "it",
+      "type": "unit",
+      "normalized": "unit"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 7,
+      "column": 24,
+      "endLine": 8,
+      "endColumn": 2,
+      "headline": "syntax error: deleting  IDA SEMICOLON",
+      "text": "syntax error: deleting  IDA SEMICOLON"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 10,
+      "column": 32,
+      "endLine": 11,
+      "endColumn": 2,
+      "headline": "syntax error: deleting  IDA SEMICOLON",
+      "text": "syntax error: deleting  IDA SEMICOLON"
+    },
+    {
+      "chunk": 6,
+      "severity": "error",
+      "line": 13,
+      "column": 1,
+      "endLine": 13,
+      "endColumn": 25,
+      "headline": "syntax error: deleting  IDA STRING",
+      "text": "syntax error: deleting  IDA STRING"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ORD = sig\n  type t\n  val compare : t * t -> order\nend"
+      ]
+    },
+    {
+      "offset": 210,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntOrd : sig\n  type t = int\n  val compare : int * int -> order\nend"
+      ]
+    },
+    {
+      "offset": 280,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Max(O: sig\n  type t\n  val compare : t * t -> order\nend) : sig\n  val max : O.t * O.t -> O.t\nend"
+      ]
+    },
+    {
+      "offset": 377,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 420,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntMaxFixed : sig\n  val max : O.t * O.t -> O.t\nend"
+      ]
+    },
+    {
+      "offset": 458,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 509,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 586,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure ShownFixed : sig\n  val n : int\nend"
+      ]
+    },
+    {
+      "offset": 631,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "declared ShownFixed"
+      ]
+    }
+  ]
+}

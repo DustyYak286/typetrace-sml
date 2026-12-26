@@ -1,0 +1,91 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "fine",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 4,
+      "name": "e",
+      "type": "char",
+      "normalized": "char"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 18,
+      "endLine": 5,
+      "endColumn": 22,
+      "headline": "illegal string escape '\\u0100' is too large",
+      "text": "illegal string escape '\\u0100' is too large"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 7,
+      "column": 24,
+      "endLine": 7,
+      "endColumn": 28,
+      "headline": "illegal string escape '\\256' is too large",
+      "text": "illegal string escape '\\256' is too large"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 9,
+      "column": 22,
+      "endLine": 9,
+      "endColumn": 26,
+      "headline": "illegal string escape '\\u1234' is too large",
+      "text": "illegal string escape '\\u1234' is too large"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 9,
+      "column": 20,
+      "endLine": 9,
+      "endColumn": 28,
+      "headline": "character constant not length 1",
+      "text": "character constant not length 1"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 136,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 174,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 216,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 258,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

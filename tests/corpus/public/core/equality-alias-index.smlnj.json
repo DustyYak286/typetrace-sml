@@ -1,0 +1,117 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "eq",
+      "type": "''a * ''a -> bool",
+      "normalized": "''a * ''a -> bool"
+    },
+    {
+      "chunk": 1,
+      "name": "alias",
+      "type": "''a * ''a -> bool",
+      "normalized": "''a * ''a -> bool"
+    },
+    {
+      "chunk": 2,
+      "name": "same",
+      "type": "''a -> bool",
+      "normalized": "''a -> bool"
+    },
+    {
+      "chunk": 3,
+      "name": "localSame",
+      "type": "''a -> bool",
+      "normalized": "''a -> bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 2,
+      "column": 10,
+      "endLine": 2,
+      "endColumn": 14,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 1,
+      "severity": "warning",
+      "line": 3,
+      "column": 13,
+      "endLine": 3,
+      "endColumn": 15,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 2,
+      "severity": "warning",
+      "line": 4,
+      "column": 15,
+      "endLine": 4,
+      "endColumn": 20,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 3,
+      "severity": "warning",
+      "line": 5,
+      "column": 66,
+      "endLine": 5,
+      "endColumn": 72,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 3,
+      "severity": "warning",
+      "line": 5,
+      "column": 55,
+      "endLine": 5,
+      "endColumn": 62,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 3,
+      "severity": "warning",
+      "line": 5,
+      "column": 37,
+      "endLine": 5,
+      "endColumn": 41,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 105,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 121,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 151,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

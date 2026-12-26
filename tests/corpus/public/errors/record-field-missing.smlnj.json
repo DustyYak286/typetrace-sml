@@ -1,0 +1,65 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "person",
+      "type": "{age:int, name:string}",
+      "normalized": "{age:int, name:string}"
+    },
+    {
+      "chunk": 2,
+      "name": "nameOf",
+      "type": "{age:int, name:string} -> string",
+      "normalized": "{age:int, name:string} -> string"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 22,
+      "headline": "operator and operand do not agree [record labels]",
+      "text": "operator and operand do not agree [record labels]\n  operator domain: {email:'Y; 'Z}\n  operand:         {age:int, name:string}\n  in expression: (fn {email=email,...} => email) person"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 7,
+      "column": 5,
+      "endLine": 7,
+      "endColumn": 30,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: {age:int, name:string}\n  operand:         {name:string}\n  in expression: nameOf {name=\"Bob\"}"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 102,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 137,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 192,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

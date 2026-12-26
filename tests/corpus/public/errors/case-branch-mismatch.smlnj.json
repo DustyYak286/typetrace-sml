@@ -1,0 +1,40 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 4,
+      "column": 3,
+      "endLine": 6,
+      "endColumn": 20,
+      "headline": "types of rules do not agree [overload - bad instantiation]",
+      "text": "types of rules do not agree [overload - bad instantiation]\n  earlier rule(s): 'Z[INT] option -> string\n  this rule: 'Z[INT] option -> 'Z[INT]\n  in rule: SOME n => n + 1"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 9,
+      "column": 3,
+      "endLine": 12,
+      "endColumn": 20,
+      "headline": "types of rules do not agree [overload - bad instantiation]",
+      "text": "types of rules do not agree [overload - bad instantiation]\n  earlier rule(s): order -> 'Z[INT]\n  this rule: order -> bool\n  in rule: GREATER => true"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 149,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

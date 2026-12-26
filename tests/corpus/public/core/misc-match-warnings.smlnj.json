@@ -1,0 +1,229 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "head",
+      "type": "'a list -> 'a",
+      "normalized": "'a list -> 'a"
+    },
+    {
+      "chunk": 1,
+      "name": "fromSome",
+      "type": "'a option -> 'a",
+      "normalized": "'a option -> 'a"
+    },
+    {
+      "chunk": 2,
+      "name": "firstTwo",
+      "type": "'a list -> 'a * 'a",
+      "normalized": "'a list -> 'a * 'a"
+    },
+    {
+      "chunk": 3,
+      "name": "q",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "r",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 4,
+      "name": "v",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 5,
+      "name": "x",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 5,
+      "name": "rest",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 6,
+      "name": "describe",
+      "type": "int -> string",
+      "normalized": "int -> string"
+    },
+    {
+      "chunk": 7,
+      "name": "color",
+      "type": "string -> int",
+      "normalized": "string -> int"
+    },
+    {
+      "chunk": 9,
+      "name": "turn",
+      "type": "dir -> dir",
+      "normalized": "dir -> dir"
+    },
+    {
+      "chunk": 10,
+      "name": "h",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 2,
+      "column": 5,
+      "endLine": 2,
+      "endColumn": 22,
+      "headline": "match nonexhaustive",
+      "text": "match nonexhaustive\n          x :: _ => ...\n  "
+    },
+    {
+      "chunk": 1,
+      "severity": "warning",
+      "line": 3,
+      "column": 5,
+      "endLine": 3,
+      "endColumn": 26,
+      "headline": "match nonexhaustive",
+      "text": "match nonexhaustive\n          SOME x => ...\n  "
+    },
+    {
+      "chunk": 2,
+      "severity": "warning",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 29,
+      "headline": "match nonexhaustive",
+      "text": "match nonexhaustive\n          a :: b :: nil => ...\n  "
+    },
+    {
+      "chunk": 4,
+      "severity": "warning",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 20,
+      "headline": "binding not exhaustive",
+      "text": "binding not exhaustive\n          SOME v = ..."
+    },
+    {
+      "chunk": 5,
+      "severity": "warning",
+      "line": 7,
+      "column": 5,
+      "endLine": 7,
+      "endColumn": 26,
+      "headline": "binding not exhaustive",
+      "text": "binding not exhaustive\n          x :: rest = ..."
+    },
+    {
+      "chunk": 6,
+      "severity": "warning",
+      "line": 8,
+      "column": 5,
+      "endLine": 9,
+      "endColumn": 23,
+      "headline": "match nonexhaustive",
+      "text": "match nonexhaustive\n          0 => ...\n          1 => ...\n  "
+    },
+    {
+      "chunk": 7,
+      "severity": "warning",
+      "line": 10,
+      "column": 5,
+      "endLine": 11,
+      "endColumn": 22,
+      "headline": "match nonexhaustive",
+      "text": "match nonexhaustive\n          \"red\" => ...\n          \"green\" => ...\n  "
+    },
+    {
+      "chunk": 9,
+      "severity": "warning",
+      "line": 13,
+      "column": 5,
+      "endLine": 15,
+      "endColumn": 15,
+      "headline": "match nonexhaustive",
+      "text": "match nonexhaustive\n          N => ...\n          E => ...\n          S => ...\n  "
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 103,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 130,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 160,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 195,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 216,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 243,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 291,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 334,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype dir = E | N | S | W"
+      ]
+    },
+    {
+      "offset": 364,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 410,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

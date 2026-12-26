@@ -1,0 +1,19 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.DS_Store
+.vite/
+
+# Your own test programs that should stay on your machine.
+# See tests/corpus/README.md.
+tests/corpus/private/
+
+# Other projects' code, downloaded by `pnpm corpus:sync-external`: not ours to commit.
+tests/corpus/external/
+
+# Local scratch
+.scratch/
+
+# pnpm store created by `pnpm install` inside sandboxed worktrees
+.pnpm-store/

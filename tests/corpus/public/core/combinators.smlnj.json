@@ -1,0 +1,212 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "id",
+      "type": "'a -> 'a",
+      "normalized": "'a -> 'a"
+    },
+    {
+      "chunk": 1,
+      "name": "const",
+      "type": "'a -> 'b -> 'a",
+      "normalized": "'a -> 'b -> 'a"
+    },
+    {
+      "chunk": 2,
+      "name": "flip",
+      "type": "('a * 'b -> 'c) -> 'b * 'a -> 'c",
+      "normalized": "('a * 'b -> 'c) -> 'b * 'a -> 'c"
+    },
+    {
+      "chunk": 3,
+      "name": "curry",
+      "type": "('a * 'b -> 'c) -> 'a -> 'b -> 'c",
+      "normalized": "('a * 'b -> 'c) -> 'a -> 'b -> 'c"
+    },
+    {
+      "chunk": 4,
+      "name": "uncurry",
+      "type": "('a -> 'b -> 'c) -> 'a * 'b -> 'c",
+      "normalized": "('a -> 'b -> 'c) -> 'a * 'b -> 'c"
+    },
+    {
+      "chunk": 5,
+      "name": "compose",
+      "type": "('a -> 'b) * ('c -> 'a) -> 'c -> 'b",
+      "normalized": "('a -> 'b) * ('c -> 'a) -> 'c -> 'b"
+    },
+    {
+      "chunk": 6,
+      "name": "iterate",
+      "type": "('a -> 'a) * int -> 'a -> 'a",
+      "normalized": "('a -> 'a) * int -> 'a -> 'a"
+    },
+    {
+      "chunk": 7,
+      "name": "minus",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    },
+    {
+      "chunk": 8,
+      "name": "five",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 9,
+      "name": "addC",
+      "type": "int -> int -> int",
+      "normalized": "int -> int -> int"
+    },
+    {
+      "chunk": 10,
+      "name": "add10",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 11,
+      "name": "viaO",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 12,
+      "name": "pipeline",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 13,
+      "name": "tenTimes",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 14,
+      "name": "konst",
+      "type": "string list",
+      "normalized": "string list"
+    },
+    {
+      "chunk": 15,
+      "name": "on",
+      "type": "('a * 'a -> 'b) -> ('c -> 'a) -> 'c * 'c -> 'b",
+      "normalized": "('a * 'a -> 'b) -> ('c -> 'a) -> 'c * 'c -> 'b"
+    },
+    {
+      "chunk": 16,
+      "name": "byLength",
+      "type": "order",
+      "normalized": "order"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 100,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 119,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 149,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 177,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 207,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 239,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 313,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 338,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 363,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 388,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 409,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 457,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 517,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 563,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 602,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 636,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

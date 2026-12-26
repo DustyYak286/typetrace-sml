@@ -1,0 +1,24 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 28,
+      "endLine": 3,
+      "endColumn": 28,
+      "headline": "overloaded variable not defined at type",
+      "text": "overloaded variable not defined at type\n  symbol: +\n  type: string"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

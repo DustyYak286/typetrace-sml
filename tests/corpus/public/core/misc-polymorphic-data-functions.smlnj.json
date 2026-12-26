@@ -1,0 +1,151 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "mapPair",
+      "type": "('a -> 'b) -> 'a * 'a -> 'b * 'b",
+      "normalized": "('a -> 'b) -> 'a * 'a -> 'b * 'b"
+    },
+    {
+      "chunk": 1,
+      "name": "curryPair",
+      "type": "('a * 'b -> 'c) -> 'a -> 'b -> 'c",
+      "normalized": "('a * 'b -> 'c) -> 'a -> 'b -> 'c"
+    },
+    {
+      "chunk": 2,
+      "name": "optionToList",
+      "type": "'a option -> 'a list",
+      "normalized": "'a option -> 'a list"
+    },
+    {
+      "chunk": 3,
+      "name": "catOptions",
+      "type": "'a option list -> 'a list",
+      "normalized": "'a option list -> 'a list"
+    },
+    {
+      "chunk": 4,
+      "name": "lookupAll",
+      "type": "''a -> (''a * 'b) list -> 'b list",
+      "normalized": "''a -> (''a * 'b) list -> 'b list"
+    },
+    {
+      "chunk": 5,
+      "name": "transpose",
+      "type": "'a list list -> 'a list list",
+      "normalized": "'a list list -> 'a list list"
+    },
+    {
+      "chunk": 6,
+      "name": "cartesian",
+      "type": "'a list * 'b list -> ('a * 'b) list",
+      "normalized": "'a list * 'b list -> ('a * 'b) list"
+    },
+    {
+      "chunk": 7,
+      "name": "groupBy",
+      "type": "('a * 'a -> bool) -> 'a list -> 'a list list",
+      "normalized": "('a * 'a -> bool) -> 'a list -> 'a list list"
+    },
+    {
+      "chunk": 8,
+      "name": "m",
+      "type": "int list list",
+      "normalized": "int list list"
+    },
+    {
+      "chunk": 9,
+      "name": "c",
+      "type": "(int * string) list",
+      "normalized": "(int * string) list"
+    },
+    {
+      "chunk": 10,
+      "name": "g",
+      "type": "int list list",
+      "normalized": "int list list"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 4,
+      "severity": "warning",
+      "line": 9,
+      "column": 61,
+      "endLine": 9,
+      "endColumn": 61,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 120,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 152,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 212,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 339,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 434,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 546,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 627,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 862,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 898,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 933,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

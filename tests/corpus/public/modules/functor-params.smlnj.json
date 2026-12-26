@@ -1,0 +1,92 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "s",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 7,
+      "name": "total",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 8,
+      "name": "joined",
+      "type": "string",
+      "normalized": "string"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Repeat(<param>: sig\n  val times : int\n  type t\n  val show : t -> string\nend) : sig\n  val repeat : t -> string\nend"
+      ]
+    },
+    {
+      "offset": 278,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure ThreeInts : sig\n  val repeat : t -> string\nend"
+      ]
+    },
+    {
+      "offset": 361,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 389,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature MONOID = sig\n  type t\n  val unit : t\n  val combine : t * t -> t\nend"
+      ]
+    },
+    {
+      "offset": 468,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Fold(M: sig\n  type t\n  val unit : t\n  val combine : t * t -> t\nend) : sig\n  val fold : M.t list -> M.t\nend"
+      ]
+    },
+    {
+      "offset": 550,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Sum : sig\n  val fold : M.t list -> M.t\nend"
+      ]
+    },
+    {
+      "offset": 630,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Concat : sig\n  val fold : M.t list -> M.t\nend"
+      ]
+    },
+    {
+      "offset": 717,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 749,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

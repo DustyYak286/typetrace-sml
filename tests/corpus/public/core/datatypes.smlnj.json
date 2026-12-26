@@ -1,0 +1,112 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "area",
+      "type": "shape -> real",
+      "normalized": "shape -> real"
+    },
+    {
+      "chunk": 3,
+      "name": "isRed",
+      "type": "suit -> bool",
+      "normalized": "suit -> bool"
+    },
+    {
+      "chunk": 5,
+      "name": "insert",
+      "type": "int * itree -> itree",
+      "normalized": "int * itree -> itree"
+    },
+    {
+      "chunk": 6,
+      "name": "safeDiv",
+      "type": "int * int -> int option",
+      "normalized": "int * int -> int option"
+    },
+    {
+      "chunk": 7,
+      "name": "describe",
+      "type": "int -> string",
+      "normalized": "int -> string"
+    },
+    {
+      "chunk": 9,
+      "name": "eval",
+      "type": "expr -> int",
+      "normalized": "expr -> int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype shape = Circle of real | Rect of real * real | Square of real"
+      ]
+    },
+    {
+      "offset": 109,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 207,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype suit = Clubs | Diamonds | Hearts | Spades"
+      ]
+    },
+    {
+      "offset": 259,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 330,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype itree = Branch of itree * int * itree | Leaf"
+      ]
+    },
+    {
+      "offset": 385,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 588,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 651,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 749,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype expr = Num of int | Plus of expr * expr | Times of expr * expr"
+      ]
+    },
+    {
+      "offset": 822,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

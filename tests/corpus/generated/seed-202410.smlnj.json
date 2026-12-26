@@ -1,0 +1,47 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "f0",
+      "type": "string * int -> int",
+      "normalized": "string * int -> int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 6,
+      "column": 52,
+      "endLine": 6,
+      "endColumn": 66,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: string * string\n  operand:         (string * int) * int\n  in expression: x11 ^ f0 x11"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 66,
+      "headline": "right-hand-side of clause does not agree with function result type [tycon mismatch]",
+      "text": "right-hand-side of clause does not agree with function result type [tycon mismatch]\n  expression:  string * int -> _\n  result type:  string -> string\n  in declaration: f1 = (fn x10 : real => (fn x11 => x11 ^ f0 x11): string -> string)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 343,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "a",
+      "type": "Transparent.t",
+      "normalized": "Transparent.t"
+    },
+    {
+      "chunk": 4,
+      "name": "b",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 5,
+      "name": "c",
+      "type": "Opaque.t",
+      "normalized": "Opaque.t"
+    },
+    {
+      "chunk": 6,
+      "name": "d",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature COUNTER = sig\n  type t\n  val zero : t\n  val inc : t -> t\n  val value : t -> int\nend"
+      ]
+    },
+    {
+      "offset": 180,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Transparent : COUNTER"
+      ]
+    },
+    {
+      "offset": 294,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Opaque : COUNTER"
+      ]
+    },
+    {
+      "offset": 404,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 446,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 461,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 493,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

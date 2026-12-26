@@ -1,0 +1,65 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "x",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "doubleFixed",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 14,
+      "headline": "operator is not a function [tycon mismatch]",
+      "text": "operator is not a function [tycon mismatch]\n  operator: int\n  in expression: x 4"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 16,
+      "endLine": 6,
+      "endColumn": 19,
+      "headline": "operator is not a function [overload - bad instantiation]",
+      "text": "operator is not a function [overload - bad instantiation]\n  operator: 'Z[INT]\n  in expression: 2 n"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 93,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 120,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 152,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

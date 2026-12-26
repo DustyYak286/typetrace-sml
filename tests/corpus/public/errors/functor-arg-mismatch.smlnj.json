@@ -1,0 +1,64 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 13,
+      "column": 15,
+      "endLine": 13,
+      "endColumn": 30,
+      "headline": "unmatched value specification: compare",
+      "text": "unmatched value specification: compare"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ORD = sig\n  type t\n  val compare : t * t -> order\nend"
+      ]
+    },
+    {
+      "offset": 148,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Max(O: sig\n  type t\n  val compare : t * t -> order\nend) : sig\n  val max : O.t * O.t -> O.t\nend"
+      ]
+    },
+    {
+      "offset": 247,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure NoCompare : sig\n  type t = int\n  val less : int * int -> bool\nend"
+      ]
+    },
+    {
+      "offset": 318,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 361,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntOrd : sig\n  type t = int\n  val compare : int * int -> order\nend"
+      ]
+    },
+    {
+      "offset": 431,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure M2 : sig\n  val max : O.t * O.t -> O.t\nend"
+      ]
+    }
+  ]
+}

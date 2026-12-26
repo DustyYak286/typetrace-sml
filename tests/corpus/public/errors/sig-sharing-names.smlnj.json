@@ -1,0 +1,130 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 7,
+      "column": 72,
+      "endLine": 7,
+      "endColumn": 81,
+      "headline": "nonlocal path in type sharing: int",
+      "text": "nonlocal path in type sharing: int"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 9,
+      "column": 72,
+      "endLine": 9,
+      "endColumn": 81,
+      "headline": "unbound type constructor: u in path B.u",
+      "text": "unbound type constructor: u in path B.u"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 11,
+      "column": 49,
+      "endLine": 11,
+      "endColumn": 57,
+      "headline": "nonlocal path in structure sharing: List",
+      "text": "nonlocal path in structure sharing: List"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 13,
+      "column": 67,
+      "endLine": 13,
+      "endColumn": 74,
+      "headline": "unbound structure: C in path A.C",
+      "text": "unbound structure: C in path A.C"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 15,
+      "column": 1,
+      "endLine": 15,
+      "endColumn": 82,
+      "headline": "inconsistent arities in type sharing u = v : u has arity 1 and v has arity 2.",
+      "text": "inconsistent arities in type sharing u = v : u has arity 1 and v has arity 2."
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 15,
+      "column": 1,
+      "endLine": 15,
+      "endColumn": 82,
+      "headline": "inconsistent arities in type sharing u = t : u has arity 1 and t has arity 0.",
+      "text": "inconsistent arities in type sharing u = t : u has arity 1 and t has arity 0."
+    },
+    {
+      "chunk": 6,
+      "severity": "error",
+      "line": 17,
+      "column": 1,
+      "endLine": 17,
+      "endColumn": 102,
+      "headline": "inconsistent arities in type sharing t = t : t has arity 1 and t has arity 0.",
+      "text": "inconsistent arities in type sharing t = t : t has arity 1 and t has arity 0."
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ORD = sig\n  type t\n  val compare : t * t -> order\nend"
+      ]
+    },
+    {
+      "offset": 226,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 325,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 423,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 497,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 588,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 683,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 798,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature FINE = sig\n  structure A : sig\n                  type t\n                  val compare : t * t -> order\n                end\n  structure B : sig\n                  type t\n                  val compare : t * t -> order\n                end\n  \n  sharing type B.t = A.t\nend"
+      ]
+    }
+  ]
+}

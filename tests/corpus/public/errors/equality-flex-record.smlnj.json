@@ -1,0 +1,85 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "ok",
+      "type": "{a:int, b:string} -> int * bool * {a:int, b:string}",
+      "normalized": "{a:int, b:string} -> int * bool * {a:int, b:string}"
+    },
+    {
+      "chunk": 3,
+      "name": "later",
+      "type": "{age:int, name:string} -> bool * string * {age:int, name:string}",
+      "normalized": "{age:int, name:string} -> bool * string * {age:int, name:string}"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 14,
+      "endLine": 5,
+      "endColumn": 52,
+      "headline": "expression does not match constraint [equality type required]",
+      "text": "expression does not match constraint [equality type required]\n  expression: {a:''Y; ''Z}\n  constraint: {a:int, b:real}\n  in expression: x: {a:int, b:real}"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 1,
+      "endLine": 5,
+      "endColumn": 52,
+      "headline": "unresolved flex record",
+      "text": "unresolved flex record\n   (can't tell what fields there are besides #a)"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 7,
+      "column": 14,
+      "endLine": 7,
+      "endColumn": 58,
+      "headline": "expression does not match constraint [equality type required]",
+      "text": "expression does not match constraint [equality type required]\n  expression: {a:''Y; ''Z}\n  constraint: {a:int, b:int -> int}\n  in expression: x: {a:int, b:int -> int}"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 7,
+      "column": 1,
+      "endLine": 7,
+      "endColumn": 58,
+      "headline": "unresolved flex record",
+      "text": "unresolved flex record\n   (can't tell what fields there are besides #a)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 182,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 247,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 318,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

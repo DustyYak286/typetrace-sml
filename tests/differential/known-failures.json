@@ -1,0 +1,9 @@
+{
+  "tests/corpus/public/errors/type-arity.sml": [
+    {
+      "kind": "message-headline",
+      "chunk": 1,
+      "detail": "SML/NJ 5.23-5.29 \"type constructor Assembly.option given 2 arguments, wants 1\"; engine \"type constructor option given 2 arguments, wants 1\""
+    }
+  ]
+}

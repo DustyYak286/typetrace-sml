@@ -1,0 +1,53 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "w",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 12,
+      "column": 1,
+      "endLine": 17,
+      "endColumn": 4,
+      "headline": "type sharing violation: Node.key # Edge.key",
+      "text": "type sharing violation: Node.key # Edge.key"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature GRAPH = sig\n  structure Base : sig end\n  structure Node : sig\n                     type key\n                   end\n  structure Edge : sig\n                     type key\n                     val weight : key -> int\n                   end\n  \n  sharing Edge = Node = Base\nend"
+      ]
+    },
+    {
+      "offset": 312,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 512,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Good : GRAPH"
+      ]
+    },
+    {
+      "offset": 695,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

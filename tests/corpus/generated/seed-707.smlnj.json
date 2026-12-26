@@ -1,0 +1,34 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 32,
+      "endLine": 5,
+      "endColumn": 68,
+      "headline": "types of rules do not agree [tycon mismatch]",
+      "text": "types of rules do not agree [tycon mismatch]\n  earlier rule(s): bool -> string\n  this rule: bool -> bool\n  in rule: _ => true"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 28,
+      "endLine": 5,
+      "endColumn": 83,
+      "headline": "test expression in if is not of type bool [tycon mismatch]",
+      "text": "test expression in if is not of type bool [tycon mismatch]\n  test expression: string\n  in expression: if (case false                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of true => \"\"   | _ => true) then 1 else 0"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "doubledFixed",
+      "type": "int list",
+      "normalized": "int list"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 5,
+      "endLine": 3,
+      "endColumn": 45,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: 'Z -> 'Y\n  operand:         ('X[INT] -> 'X[INT]) * 'W[INT] list\n  in expression: map ((fn x => x * 2),1 :: 2 :: 3 :: nil)"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 59,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: 'Z -> bool\n  operand:         ('Y[INT] -> bool) * 'X[INT] list\n  in expression: List.filter ((fn x => x mod 2 = 0),1 :: 2 :: 3 :: nil)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 136,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 186,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

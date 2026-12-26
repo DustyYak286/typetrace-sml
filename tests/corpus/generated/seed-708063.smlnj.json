@@ -1,0 +1,34 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 11,
+      "endLine": 5,
+      "endColumn": 14,
+      "headline": "operator is not a function [overload - bad instantiation]",
+      "text": "operator is not a function [overload - bad instantiation]\n  operator: 'Z[INT]\n  in expression: 0 0"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 16,
+      "endLine": 5,
+      "endColumn": 16,
+      "headline": "overloaded variable not defined at type",
+      "text": "overloaded variable not defined at type\n  symbol: +\n  type: bool"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

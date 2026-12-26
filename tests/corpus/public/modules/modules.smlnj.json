@@ -1,0 +1,80 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "s",
+      "type": "int ListStack.t",
+      "normalized": "int ListStack.t"
+    },
+    {
+      "chunk": 7,
+      "name": "m",
+      "type": "IntOrd.t",
+      "normalized": "IntOrd.t"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature STACK = sig\n  type 'a t\n  val empty : 'a t\n  val push : 'a * 'a t -> 'a t\n  val pop : 'a t -> ('a * 'a t) option\nend"
+      ]
+    },
+    {
+      "offset": 189,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure ListStack : STACK"
+      ]
+    },
+    {
+      "offset": 351,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 396,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ORD = sig\n  type t\n  val compare : t * t -> order\nend"
+      ]
+    },
+    {
+      "offset": 461,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor MaxFn(O: sig\n  type t\n  val compare : t * t -> order\nend) : sig\n  val max : O.t * O.t -> O.t\nend"
+      ]
+    },
+    {
+      "offset": 562,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntOrd : ORD"
+      ]
+    },
+    {
+      "offset": 642,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntMax : sig\n  val max : O.t * O.t -> O.t\nend"
+      ]
+    },
+    {
+      "offset": 677,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

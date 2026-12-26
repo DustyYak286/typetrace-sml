@@ -1,0 +1,24 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 14,
+      "endLine": 3,
+      "endColumn": 45,
+      "headline": "types of if branches do not agree [overload - bad instantiation]",
+      "text": "types of if branches do not agree [overload - bad instantiation]\n  then branch: string\n  else branch: 'Z[INT]\n  in expression: if n < 0 then \"negative\" else n"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

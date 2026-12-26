@@ -1,0 +1,112 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "v1",
+      "type": "Visible.t",
+      "normalized": "Visible.t"
+    },
+    {
+      "chunk": 4,
+      "name": "v2",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 5,
+      "name": "h1",
+      "type": "Hidden.t",
+      "normalized": "Hidden.t"
+    },
+    {
+      "chunk": 6,
+      "name": "h2",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 7,
+      "name": "pair",
+      "type": "Visible.t * Hidden.t",
+      "normalized": "Visible.t * Hidden.t"
+    },
+    {
+      "chunk": 9,
+      "name": "seven",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature COUNTER = sig\n  type t\n  val zero : t\n  val inc : t -> t\n  val value : t -> int\nend"
+      ]
+    },
+    {
+      "offset": 170,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Visible : COUNTER"
+      ]
+    },
+    {
+      "offset": 281,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Hidden : COUNTER"
+      ]
+    },
+    {
+      "offset": 392,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 428,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 446,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 492,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 518,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 558,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Ident : sig\n  val id : int -> int\nend"
+      ]
+    },
+    {
+      "offset": 683,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

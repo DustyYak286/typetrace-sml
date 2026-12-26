@@ -1,0 +1,60 @@
+name: Oracle snapshots
+
+# Rewrites the public corpus snapshots with SML/NJ 110.99.3, and commits them back to the branch. A machine with Ubuntu's package can
+# only run Ubuntu's 110.79, so they push programs (and 110.79 snapshots) and
+# this workflow makes the snapshots authoritative. After pushing it starts CI
+# on the new commit. Pull before pushing again.
+on:
+  push:
+    branches-ignore: [main]
+    paths:
+      - 'tests/corpus/**'
+      - 'tools/oracle/**'
+      - '.github/workflows/snapshots.yml'
+      - '.github/actions/setup-smlnj/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: snapshots-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - name: Install SML/NJ 110.99.3
+        uses: ./.github/actions/setup-smlnj
+      - run: pnpm install --frozen-lockfile
+      - name: Rewrite snapshots
+        run: pnpm oracle snapshot --public
+      - name: Commit and push
+        id: commit
+        run: |
+          if git diff --quiet -- tests/corpus; then
+            echo "Snapshots already match SML/NJ 110.99.3"
+            exit 0
+          fi
+          git status --short tests/corpus
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tests/corpus
+          git commit -m "oracle: refresh snapshots with SML/NJ 110.99.3"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+      - name: Run CI on the new commit
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run ci.yml --ref "${GITHUB_REF_NAME}"

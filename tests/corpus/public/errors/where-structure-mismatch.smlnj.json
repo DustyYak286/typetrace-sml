@@ -1,0 +1,93 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 6,
+      "name": "ok",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 7,
+      "column": 1,
+      "endLine": 12,
+      "endColumn": 4,
+      "headline": "structure def spec for C not matched",
+      "text": "structure def spec for C not matched"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 15,
+      "column": 1,
+      "endLine": 15,
+      "endColumn": 40,
+      "headline": "unbound left hand side in where (structure): D",
+      "text": "unbound left hand side in where (structure): D"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 17,
+      "column": 19,
+      "endLine": 17,
+      "endColumn": 41,
+      "headline": "unbound structure: IntCoef",
+      "text": "unbound structure: IntCoef"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature COEFF = sig\n  type t\n  val zero : t\nend"
+      ]
+    },
+    {
+      "offset": 96,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntCoeff : sig\n  type t = int\n  val zero : int\nend"
+      ]
+    },
+    {
+      "offset": 155,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature POLY = sig\n  structure C : sig\n                  type t\n                  val zero : t\n                end\n  type poly\n  val const : C.t -> poly\nend"
+      ]
+    },
+    {
+      "offset": 235,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 409,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 463,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 517,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

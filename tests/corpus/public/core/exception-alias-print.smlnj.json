@@ -1,0 +1,39 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "exception Problem of int"
+      ]
+    },
+    {
+      "offset": 102,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "exception Alias = Problem"
+      ]
+    },
+    {
+      "offset": 129,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "exception Again = Alias"
+      ]
+    },
+    {
+      "offset": 154,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "exception Subscript = Subscript"
+      ]
+    }
+  ]
+}

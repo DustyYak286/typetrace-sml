@@ -1,0 +1,193 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 4,
+      "column": 1,
+      "endLine": 4,
+      "endColumn": 59,
+      "headline": "duplicate datacon names in datatype declaration: Circle",
+      "text": "duplicate datacon names in datatype declaration: Circle"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 6,
+      "column": 1,
+      "endLine": 6,
+      "endColumn": 52,
+      "headline": "duplicate type names in type declaration: tree",
+      "text": "duplicate type names in type declaration: tree"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 8,
+      "column": 1,
+      "endLine": 8,
+      "endColumn": 78,
+      "headline": "duplicate type names in type declaration: item",
+      "text": "duplicate type names in type declaration: item"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 10,
+      "column": 1,
+      "endLine": 10,
+      "endColumn": 41,
+      "headline": "datatype suit has duplicate constructor name(s): Hearts",
+      "text": "datatype suit has duplicate constructor name(s): Hearts"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 12,
+      "column": 1,
+      "endLine": 12,
+      "endColumn": 47,
+      "headline": "duplicate type definition: point",
+      "text": "duplicate type definition: point"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 14,
+      "column": 1,
+      "endLine": 14,
+      "endColumn": 40,
+      "headline": "duplicate exception declaration: Missing",
+      "text": "duplicate exception declaration: Missing"
+    },
+    {
+      "chunk": 6,
+      "severity": "error",
+      "line": 16,
+      "column": 1,
+      "endLine": 16,
+      "endColumn": 28,
+      "headline": "duplicate variable in pattern(s): total",
+      "text": "duplicate variable in pattern(s): total"
+    },
+    {
+      "chunk": 7,
+      "severity": "error",
+      "line": 18,
+      "column": 1,
+      "endLine": 20,
+      "endColumn": 19,
+      "headline": "duplicate function names in fun dec: even",
+      "text": "duplicate function names in fun dec: even"
+    },
+    {
+      "chunk": 8,
+      "severity": "error",
+      "line": 22,
+      "column": 1,
+      "endLine": 22,
+      "endColumn": 51,
+      "headline": "duplicate function name in val rec dec: loop",
+      "text": "duplicate function name in val rec dec: loop"
+    },
+    {
+      "chunk": 9,
+      "severity": "error",
+      "line": 24,
+      "column": 1,
+      "endLine": 24,
+      "endColumn": 41,
+      "headline": "duplicate type variable name: a",
+      "text": "duplicate type variable name: a"
+    },
+    {
+      "chunk": 10,
+      "severity": "error",
+      "line": 26,
+      "column": 6,
+      "endLine": 26,
+      "endColumn": 37,
+      "headline": "duplicate type variable name: k",
+      "text": "duplicate type variable name: k"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 173,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 238,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 329,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 383,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 443,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 496,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 537,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 651,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 715,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 769,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 819,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype ok = A | B",
+        "datatype fine = C | D"
+      ]
+    }
+  ]
+}

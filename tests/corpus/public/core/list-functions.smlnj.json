@@ -1,0 +1,151 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "take",
+      "type": "'a list * int -> 'a list",
+      "normalized": "'a list * int -> 'a list"
+    },
+    {
+      "chunk": 1,
+      "name": "drop",
+      "type": "'a list * int -> 'a list",
+      "normalized": "'a list * int -> 'a list"
+    },
+    {
+      "chunk": 2,
+      "name": "nth",
+      "type": "'a list * int -> 'a option",
+      "normalized": "'a list * int -> 'a option"
+    },
+    {
+      "chunk": 3,
+      "name": "flatten",
+      "type": "'a list list -> 'a list",
+      "normalized": "'a list list -> 'a list"
+    },
+    {
+      "chunk": 4,
+      "name": "interleave",
+      "type": "'a list * 'a list -> 'a list",
+      "normalized": "'a list * 'a list -> 'a list"
+    },
+    {
+      "chunk": 5,
+      "name": "count",
+      "type": "''a * ''a list -> int",
+      "normalized": "''a * ''a list -> int"
+    },
+    {
+      "chunk": 6,
+      "name": "range",
+      "type": "int * int -> int list",
+      "normalized": "int * int -> int list"
+    },
+    {
+      "chunk": 7,
+      "name": "maxList",
+      "type": "int list -> int option",
+      "normalized": "int list -> int option"
+    },
+    {
+      "chunk": 8,
+      "name": "firstThree",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 9,
+      "name": "flat",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 10,
+      "name": "oneToFive",
+      "type": "int list",
+      "normalized": "int list"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 5,
+      "severity": "warning",
+      "line": 17,
+      "column": 32,
+      "endLine": 17,
+      "endColumn": 32,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 170,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 256,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 348,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 408,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 533,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 622,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 693,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 840,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 884,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 922,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

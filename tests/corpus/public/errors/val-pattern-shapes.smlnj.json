@@ -1,0 +1,133 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "c2",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 2,
+      "name": "d2",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 2,
+      "name": "e2",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 4,
+      "name": "x2",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 4,
+      "name": "y2",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 6,
+      "name": "f2",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 6,
+      "name": "g2",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 5,
+      "endLine": 3,
+      "endColumn": 15,
+      "headline": "pattern and expression in val dec do not agree [overload - bad instantiation]",
+      "text": "pattern and expression in val dec do not agree [overload - bad instantiation]\n  pattern:    'Z * 'Y\n  expression:    'X[INT]\n  in declaration: (a,b) = 1"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 23,
+      "headline": "pattern and expression in val dec do not agree [tycon mismatch]",
+      "text": "pattern and expression in val dec do not agree [tycon mismatch]\n  pattern:    'Z * 'Y\n  expression:    'X[INT] * 'W[INT] * 'V[INT]\n  in declaration: (c,d) = (1,2,3)"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 5,
+      "endLine": 8,
+      "endColumn": 15,
+      "headline": "pattern and expression in val dec do not agree [overload - bad instantiation]",
+      "text": "pattern and expression in val dec do not agree [overload - bad instantiation]\n  pattern:    {x:'Z, y:'Y}\n  expression:    'X[INT]\n  in declaration: {x=x,y=y} = 1"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 11,
+      "column": 5,
+      "endLine": 11,
+      "endColumn": 29,
+      "headline": "pattern and expression in val dec do not agree [tycon mismatch]",
+      "text": "pattern and expression in val dec do not agree [tycon mismatch]\n  pattern:    int * 'Z\n  expression:    bool * 'Y[INT]\n  in declaration: (f : int,g) = (true,2)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 112,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 148,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 178,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 206,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 245,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 287,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "adder",
+      "type": "int -> int -> int",
+      "normalized": "int -> int -> int"
+    },
+    {
+      "chunk": 1,
+      "name": "add3",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "multiplier",
+      "type": "int -> int -> int",
+      "normalized": "int -> int -> int"
+    },
+    {
+      "chunk": 3,
+      "name": "triple",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 4,
+      "name": "makeCounter",
+      "type": "int -> int -> int",
+      "normalized": "int -> int -> int"
+    },
+    {
+      "chunk": 5,
+      "name": "staged",
+      "type": "int -> int -> int",
+      "normalized": "int -> int -> int"
+    },
+    {
+      "chunk": 6,
+      "name": "s",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 7,
+      "name": "a",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 8,
+      "name": "b",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 9,
+      "name": "lookupFn",
+      "type": "(''a * 'b) list -> ''a -> 'b option",
+      "normalized": "(''a * 'b) list -> ''a -> 'b option"
+    },
+    {
+      "chunk": 10,
+      "name": "table",
+      "type": "int -> string option",
+      "normalized": "int -> string option"
+    },
+    {
+      "chunk": 11,
+      "name": "two",
+      "type": "string option",
+      "normalized": "string option"
+    },
+    {
+      "chunk": 12,
+      "name": "derivative",
+      "type": "(real -> real) -> real -> real",
+      "normalized": "(real -> real) -> real -> real"
+    },
+    {
+      "chunk": 13,
+      "name": "slope",
+      "type": "real",
+      "normalized": "real"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 9,
+      "severity": "warning",
+      "line": 18,
+      "column": 58,
+      "endLine": 18,
+      "endColumn": 58,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 100,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 120,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 154,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 181,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 230,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 315,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 334,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 347,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 360,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 519,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 566,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 585,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 643,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

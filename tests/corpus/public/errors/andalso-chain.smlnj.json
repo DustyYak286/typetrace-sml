@@ -1,0 +1,53 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "z",
+      "type": "bool",
+      "normalized": "bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 4,
+      "column": 22,
+      "endLine": 4,
+      "endColumn": 37,
+      "headline": "operand of andalso is not of type bool [overload - bad instantiation]",
+      "text": "operand of andalso is not of type bool [overload - bad instantiation]\n  operand: 'Z[INT]\n  in expression: false andalso 1"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 6,
+      "column": 22,
+      "endLine": 6,
+      "endColumn": 38,
+      "headline": "operand of orelse is not of type bool [tycon mismatch]",
+      "text": "operand of orelse is not of type bool [tycon mismatch]\n  operand: string\n  in expression: true orelse \"no\""
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 197,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 248,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

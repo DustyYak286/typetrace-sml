@@ -1,0 +1,141 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 7,
+      "name": "pop",
+      "type": "'a list -> 'a * 'a list",
+      "normalized": "'a list -> 'a * 'a list"
+    },
+    {
+      "chunk": 10,
+      "name": "sign",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 12,
+      "name": "after",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 13,
+      "name": "label",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 14,
+      "name": "ok",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 11,
+      "severity": "warning",
+      "line": 16,
+      "column": 16,
+      "endLine": 16,
+      "endColumn": 42,
+      "headline": "match nonexhaustive",
+      "text": "match nonexhaustive\n          1 => ...\n          2 => ...\n  "
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": false,
+      "failure": "Div",
+      "declarations": []
+    },
+    {
+      "offset": 177,
+      "ok": false,
+      "failure": "Empty",
+      "declarations": []
+    },
+    {
+      "offset": 209,
+      "ok": false,
+      "failure": "Empty",
+      "declarations": []
+    },
+    {
+      "offset": 243,
+      "ok": false,
+      "failure": "Option",
+      "declarations": []
+    },
+    {
+      "offset": 287,
+      "ok": false,
+      "failure": "Subscript",
+      "declarations": []
+    },
+    {
+      "offset": 323,
+      "ok": false,
+      "failure": "Overflow",
+      "declarations": []
+    },
+    {
+      "offset": 356,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "exception EmptyStack"
+      ]
+    },
+    {
+      "offset": 378,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 437,
+      "ok": false,
+      "failure": "EmptyStack",
+      "declarations": []
+    },
+    {
+      "offset": 473,
+      "ok": false,
+      "failure": "Fail",
+      "declarations": []
+    },
+    {
+      "offset": 526,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 579,
+      "ok": false,
+      "failure": "Match",
+      "declarations": []
+    },
+    {
+      "offset": 625,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 788,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 809,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

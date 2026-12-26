@@ -1,0 +1,114 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "empty",
+      "type": "'a queue",
+      "normalized": "'a queue"
+    },
+    {
+      "chunk": 0,
+      "name": "push",
+      "type": "'a * 'a queue -> 'a queue",
+      "normalized": "'a * 'a queue -> 'a queue"
+    },
+    {
+      "chunk": 0,
+      "name": "pop",
+      "type": "'a queue -> ('a * 'a queue) option",
+      "normalized": "'a queue -> ('a * 'a queue) option"
+    },
+    {
+      "chunk": 0,
+      "name": "size",
+      "type": "'a queue -> int",
+      "normalized": "'a queue -> int"
+    },
+    {
+      "chunk": 1,
+      "name": "q",
+      "type": "int queue",
+      "normalized": "int queue"
+    },
+    {
+      "chunk": 2,
+      "name": "n",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "first",
+      "type": "(int * int queue) option",
+      "normalized": "(int * int queue) option"
+    },
+    {
+      "chunk": 4,
+      "name": "zero",
+      "type": "counter",
+      "normalized": "counter"
+    },
+    {
+      "chunk": 4,
+      "name": "tick",
+      "type": "counter -> counter",
+      "normalized": "counter -> counter"
+    },
+    {
+      "chunk": 4,
+      "name": "read",
+      "type": "counter -> int",
+      "normalized": "counter -> int"
+    },
+    {
+      "chunk": 5,
+      "name": "two",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type 'a queue"
+      ]
+    },
+    {
+      "offset": 539,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 575,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 591,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 610,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type counter"
+      ]
+    },
+    {
+      "offset": 715,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

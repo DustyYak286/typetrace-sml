@@ -1,0 +1,80 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "double",
+      "type": "word -> word",
+      "normalized": "word -> word"
+    },
+    {
+      "chunk": 1,
+      "name": "half",
+      "type": "word -> word",
+      "normalized": "word -> word"
+    },
+    {
+      "chunk": 2,
+      "name": "flip",
+      "type": "word -> word",
+      "normalized": "word -> word"
+    },
+    {
+      "chunk": 3,
+      "name": "wrapped",
+      "type": "word",
+      "normalized": "word"
+    },
+    {
+      "chunk": 4,
+      "name": "small",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 5,
+      "name": "mix",
+      "type": "word * word -> word * word * word * word",
+      "normalized": "word * word -> word * word * word * word"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 178,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 211,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 238,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 259,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 282,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

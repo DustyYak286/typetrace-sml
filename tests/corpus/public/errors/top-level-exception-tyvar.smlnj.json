@@ -1,0 +1,61 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "wrap",
+      "type": "'a -> 'a list",
+      "normalized": "'a -> 'a list"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 1,
+      "endLine": 5,
+      "endColumn": 24,
+      "headline": "type variable in top level exception type",
+      "text": "type variable in top level exception type"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 8,
+      "column": 17,
+      "endLine": 8,
+      "endColumn": 41,
+      "headline": "type variable in top level exception type",
+      "text": "type variable in top level exception type"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 180,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 307,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "exception Code of int"
+      ]
+    },
+    {
+      "offset": 360,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

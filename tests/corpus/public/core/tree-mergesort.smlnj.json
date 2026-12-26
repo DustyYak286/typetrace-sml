@@ -1,0 +1,111 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "size",
+      "type": "tree -> int",
+      "normalized": "tree -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "toList",
+      "type": "tree -> int list",
+      "normalized": "tree -> int list"
+    },
+    {
+      "chunk": 3,
+      "name": "fromList",
+      "type": "int list -> tree",
+      "normalized": "int list -> tree"
+    },
+    {
+      "chunk": 4,
+      "name": "splitAt",
+      "type": "tree * int -> tree * tree",
+      "normalized": "tree * int -> tree * tree"
+    },
+    {
+      "chunk": 5,
+      "name": "merge",
+      "type": "tree * tree -> tree",
+      "normalized": "tree * tree -> tree"
+    },
+    {
+      "chunk": 6,
+      "name": "msort",
+      "type": "tree -> tree",
+      "normalized": "tree -> tree"
+    },
+    {
+      "chunk": 7,
+      "name": "sorted",
+      "type": "int list",
+      "normalized": "int list"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 3,
+      "severity": "warning",
+      "line": 12,
+      "column": 13,
+      "endLine": 12,
+      "endColumn": 47,
+      "headline": "binding not exhaustive",
+      "text": "binding not exhaustive\n          x :: right = ..."
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype tree = Empty | Node of tree * int * tree"
+      ]
+    },
+    {
+      "offset": 130,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 198,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 277,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 517,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 766,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 934,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1045,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

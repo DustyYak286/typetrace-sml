@@ -1,0 +1,68 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "later",
+      "type": "unit -> Time.time",
+      "normalized": "unit -> Time.time"
+    },
+    {
+      "chunk": 1,
+      "name": "stamp",
+      "type": "Time.time",
+      "normalized": "Time.time"
+    },
+    {
+      "chunk": 2,
+      "name": "bytes",
+      "type": "Word8Vector.vector",
+      "normalized": "Word8Vector.vector"
+    },
+    {
+      "chunk": 3,
+      "name": "letter",
+      "type": "char",
+      "normalized": "char"
+    },
+    {
+      "chunk": 4,
+      "name": "tomorrow",
+      "type": "unit -> Date.date",
+      "normalized": "unit -> Date.date"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 133,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 173,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 218,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 253,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

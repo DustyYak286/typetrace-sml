@@ -1,0 +1,53 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "halfInt",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 22,
+      "endLine": 3,
+      "endColumn": 27,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: real * real\n  operand:         int * 'Z[INT]\n  in expression: n / 2"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 22,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: real * real\n  operand:         'Z[INT] * 'Y[INT]\n  in expression: (3 + 4) / 2"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 112,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 137,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

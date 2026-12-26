@@ -1,0 +1,32 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 6,
+      "column": 22,
+      "endLine": 6,
+      "endColumn": 33,
+      "headline": "operator and operand do not agree [circularity]",
+      "text": "operator and operand do not agree [circularity]\n  operator domain: 'Z nested\n  operand:         'Z list nested\n  in expression: depth n"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a nested = Flat of 'a | Nest of 'a list nested"
+      ]
+    },
+    {
+      "offset": 215,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

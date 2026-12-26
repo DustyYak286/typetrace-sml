@@ -1,0 +1,75 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "d",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 3,
+      "name": "good",
+      "type": "char",
+      "normalized": "char"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 10,
+      "endLine": 3,
+      "endColumn": 10,
+      "headline": "expression or pattern begins with infix identifier \"-\"",
+      "text": "expression or pattern begins with infix identifier \"-\""
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 9,
+      "endLine": 3,
+      "endColumn": 16,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[OL(-)] * 'Z[OL(-)]\n  operand:         'Y[INT]\n  in expression: - 1"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 11,
+      "endLine": 6,
+      "endColumn": 15,
+      "headline": "character constant not length 1",
+      "text": "character constant not length 1"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 129,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 146,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 175,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "ok",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 9,
+      "endLine": 3,
+      "endColumn": 25,
+      "headline": "unbound structure: Integer in path Integer.toString",
+      "text": "unbound structure: Integer in path Integer.toString"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 9,
+      "endLine": 5,
+      "endColumn": 21,
+      "headline": "unbound structure: Lists in path Lists.length",
+      "text": "unbound structure: Lists in path Lists.length"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 9,
+      "endLine": 8,
+      "endColumn": 19,
+      "headline": "unbound structure: Strng in path Strng.size",
+      "text": "unbound structure: Strng in path Strng.size"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 109,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 147,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 173,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "safeDiv",
+      "type": "int * int -> int option",
+      "normalized": "int * int -> int option"
+    },
+    {
+      "chunk": 1,
+      "name": "getOr",
+      "type": "'a option * 'a -> 'a",
+      "normalized": "'a option * 'a -> 'a"
+    },
+    {
+      "chunk": 2,
+      "name": "firstElem",
+      "type": "'a list -> 'a option",
+      "normalized": "'a list -> 'a option"
+    },
+    {
+      "chunk": 3,
+      "name": "mapOpt",
+      "type": "('a -> 'b) -> 'a option -> 'b option",
+      "normalized": "('a -> 'b) -> 'a option -> 'b option"
+    },
+    {
+      "chunk": 4,
+      "name": "bindOpt",
+      "type": "'a option -> ('a -> 'b option) -> 'b option",
+      "normalized": "'a option -> ('a -> 'b option) -> 'b option"
+    },
+    {
+      "chunk": 5,
+      "name": "q",
+      "type": "int option",
+      "normalized": "int option"
+    },
+    {
+      "chunk": 6,
+      "name": "v",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 7,
+      "name": "present",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 8,
+      "name": "withDefault",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 9,
+      "name": "lifted",
+      "type": "int option",
+      "normalized": "int option"
+    },
+    {
+      "chunk": 10,
+      "name": "strOpt",
+      "type": "string option",
+      "normalized": "string option"
+    },
+    {
+      "chunk": 11,
+      "name": "lookup",
+      "type": "''a * (''a * 'b) list -> 'b option",
+      "normalized": "''a * (''a * 'b) list -> 'b option"
+    },
+    {
+      "chunk": 12,
+      "name": "found",
+      "type": "int option",
+      "normalized": "int option"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 11,
+      "severity": "warning",
+      "line": 19,
+      "column": 40,
+      "endLine": 19,
+      "endColumn": 40,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 132,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 183,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 240,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 301,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 357,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 382,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 399,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 423,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 459,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 509,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 553,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 658,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

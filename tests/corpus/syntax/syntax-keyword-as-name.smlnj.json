@@ -1,0 +1,63 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "finish",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 14,
+      "endLine": 3,
+      "endColumn": 17,
+      "headline": "syntax error: replacing  VAL with  WILD",
+      "text": "syntax error: replacing  VAL with  WILD"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 27,
+      "endLine": 3,
+      "endColumn": 30,
+      "headline": "syntax error: replacing  VAL with  EQUALOP",
+      "text": "syntax error: replacing  VAL with  EQUALOP"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 8,
+      "headline": "syntax error: replacing  END with  WILD",
+      "text": "syntax error: replacing  END with  WILD"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 107,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 132,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

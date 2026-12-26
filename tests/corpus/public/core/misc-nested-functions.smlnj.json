@@ -1,0 +1,91 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "countMatches",
+      "type": "''a * ''a list -> int",
+      "normalized": "''a * ''a list -> int"
+    },
+    {
+      "chunk": 1,
+      "name": "process",
+      "type": "int list -> (int * int) list * (string * string) list",
+      "normalized": "int list -> (int * int) list * (string * string) list"
+    },
+    {
+      "chunk": 2,
+      "name": "outer",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 3,
+      "name": "c",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 4,
+      "name": "p",
+      "type": "(int * int) list * (string * string) list",
+      "normalized": "(int * int) list * (string * string) list"
+    },
+    {
+      "chunk": 5,
+      "name": "o'",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 4,
+      "column": 23,
+      "endLine": 4,
+      "endColumn": 23,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 257,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 406,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 559,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 599,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 623,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

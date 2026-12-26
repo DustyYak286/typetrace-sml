@@ -1,0 +1,92 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "sq",
+      "type": "Shapes.shape",
+      "normalized": "Shapes.shape"
+    },
+    {
+      "chunk": 4,
+      "name": "a",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 5,
+      "name": "l",
+      "type": "Shapes.name",
+      "normalized": "Shapes.name"
+    },
+    {
+      "chunk": 6,
+      "name": "same",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 7,
+      "name": "p",
+      "type": "real",
+      "normalized": "real"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature SHAPES = sig\n  datatype shape = Circle of real | Square of real\n  type name = string\n  eqtype id\n  exception BadShape of string\n  val area : shape -> real\n  val label : shape -> name\n  val idOf : shape -> id\nend"
+      ]
+    },
+    {
+      "offset": 281,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature MORE_SHAPES = sig\n  datatype shape = Circle of real | Square of real\n  type name = string\n  eqtype id\n  exception BadShape of string\n  val area : shape -> real\n  val label : shape -> name\n  val idOf : shape -> id\n  val perimeter : shape -> real\nend"
+      ]
+    },
+    {
+      "offset": 363,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Shapes : MORE_SHAPES"
+      ]
+    },
+    {
+      "offset": 796,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 824,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 848,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 873,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 934,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

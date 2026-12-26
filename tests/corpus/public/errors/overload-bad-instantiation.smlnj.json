@@ -1,0 +1,72 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 58,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z * 'Y -> 'Y\n  operand:         'X[OL(+)] -> 'X[OL(+)] -> 'X[OL(+)]\n  in expression: foldl (fn x => (fn acc => x + acc))"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 6,
+      "column": 30,
+      "endLine": 6,
+      "endColumn": 35,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[OL(+)] * 'Z[OL(+)]\n  operand:         (int * int) * (int * int)\n  in expression: p + p"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 8,
+      "column": 31,
+      "endLine": 8,
+      "endColumn": 38,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[OL(+)] * 'Z[OL(+)]\n  operand:         int list * int list\n  in expression: xs + xs"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 10,
+      "column": 5,
+      "endLine": 10,
+      "endColumn": 23,
+      "headline": "expression does not match constraint [overload - bad instantiation]",
+      "text": "expression does not match constraint [overload - bad instantiation]\n  expression: 'Z[INT]\n  constraint: string\n  in expression: 7: string"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 187,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 235,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 286,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 47,
+      "endLine": 5,
+      "endColumn": 79,
+      "headline": "case object and rules do not agree [overload - bad instantiation]",
+      "text": "case object and rules do not agree [overload - bad instantiation]\n  rule domain: 'Z[INT]\n  object: real\n  in expression: (case 1.0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of 2 => ~3   | z2 => z2)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

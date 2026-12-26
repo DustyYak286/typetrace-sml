@@ -1,0 +1,32 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 8,
+      "column": 1,
+      "endLine": 12,
+      "endColumn": 4,
+      "headline": "type key does not match definitional specification",
+      "text": "type key does not match definitional specification"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature KEY = sig\n  type key\n  val compare : key * key -> order\nend"
+      ]
+    },
+    {
+      "offset": 153,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

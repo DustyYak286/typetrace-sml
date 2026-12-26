@@ -1,0 +1,80 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 8,
+      "column": 9,
+      "endLine": 8,
+      "endColumn": 22,
+      "headline": "unbound variable or constructor: volume in path Shapes.volume",
+      "text": "unbound variable or constructor: volume in path Shapes.volume"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 12,
+      "column": 9,
+      "endLine": 12,
+      "endColumn": 27,
+      "headline": "unbound variable or constructor: perimeter in path OnlyArea.perimeter",
+      "text": "unbound variable or constructor: perimeter in path OnlyArea.perimeter"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 14,
+      "column": 9,
+      "endLine": 14,
+      "endColumn": 18,
+      "headline": "unbound variable or constructor: size in path List.size",
+      "text": "unbound variable or constructor: size in path List.size"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Shapes : sig\n  val area : real -> real\n  val perimeter : real -> real\nend"
+      ]
+    },
+    {
+      "offset": 192,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 231,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature AREA = sig\n  val area : real -> real\nend"
+      ]
+    },
+    {
+      "offset": 281,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure OnlyArea : AREA"
+      ]
+    },
+    {
+      "offset": 317,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 361,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

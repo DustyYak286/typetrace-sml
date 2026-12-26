@@ -1,0 +1,220 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "r",
+      "type": "{*:string, +:int, :::int list}",
+      "normalized": "{*:string, +:int, :::int list}"
+    },
+    {
+      "chunk": 1,
+      "name": "plus",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 2,
+      "name": "rest",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 3,
+      "name": "times",
+      "type": "{*:string, +:int} -> string",
+      "normalized": "{*:string, +:int} -> string"
+    },
+    {
+      "chunk": 5,
+      "name": "n",
+      "type": "++",
+      "normalized": "++"
+    },
+    {
+      "chunk": 7,
+      "name": "pair",
+      "type": "string **",
+      "normalized": "string **"
+    },
+    {
+      "chunk": 9,
+      "name": "c",
+      "type": "<=>",
+      "normalized": "<=>"
+    },
+    {
+      "chunk": 11,
+      "name": "+++",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    },
+    {
+      "chunk": 13,
+      "name": "***",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    },
+    {
+      "chunk": 14,
+      "name": "p",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 16,
+      "name": "same",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 18,
+      "name": "back",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 19,
+      "name": "chain",
+      "type": "bool",
+      "normalized": "bool"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 191,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 209,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 235,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 288,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type ++ = int"
+      ]
+    },
+    {
+      "offset": 303,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 319,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type 'a ** = 'a * 'a"
+      ]
+    },
+    {
+      "offset": 341,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 376,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype <=> = Cmp of order"
+      ]
+    },
+    {
+      "offset": 405,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 429,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "infix 1 +++"
+      ]
+    },
+    {
+      "offset": 443,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 468,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "infixr 7 ***"
+      ]
+    },
+    {
+      "offset": 484,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 505,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 528,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "nonfix ="
+      ]
+    },
+    {
+      "offset": 538,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 559,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "infix 4 ="
+      ]
+    },
+    {
+      "offset": 570,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 588,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

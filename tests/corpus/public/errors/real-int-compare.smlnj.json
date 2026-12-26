@@ -1,0 +1,69 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "isPositiveFixed",
+      "type": "real -> bool",
+      "normalized": "real -> bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 29,
+      "endLine": 3,
+      "endColumn": 34,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: real * real\n  operand:         real * 'Z[INT]\n  in expression: x > 0"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 33,
+      "headline": "operator and operand do not agree [equality type required]",
+      "text": "operator and operand do not agree [equality type required]\n  operator domain: ''Z * ''Z\n  operand:         real * real\n  in expression: Real.fromInt 3 = 3.0"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 5,
+      "endLine": 8,
+      "endColumn": 25,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: int\n  operand:         real\n  in expression: Int.toString 2.5"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 99,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 141,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 187,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

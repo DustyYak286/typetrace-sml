@@ -1,0 +1,179 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "identity",
+      "type": "?.X1 -> ?.X1",
+      "normalized": "?.X1 -> ?.X1"
+    },
+    {
+      "chunk": 0,
+      "name": "duplicate",
+      "type": "?.X1 -> ?.X1 * ?.X1",
+      "normalized": "?.X1 -> ?.X1 * ?.X1"
+    },
+    {
+      "chunk": 0,
+      "name": "remaining",
+      "type": "(?.X1 -> ?.X1 * ?.X1) list",
+      "normalized": "(?.X1 -> ?.X1 * ?.X1) list"
+    },
+    {
+      "chunk": 2,
+      "name": "optional",
+      "type": "?.X1 -> ?.X1",
+      "normalized": "?.X1 -> ?.X1"
+    },
+    {
+      "chunk": 5,
+      "name": "wrapped",
+      "type": "'a -> 'a",
+      "normalized": "'a -> 'a"
+    },
+    {
+      "chunk": 6,
+      "name": "both",
+      "type": "int * bool",
+      "normalized": "int * bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 2,
+      "column": 5,
+      "endLine": 2,
+      "endColumn": 91,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 2,
+      "column": 5,
+      "endLine": 2,
+      "endColumn": 91,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 2,
+      "column": 5,
+      "endLine": 2,
+      "endColumn": 91,
+      "headline": "binding not exhaustive",
+      "text": "binding not exhaustive\n          (identity,duplicate :: remaining) = ..."
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 29,
+      "endLine": 4,
+      "endColumn": 47,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: ?.X1\n  operand:         string\n  in expression: duplicate \"sample\""
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 48,
+      "headline": "pattern and expression in val dec do not agree [tycon mismatch]",
+      "text": "pattern and expression in val dec do not agree [tycon mismatch]\n  pattern:    'Z * 'Y\n  expression:    ?.X1\n  in declaration: (result,_) = identity (duplicate \"sample\")"
+    },
+    {
+      "chunk": 1,
+      "severity": "warning",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 48,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 2,
+      "severity": "warning",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 45,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 2,
+      "severity": "warning",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 45,
+      "headline": "binding not exhaustive",
+      "text": "binding not exhaustive\n          SOME optional = ..."
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 7,
+      "column": 5,
+      "endLine": 7,
+      "endColumn": 24,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: ?.X1\n  operand:         'Z[INT]\n  in expression: optional 8"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 177,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 238,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 284,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 321,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a wrap = Wrap of 'a"
+      ]
+    },
+    {
+      "offset": 352,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 397,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

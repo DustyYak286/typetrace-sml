@@ -1,0 +1,24 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 114,
+      "endLine": 5,
+      "endColumn": 170,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: ('Z[INT] * string) * ('Z[INT] * string) list\n  operand:         ('Z[INT] * string) * 'Y[INT] list\n  in expression: let val y5 = z2\n    val y6 = nil in (1,\"\") end :: z2 + 8 :: nil"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

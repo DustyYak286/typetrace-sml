@@ -1,0 +1,148 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "preorder",
+      "type": "'a tree -> 'a list",
+      "normalized": "'a tree -> 'a list"
+    },
+    {
+      "chunk": 2,
+      "name": "inorder",
+      "type": "'a tree -> 'a list",
+      "normalized": "'a tree -> 'a list"
+    },
+    {
+      "chunk": 3,
+      "name": "postorder",
+      "type": "'a tree -> 'a list",
+      "normalized": "'a tree -> 'a list"
+    },
+    {
+      "chunk": 4,
+      "name": "treeMap",
+      "type": "('a -> 'b) -> 'a tree -> 'b tree",
+      "normalized": "('a -> 'b) -> 'a tree -> 'b tree"
+    },
+    {
+      "chunk": 5,
+      "name": "treeFold",
+      "type": "('a * 'b * 'a -> 'a) -> 'a -> 'b tree -> 'a",
+      "normalized": "('a * 'b * 'a -> 'a) -> 'a -> 'b tree -> 'a"
+    },
+    {
+      "chunk": 6,
+      "name": "depth",
+      "type": "'a tree -> int",
+      "normalized": "'a tree -> int"
+    },
+    {
+      "chunk": 7,
+      "name": "leaves",
+      "type": "'a tree -> int",
+      "normalized": "'a tree -> int"
+    },
+    {
+      "chunk": 8,
+      "name": "t",
+      "type": "int tree",
+      "normalized": "int tree"
+    },
+    {
+      "chunk": 9,
+      "name": "strs",
+      "type": "string tree",
+      "normalized": "string tree"
+    },
+    {
+      "chunk": 10,
+      "name": "total",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 11,
+      "name": "d",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a tree = Leaf | Node of 'a tree * 'a * 'a tree"
+      ]
+    },
+    {
+      "offset": 115,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 200,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 281,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 371,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 468,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 569,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 634,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 687,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 749,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 784,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 838,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

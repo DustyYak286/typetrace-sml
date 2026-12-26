@@ -1,0 +1,69 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "toStrFixed",
+      "type": "int -> string",
+      "normalized": "int -> string"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 33,
+      "endLine": 3,
+      "endColumn": 42,
+      "headline": "operator and operand do not agree [overload - user bound tyvar]",
+      "text": "operator and operand do not agree [overload - user bound tyvar]\n  operator domain: 'Z[OL(+)] * 'Z[OL(+)]\n  operand:         'a * 'Y[INT]\n  in expression: hd xs + 0"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 31,
+      "endLine": 5,
+      "endColumn": 45,
+      "headline": "operator and operand do not agree [UBOUND match]",
+      "text": "operator and operand do not agree [UBOUND match]\n  operator domain: int\n  operand:         'a\n  in expression: Int.toString x"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 5,
+      "endLine": 8,
+      "endColumn": 33,
+      "headline": "pattern and expression in val dec do not agree [overload - user bound tyvar]",
+      "text": "pattern and expression in val dec do not agree [overload - user bound tyvar]\n  pattern:    'a -> 'a\n  expression:    'Z[INT] -> 'Z[INT]\n  in declaration: f : 'a -> 'a = (fn x => x + 1)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 153,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 211,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 263,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

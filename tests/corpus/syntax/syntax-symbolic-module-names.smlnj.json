@@ -1,0 +1,112 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 11,
+      "endLine": 5,
+      "endColumn": 22,
+      "headline": "syntax error: deleting  IDS EQUALOP STRUCT",
+      "text": "syntax error: deleting  IDS EQUALOP STRUCT"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 23,
+      "endLine": 5,
+      "endColumn": 26,
+      "headline": "syntax error: deleting  VAL",
+      "text": "syntax error: deleting  VAL"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 31,
+      "endLine": 5,
+      "endColumn": 31,
+      "headline": "syntax error: replacing  INT with  STRUCT",
+      "text": "syntax error: replacing  INT with  STRUCT"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 7,
+      "column": 11,
+      "endLine": 7,
+      "endColumn": 19,
+      "headline": "syntax error: deleting  IDS EQUALOP SIG",
+      "text": "syntax error: deleting  IDS EQUALOP SIG"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 7,
+      "column": 20,
+      "endLine": 7,
+      "endColumn": 27,
+      "headline": "syntax error: deleting  VAL IDA COLON",
+      "text": "syntax error: deleting  VAL IDA COLON"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 7,
+      "column": 32,
+      "endLine": 7,
+      "endColumn": 32,
+      "headline": "syntax error found at END",
+      "text": "syntax error found at END"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 9,
+      "column": 7,
+      "endLine": 9,
+      "endColumn": 9,
+      "headline": "fixity precedence must be between 0 and 9",
+      "text": "fixity precedence must be between 0 and 9"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 208,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 256,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 281,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Plus : sig\n  val x : int\nend"
+      ]
+    },
+    {
+      "offset": 320,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "infix 9 ++"
+      ]
+    }
+  ]
+}

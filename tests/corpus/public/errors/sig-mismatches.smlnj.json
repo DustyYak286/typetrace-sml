@@ -1,0 +1,112 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 12,
+      "column": 1,
+      "endLine": 17,
+      "endColumn": 4,
+      "headline": "unmatched value specification: pop",
+      "text": "unmatched value specification: pop"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 21,
+      "column": 1,
+      "endLine": 27,
+      "endColumn": 4,
+      "headline": "unmatched type specification: t",
+      "text": "unmatched type specification: t"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 31,
+      "column": 1,
+      "endLine": 38,
+      "endColumn": 4,
+      "headline": "value type in structure does not match signature spec",
+      "text": "value type in structure does not match signature spec\n    name: push\n  spec:   'a * 'a ?.IntOnly.t -> 'a ?.IntOnly.t\n  actual: int * int list -> int list"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 44,
+      "column": 1,
+      "endLine": 48,
+      "endColumn": 4,
+      "headline": "type t does not match definitional specification",
+      "text": "type t does not match definitional specification"
+    },
+    {
+      "chunk": 7,
+      "severity": "error",
+      "line": 54,
+      "column": 1,
+      "endLine": 54,
+      "endColumn": 49,
+      "headline": "type t must be an equality type",
+      "text": "type t must be an equality type"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature STACK = sig\n  type 'a t\n  val empty : 'a t\n  val push : 'a * 'a t -> 'a t\n  val pop : 'a t -> ('a * 'a t) option\nend"
+      ]
+    },
+    {
+      "offset": 271,
+      "ok": false,
+      "failure": "Bind",
+      "declarations": []
+    },
+    {
+      "offset": 410,
+      "ok": false,
+      "failure": "Bind",
+      "declarations": []
+    },
+    {
+      "offset": 588,
+      "ok": false,
+      "failure": "Bind",
+      "declarations": []
+    },
+    {
+      "offset": 808,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature FIXED = sig\n  type t = int\n  val x : t\nend"
+      ]
+    },
+    {
+      "offset": 859,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 967,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature EQT = sig\n  eqtype t\nend"
+      ]
+    },
+    {
+      "offset": 1002,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

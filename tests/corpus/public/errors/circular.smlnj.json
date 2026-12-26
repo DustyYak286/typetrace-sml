@@ -1,0 +1,40 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 5,
+      "endLine": 3,
+      "endColumn": 12,
+      "headline": "right-hand-side of clause does not agree with function result type [circularity]",
+      "text": "right-hand-side of clause does not agree with function result type [circularity]\n  expression:  'Z -> 'Y\n  result type:  'Y\n  in declaration: f = (fn x => f)"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 11,
+      "endLine": 5,
+      "endColumn": 14,
+      "headline": "operator is not a function [circularity]",
+      "text": "operator is not a function [circularity]\n  operator: 'Z\n  in expression: x x"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 90,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

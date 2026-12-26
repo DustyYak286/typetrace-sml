@@ -1,0 +1,118 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "isSorted",
+      "type": "int list -> bool",
+      "normalized": "int list -> bool"
+    },
+    {
+      "chunk": 2,
+      "name": "allIn",
+      "type": "(int -> bool) * tree -> bool",
+      "normalized": "(int -> bool) * tree -> bool"
+    },
+    {
+      "chunk": 3,
+      "name": "isBST",
+      "type": "tree -> bool",
+      "normalized": "tree -> bool"
+    },
+    {
+      "chunk": 4,
+      "name": "insert",
+      "type": "int * tree -> tree",
+      "normalized": "int * tree -> tree"
+    },
+    {
+      "chunk": 5,
+      "name": "balanced",
+      "type": "tree -> bool * int",
+      "normalized": "tree -> bool * int"
+    },
+    {
+      "chunk": 6,
+      "name": "t",
+      "type": "tree",
+      "normalized": "tree"
+    },
+    {
+      "chunk": 7,
+      "name": "ok",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 8,
+      "name": "isBalanced",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 8,
+      "name": "h",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype tree = Leaf | Node of tree * int * tree"
+      ]
+    },
+    {
+      "offset": 127,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 218,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 324,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 472,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 667,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 900,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 943,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 961,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

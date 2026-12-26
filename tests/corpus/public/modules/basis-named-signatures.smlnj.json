@@ -1,0 +1,119 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Clock : TIME"
+      ]
+    },
+    {
+      "offset": 87,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Calendar : DATE"
+      ]
+    },
+    {
+      "offset": 114,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure System : OS"
+      ]
+    },
+    {
+      "offset": 137,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Process : OS_PROCESS"
+      ]
+    },
+    {
+      "offset": 169,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Paths : OS_PATH"
+      ]
+    },
+    {
+      "offset": 196,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Files : OS_FILE_SYS"
+      ]
+    },
+    {
+      "offset": 226,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Descriptors : OS_IO"
+      ]
+    },
+    {
+      "offset": 257,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure FloatInfo : IEEE_REAL"
+      ]
+    },
+    {
+      "offset": 289,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Characters : MONO_VECTOR_2015?"
+      ]
+    },
+    {
+      "offset": 324,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Octets : MONO_ARRAY_2015?"
+      ]
+    },
+    {
+      "offset": 355,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Matrix : ARRAY2"
+      ]
+    },
+    {
+      "offset": 382,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Packing : PACK_REAL"
+      ]
+    },
+    {
+      "offset": 432,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Words : PACK_WORD"
+      ]
+    },
+    {
+      "offset": 477,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Vectors : MONO_VECTOR_2015?"
+      ]
+    }
+  ]
+}

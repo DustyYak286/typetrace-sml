@@ -1,0 +1,20 @@
+(* The List and ListPair structures from the Standard Basis. *)
+val xs = [5, 3, 8, 1];
+val n = List.length xs;
+val r = List.rev xs;
+val second = List.nth (xs, 1);
+val firstTwo = List.take (xs, 2);
+val lastTwo = List.drop (xs, 2);
+val last = List.last xs;
+val flat = List.concat [[1], [2, 3]];
+val found = List.find (fn x => x > 4) xs;
+val (small, big) = List.partition (fn x => x < 5) xs;
+val table = List.tabulate (4, fn i => i * 10);
+val _ = List.app (fn _ => ()) xs;
+val nullCheck = List.null [];
+val revAppended = List.revAppend ([1, 2], [3]);
+val zipped = ListPair.zip ([1, 2, 3], ["a", "b", "c"]);
+val (nums, strs) = ListPair.unzip zipped;
+val sums = ListPair.map (op +) ([1, 2], [10, 20]);
+val allSmall = ListPair.all (fn (a, b) => a < b) ([1, 2], [3, 4]);
+val collated = List.collate Int.compare ([1, 2], [1, 3]);

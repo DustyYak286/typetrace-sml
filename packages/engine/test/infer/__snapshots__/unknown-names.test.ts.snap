@@ -1,0 +1,646 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`whole derivations with unknown names > fun f n = if n = 0 then 1 else n * fact (n - 1) 1`] = `
+[
+  {
+    "fact": "fact: not defined",
+    "from": [],
+    "note": "SML/NJ reports this before it checks types. Checking continues without learning a type from this name. A possible fix is f, if this is meant to be a recursive call.",
+    "rule": "name-resolution",
+  },
+  {
+    "fact": "f : 'a -> 'b",
+    "from": [],
+    "note": "start with the most general type",
+    "rule": "start-general",
+  },
+  {
+    "fact": "n : 'a",
+    "from": [
+      2,
+    ],
+    "note": "n is the input",
+    "rule": "inputs-outputs",
+  },
+  {
+    "fact": "if n = 0 then 1 else n * fact (n - 1) : 'b",
+    "from": [
+      2,
+    ],
+    "note": "the body is the result",
+    "rule": "inputs-outputs",
+  },
+  {
+    "fact": "= : ''c * ''c -> bool",
+    "from": [],
+    "note": "definition of =",
+    "rule": "known-types",
+  },
+  {
+    "fact": "n : ''c",
+    "from": [
+      5,
+    ],
+    "note": "n is the left operand of =",
+    "rule": "known-types",
+  },
+  {
+    "fact": "'a = ''c",
+    "from": [
+      3,
+      6,
+    ],
+    "note": "this type must support equality (=)",
+    "rule": "equality-type",
+  },
+  {
+    "fact": "0 : int",
+    "from": [],
+    "note": "0 is an int",
+    "rule": "literals",
+  },
+  {
+    "fact": "''c = int",
+    "from": [
+      5,
+      8,
+    ],
+    "note": "0 is the right operand of =",
+    "rule": "unify",
+  },
+  {
+    "fact": "n = 0 : bool",
+    "from": [
+      5,
+    ],
+    "note": "= returns a bool",
+    "rule": "known-types",
+  },
+  {
+    "fact": "1 : int",
+    "from": [],
+    "note": "1 is an int",
+    "rule": "literals",
+  },
+  {
+    "fact": "* : 'd * 'd -> 'd",
+    "from": [],
+    "note": "* works on int, word or real: 'd is one of them",
+    "rule": "known-types",
+  },
+  {
+    "fact": "n : 'd",
+    "from": [
+      12,
+    ],
+    "note": "n is the left operand of *",
+    "rule": "known-types",
+  },
+  {
+    "fact": "- : int * int -> int",
+    "from": [],
+    "note": "definition of -",
+    "rule": "known-types",
+  },
+  {
+    "fact": "1 : int",
+    "from": [
+      14,
+    ],
+    "note": "1 is the right operand of -",
+    "rule": "known-types",
+  },
+  {
+    "fact": "n - 1 : int",
+    "from": [
+      14,
+    ],
+    "note": "- returns an int",
+    "rule": "known-types",
+  },
+  {
+    "fact": "'d = int",
+    "from": [
+      3,
+      7,
+      9,
+      13,
+    ],
+    "note": "n cannot have two different types",
+    "rule": "unify",
+  },
+  {
+    "fact": "n * fact (n - 1) : int",
+    "from": [
+      12,
+      17,
+    ],
+    "note": "* returns an int",
+    "rule": "known-types",
+  },
+  {
+    "fact": "if n = 0 then 1 else n * fact (n - 1) : int",
+    "from": [
+      11,
+      18,
+    ],
+    "note": "an if has the type of its branches",
+    "rule": "if-branches",
+  },
+  {
+    "fact": "'b = int",
+    "from": [
+      4,
+      19,
+    ],
+    "note": "the body cannot have two different types",
+    "rule": "unify",
+  },
+]
+`;
+
+exports[`whole derivations with unknown names > fun g (x : int lsit) = x 1`] = `
+[
+  {
+    "fact": "lsit: not defined",
+    "from": [],
+    "note": "SML/NJ reports this before it checks types. Checking continues without learning a type from this name. A possible fix is list, which is defined here.",
+    "rule": "name-resolution",
+  },
+  {
+    "fact": "g : 'a -> 'b",
+    "from": [],
+    "note": "start with the most general type",
+    "rule": "start-general",
+  },
+]
+`;
+
+exports[`whole derivations with unknown names > fun g (x:int lsit) = (x+1, not x) 1`] = `
+[
+  {
+    "fact": "lsit: not defined",
+    "from": [],
+    "note": "SML/NJ reports this before it checks types. Checking continues without learning a type from this name. A possible fix is list, which is defined here.",
+    "rule": "name-resolution",
+  },
+  {
+    "fact": "g : 'a -> 'b",
+    "from": [],
+    "note": "start with the most general type",
+    "rule": "start-general",
+  },
+  {
+    "fact": "(x+1, not x) : 'b",
+    "from": [
+      2,
+    ],
+    "note": "the body is the result",
+    "rule": "inputs-outputs",
+  },
+  {
+    "fact": "+ : 'c * 'c -> 'c",
+    "from": [],
+    "note": "+ works on int, word or real: 'c is one of them",
+    "rule": "known-types",
+  },
+  {
+    "fact": "CLASH 'c ~ int [E]",
+    "from": [
+      4,
+    ],
+    "note": "x is the left operand of +. SML/NJ writes the unknown written type as [E].",
+    "rule": "unify",
+  },
+]
+`;
+
+exports[`whole derivations with unknown names > fun h (Smoe x) = (x, 1 + true) 1`] = `
+[
+  {
+    "fact": "Smoe: not defined",
+    "from": [],
+    "note": "SML/NJ reports this before it checks types. Checking continues without learning a type from this name.",
+    "rule": "name-resolution",
+  },
+  {
+    "fact": "x: not defined",
+    "from": [],
+    "note": "SML/NJ reports this before it checks types. Checking continues without learning a type from this name.",
+    "rule": "name-resolution",
+  },
+  {
+    "fact": "h : 'a -> 'b",
+    "from": [],
+    "note": "start with the most general type",
+    "rule": "start-general",
+  },
+  {
+    "fact": "(x, 1 + true) : 'b",
+    "from": [
+      3,
+    ],
+    "note": "the body is the result",
+    "rule": "inputs-outputs",
+  },
+  {
+    "fact": "+ : int * int -> int",
+    "from": [],
+    "note": "definition of +",
+    "rule": "known-types",
+  },
+  {
+    "fact": "1 : int",
+    "from": [
+      5,
+    ],
+    "note": "1 is the left operand of +",
+    "rule": "known-types",
+  },
+  {
+    "fact": "true : bool",
+    "from": [],
+    "note": "definition of true",
+    "rule": "known-types",
+  },
+  {
+    "fact": "CLASH int ~ bool",
+    "from": [
+      5,
+      7,
+    ],
+    "note": "+ needs an int as its second argument, but true is a bool",
+    "rule": "unify",
+  },
+]
+`;
+
+exports[`whole derivations with unknown names > val n = List.lenght [1, 2] 1`] = `
+[
+  {
+    "fact": "List.lenght: not defined",
+    "from": [],
+    "note": "SML/NJ reports this before it checks types. Checking continues without learning a type from this name. A possible fix is List.length, which is defined here.",
+    "rule": "name-resolution",
+  },
+  {
+    "fact": "n : 'a",
+    "from": [],
+    "note": "start with the most general type",
+    "rule": "start-general",
+  },
+  {
+    "fact": "List.lenght [1, 2] : 'a",
+    "from": [
+      2,
+    ],
+    "note": "n is bound to List.lenght [1, 2]",
+    "rule": "val-binding",
+  },
+  {
+    "fact": "1 : int",
+    "from": [],
+    "note": "1 is an int",
+    "rule": "literals",
+  },
+  {
+    "fact": "2 : int",
+    "from": [],
+    "note": "2 is an int",
+    "rule": "literals",
+  },
+  {
+    "fact": "[1, 2] : int list",
+    "from": [
+      4,
+      5,
+    ],
+    "note": "a list of its elements’ type",
+    "rule": "list-elements",
+  },
+]
+`;
+
+exports[`whole derivations with unknown names > val n = Lst.map (fn x => x) [1,2] 1`] = `
+[
+  {
+    "fact": "Lst.map: not defined",
+    "from": [],
+    "note": "SML/NJ reports this before it checks types. Checking continues without learning a type from this name. A possible fix is List, which is defined here.",
+    "rule": "name-resolution",
+  },
+  {
+    "fact": "n : 'a",
+    "from": [],
+    "note": "start with the most general type",
+    "rule": "start-general",
+  },
+  {
+    "fact": "Lst.map (fn x => x) [1,2] : 'a",
+    "from": [
+      2,
+    ],
+    "note": "n is bound to Lst.map (fn x => x) [1,2]",
+    "rule": "val-binding",
+  },
+  {
+    "fact": "fn x => x : 'b -> 'c",
+    "from": [],
+    "note": "start with the most general type",
+    "rule": "start-general",
+  },
+  {
+    "fact": "x : 'b",
+    "from": [
+      4,
+    ],
+    "note": "x is the input of fn",
+    "rule": "inputs-outputs",
+  },
+  {
+    "fact": "x : 'c",
+    "from": [
+      4,
+    ],
+    "note": "the body of fn is its result",
+    "rule": "inputs-outputs",
+  },
+  {
+    "fact": "'c = 'b",
+    "from": [
+      5,
+      6,
+    ],
+    "note": "the body of fn cannot have two different types",
+    "rule": "unify",
+  },
+  {
+    "fact": "1 : int",
+    "from": [],
+    "note": "1 is an int",
+    "rule": "literals",
+  },
+  {
+    "fact": "2 : int",
+    "from": [],
+    "note": "2 is an int",
+    "rule": "literals",
+  },
+  {
+    "fact": "[1,2] : int list",
+    "from": [
+      8,
+      9,
+    ],
+    "note": "a list of its elements’ type",
+    "rule": "list-elements",
+  },
+]
+`;
+
+exports[`whole derivations with unknown names > val x = (1 + true, missing) 1`] = `
+[
+  {
+    "fact": "missing: not defined",
+    "from": [],
+    "note": "SML/NJ reports this before it checks types. Checking continues without learning a type from this name.",
+    "rule": "name-resolution",
+  },
+  {
+    "fact": "x : 'a",
+    "from": [],
+    "note": "start with the most general type",
+    "rule": "start-general",
+  },
+  {
+    "fact": "(1 + true, missing) : 'a",
+    "from": [
+      2,
+    ],
+    "note": "x is bound to (1 + true, missing)",
+    "rule": "val-binding",
+  },
+  {
+    "fact": "+ : int * int -> int",
+    "from": [],
+    "note": "definition of +",
+    "rule": "known-types",
+  },
+  {
+    "fact": "1 : int",
+    "from": [
+      4,
+    ],
+    "note": "1 is the left operand of +",
+    "rule": "known-types",
+  },
+  {
+    "fact": "true : bool",
+    "from": [],
+    "note": "definition of true",
+    "rule": "known-types",
+  },
+  {
+    "fact": "CLASH int ~ bool",
+    "from": [
+      4,
+      6,
+    ],
+    "note": "+ needs an int as its second argument, but true is a bool",
+    "rule": "unify",
+  },
+]
+`;
+
+exports[`whole derivations with unknown names > val x = (missing, absent, 1 + true) 1`] = `
+[
+  {
+    "fact": "absent: not defined",
+    "from": [],
+    "note": "SML/NJ reports this before it checks types. Checking continues without learning a type from this name.",
+    "rule": "name-resolution",
+  },
+  {
+    "fact": "missing: not defined",
+    "from": [],
+    "note": "SML/NJ reports this before it checks types. Checking continues without learning a type from this name.",
+    "rule": "name-resolution",
+  },
+  {
+    "fact": "x : 'a",
+    "from": [],
+    "note": "start with the most general type",
+    "rule": "start-general",
+  },
+  {
+    "fact": "(missing, absent, 1 + true) : 'a",
+    "from": [
+      3,
+    ],
+    "note": "x is bound to (missing, absent, 1 + true)",
+    "rule": "val-binding",
+  },
+  {
+    "fact": "+ : int * int -> int",
+    "from": [],
+    "note": "definition of +",
+    "rule": "known-types",
+  },
+  {
+    "fact": "1 : int",
+    "from": [
+      5,
+    ],
+    "note": "1 is the left operand of +",
+    "rule": "known-types",
+  },
+  {
+    "fact": "true : bool",
+    "from": [],
+    "note": "definition of true",
+    "rule": "known-types",
+  },
+  {
+    "fact": "CLASH int ~ bool",
+    "from": [
+      5,
+      7,
+    ],
+    "note": "+ needs an int as its second argument, but true is a bool",
+    "rule": "unify",
+  },
+]
+`;
+
+exports[`whole derivations with unknown names > val x = let val y = missing in (y + 1, not y) end 1`] = `
+[
+  {
+    "fact": "missing: not defined",
+    "from": [],
+    "note": "SML/NJ reports this before it checks types. Checking continues without learning a type from this name.",
+    "rule": "name-resolution",
+  },
+  {
+    "fact": "x : 'a",
+    "from": [],
+    "note": "start with the most general type",
+    "rule": "start-general",
+  },
+  {
+    "fact": "let val y = missing in (y + 1, not y) end : 'a",
+    "from": [
+      2,
+    ],
+    "note": "x is bound to let val y = missing in (y + 1, not y) end",
+    "rule": "val-binding",
+  },
+  {
+    "fact": "+ : int * int -> int",
+    "from": [],
+    "note": "definition of +",
+    "rule": "known-types",
+  },
+  {
+    "fact": "1 : int",
+    "from": [
+      4,
+    ],
+    "note": "1 is the right operand of +",
+    "rule": "known-types",
+  },
+  {
+    "fact": "y + 1 : int",
+    "from": [
+      4,
+    ],
+    "note": "+ returns an int",
+    "rule": "known-types",
+  },
+  {
+    "fact": "not : bool -> bool",
+    "from": [],
+    "note": "definition of not",
+    "rule": "known-types",
+  },
+  {
+    "fact": "not y : bool",
+    "from": [
+      7,
+    ],
+    "note": "not returns a bool",
+    "rule": "known-types",
+  },
+  {
+    "fact": "(y + 1, not y) : int * bool",
+    "from": [
+      6,
+      8,
+    ],
+    "note": "a tuple has the types of its components",
+    "rule": "tuples",
+  },
+  {
+    "fact": "'a = int * bool",
+    "from": [
+      3,
+      9,
+    ],
+    "note": "x is bound to let val y = missing in (y + 1, not y) end",
+    "rule": "unify",
+  },
+]
+`;
+
+exports[`whole derivations with unknown names > val y = (missing, 1 + true) 1`] = `
+[
+  {
+    "fact": "missing: not defined",
+    "from": [],
+    "note": "SML/NJ reports this before it checks types. Checking continues without learning a type from this name.",
+    "rule": "name-resolution",
+  },
+  {
+    "fact": "y : 'a",
+    "from": [],
+    "note": "start with the most general type",
+    "rule": "start-general",
+  },
+  {
+    "fact": "(missing, 1 + true) : 'a",
+    "from": [
+      2,
+    ],
+    "note": "y is bound to (missing, 1 + true)",
+    "rule": "val-binding",
+  },
+  {
+    "fact": "+ : int * int -> int",
+    "from": [],
+    "note": "definition of +",
+    "rule": "known-types",
+  },
+  {
+    "fact": "1 : int",
+    "from": [
+      4,
+    ],
+    "note": "1 is the left operand of +",
+    "rule": "known-types",
+  },
+  {
+    "fact": "true : bool",
+    "from": [],
+    "note": "definition of true",
+    "rule": "known-types",
+  },
+  {
+    "fact": "CLASH int ~ bool",
+    "from": [
+      4,
+      6,
+    ],
+    "note": "+ needs an int as its second argument, but true is a bool",
+    "rule": "unify",
+  },
+]
+`;

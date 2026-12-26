@@ -1,0 +1,75 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "count",
+      "type": "int ref",
+      "normalized": "int ref"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 27,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[OL(+)] * 'Z[OL(+)]\n  operand:         int ref * 'Y[INT]\n  in expression: count + 1"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 7,
+      "column": 5,
+      "endLine": 7,
+      "endColumn": 29,
+      "headline": "right-hand-side of clause does not agree with function result type [tycon mismatch]",
+      "text": "right-hand-side of clause does not agree with function result type [tycon mismatch]\n  expression:  int ref\n  result type:  int\n  in declaration: current = (fn () => count: int)"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 9,
+      "column": 5,
+      "endLine": 9,
+      "endColumn": 11,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z ref\n  operand:         'Y[INT]\n  in expression: ! 5"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 91,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 131,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 160,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 202,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

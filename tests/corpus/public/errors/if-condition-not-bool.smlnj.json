@@ -1,0 +1,53 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "nonEmptyFixed",
+      "type": "'a list -> bool",
+      "normalized": "'a list -> bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 15,
+      "endLine": 3,
+      "endColumn": 46,
+      "headline": "test expression in if is not of type bool [overload - bad instantiation]",
+      "text": "test expression in if is not of type bool [overload - bad instantiation]\n  test expression: 'Z[INT]\n  in expression: if n mod 2 then true else false"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 19,
+      "endLine": 5,
+      "endColumn": 52,
+      "headline": "test expression in if is not of type bool [tycon mismatch]",
+      "text": "test expression in if is not of type bool [tycon mismatch]\n  test expression: int\n  in expression: if length xs then true else false"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 111,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 176,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

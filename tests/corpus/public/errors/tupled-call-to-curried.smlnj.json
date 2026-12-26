@@ -1,0 +1,49 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "add",
+      "type": "int -> int -> int",
+      "normalized": "int -> int -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "fine",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 23,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: int\n  operand:         'Z[INT] * 'Y[INT]\n  in expression: add (1,2)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 75,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 111,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

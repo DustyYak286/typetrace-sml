@@ -1,0 +1,37 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "sizeOf",
+      "type": "int -> ?.size",
+      "normalized": "int -> ?.size"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 10,
+      "column": 15,
+      "endLine": 10,
+      "endColumn": 54,
+      "headline": "match redundant",
+      "text": "match redundant\n          Small => ...\n    -->   _ => ...\n  "
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 266,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

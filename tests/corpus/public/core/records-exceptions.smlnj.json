@@ -1,0 +1,143 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "student",
+      "type": "{gpa:real, name:string, year:int}",
+      "normalized": "{gpa:real, name:string, year:int}"
+    },
+    {
+      "chunk": 1,
+      "name": "nameOf",
+      "type": "{gpa:'a, name:'b, year:'c} -> 'b",
+      "normalized": "{gpa:'a, name:'b, year:'c} -> 'b"
+    },
+    {
+      "chunk": 2,
+      "name": "y",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "older",
+      "type": "{age:int, name:string} -> {age:int, name:string}",
+      "normalized": "{age:int, name:string} -> {age:int, name:string}"
+    },
+    {
+      "chunk": 6,
+      "name": "find",
+      "type": "''a * (''a * 'b) list -> 'b",
+      "normalized": "''a * (''a * 'b) list -> 'b"
+    },
+    {
+      "chunk": 7,
+      "name": "safeFind",
+      "type": "''a * (''a * 'b) list -> 'b option",
+      "normalized": "''a * (''a * 'b) list -> 'b option"
+    },
+    {
+      "chunk": 8,
+      "name": "checkPos",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 9,
+      "name": "r",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 10,
+      "name": "firstOr",
+      "type": "'a -> 'a list -> 'a",
+      "normalized": "'a -> 'a list -> 'a"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 6,
+      "severity": "warning",
+      "line": 9,
+      "column": 38,
+      "endLine": 9,
+      "endColumn": 38,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 91,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 128,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 151,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 220,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "exception NotFound"
+      ]
+    },
+    {
+      "offset": 240,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "exception Invalid of string"
+      ]
+    },
+    {
+      "offset": 269,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 373,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 439,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 503,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 547,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

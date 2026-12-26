@@ -1,0 +1,152 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "square",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 1,
+      "name": "half",
+      "type": "real -> real",
+      "normalized": "real -> real"
+    },
+    {
+      "chunk": 2,
+      "name": "length'",
+      "type": "'a list -> int",
+      "normalized": "'a list -> int"
+    },
+    {
+      "chunk": 3,
+      "name": "ident",
+      "type": "'a -> 'a",
+      "normalized": "'a -> 'a"
+    },
+    {
+      "chunk": 4,
+      "name": "swap",
+      "type": "'a * 'b -> 'b * 'a",
+      "normalized": "'a * 'b -> 'b * 'a"
+    },
+    {
+      "chunk": 5,
+      "name": "empty",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 6,
+      "name": "nothing",
+      "type": "string option",
+      "normalized": "string option"
+    },
+    {
+      "chunk": 7,
+      "name": "f",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 8,
+      "name": "pair",
+      "type": "int * string",
+      "normalized": "int * string"
+    },
+    {
+      "chunk": 9,
+      "name": "firstOf",
+      "type": "'a list -> 'a option",
+      "normalized": "'a list -> 'a option"
+    },
+    {
+      "chunk": 10,
+      "name": "apply",
+      "type": "('a -> 'b) -> 'a -> 'b",
+      "normalized": "('a -> 'b) -> 'a -> 'b"
+    },
+    {
+      "chunk": 11,
+      "name": "n",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 115,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 153,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 248,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 280,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 338,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 365,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 401,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 437,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 473,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 536,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 582,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

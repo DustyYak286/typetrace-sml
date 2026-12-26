@@ -1,0 +1,199 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "member",
+      "type": "''a * ''a list -> bool",
+      "normalized": "''a * ''a list -> bool"
+    },
+    {
+      "chunk": 1,
+      "name": "remove",
+      "type": "''a * ''a list -> ''a list",
+      "normalized": "''a * ''a list -> ''a list"
+    },
+    {
+      "chunk": 2,
+      "name": "dedup",
+      "type": "''a list -> ''a list",
+      "normalized": "''a list -> ''a list"
+    },
+    {
+      "chunk": 3,
+      "name": "assoc",
+      "type": "''a * (''a * 'b) list -> 'b option",
+      "normalized": "''a * (''a * 'b) list -> 'b option"
+    },
+    {
+      "chunk": 4,
+      "name": "allEqual",
+      "type": "''a list -> bool",
+      "normalized": "''a list -> bool"
+    },
+    {
+      "chunk": 6,
+      "name": "sameShape",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 7,
+      "name": "inList",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 8,
+      "name": "pairsEq",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 9,
+      "name": "listsEq",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 10,
+      "name": "notEqual",
+      "type": "''a * ''a -> bool",
+      "normalized": "''a * ''a -> bool"
+    },
+    {
+      "chunk": 11,
+      "name": "strs",
+      "type": "string list",
+      "normalized": "string list"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 3,
+      "column": 29,
+      "endLine": 3,
+      "endColumn": 29,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 1,
+      "severity": "warning",
+      "line": 5,
+      "column": 32,
+      "endLine": 5,
+      "endColumn": 32,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 3,
+      "severity": "warning",
+      "line": 9,
+      "column": 39,
+      "endLine": 9,
+      "endColumn": 39,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 4,
+      "severity": "warning",
+      "line": 12,
+      "column": 35,
+      "endLine": 12,
+      "endColumn": 35,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 10,
+      "severity": "warning",
+      "line": 18,
+      "column": 25,
+      "endLine": 18,
+      "endColumn": 27,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 148,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 253,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 322,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 424,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 539,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype shape = Circle of int | Square of int"
+      ]
+    },
+    {
+      "offset": 587,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 624,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 678,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 713,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 752,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 782,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "u",
+      "type": "?.X1 list ref * ?.X2 option ref",
+      "normalized": "?.X1 list ref * ?.X2 option ref"
+    },
+    {
+      "chunk": 2,
+      "name": "r",
+      "type": "?.X1 list ref",
+      "normalized": "?.X1 list ref"
+    },
+    {
+      "chunk": 3,
+      "name": "s",
+      "type": "?.X1 list ref",
+      "normalized": "?.X1 list ref"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 3,
+      "column": 5,
+      "endLine": 3,
+      "endColumn": 27,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 63,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: ?.X1 list ref * ?.X1 list\n  operand:         ?.X1 list ref * ?.X2 list\n  in expression: (fn {1=1,...} => 1) u := (case (! ((fn {2=2,...} => 2) u))                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of SOME x => x :: nil   | NONE => nil)"
+    },
+    {
+      "chunk": 2,
+      "severity": "warning",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 15,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 3,
+      "severity": "warning",
+      "line": 7,
+      "column": 5,
+      "endLine": 7,
+      "endColumn": 15,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 9,
+      "column": 5,
+      "endLine": 9,
+      "endColumn": 20,
+      "headline": "operator and operand do not agree [equality type required]",
+      "text": "operator and operand do not agree [equality type required]\n  operator domain: ''Z * ''Z\n  operand:         ?.X1 list * ?.X1 list\n  in expression: ! r = ! s"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 121,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 197,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 213,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 229,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

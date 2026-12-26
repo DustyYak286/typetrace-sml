@@ -1,0 +1,61 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "firstOrEmpty'",
+      "type": "'a list -> 'a list",
+      "normalized": "'a list -> 'a list"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 32,
+      "headline": "pattern to left of \"as\" must be variable",
+      "text": "pattern to left of \"as\" must be variable"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 15,
+      "column": 15,
+      "endLine": 15,
+      "endColumn": 25,
+      "headline": "pattern to left of \"as\" must be variable",
+      "text": "pattern to left of \"as\" must be variable"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 206,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 314,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype light = Green | Red"
+      ]
+    },
+    {
+      "offset": 345,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

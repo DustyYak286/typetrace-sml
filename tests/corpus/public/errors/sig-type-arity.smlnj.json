@@ -1,0 +1,120 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 9,
+      "column": 50,
+      "endLine": 9,
+      "endColumn": 55,
+      "headline": "type constructor table given 0 arguments, wants 1",
+      "text": "type constructor table given 0 arguments, wants 1"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 11,
+      "column": 55,
+      "endLine": 11,
+      "endColumn": 61,
+      "headline": "type constructor Assembly.option given 2 arguments, wants 1",
+      "text": "type constructor Assembly.option given 2 arguments, wants 1"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 15,
+      "column": 38,
+      "endLine": 15,
+      "endColumn": 43,
+      "headline": "type constructor Shapes.shape given 1 arguments, wants 0",
+      "text": "type constructor Shapes.shape given 1 arguments, wants 0"
+    },
+    {
+      "chunk": 6,
+      "severity": "error",
+      "line": 17,
+      "column": 40,
+      "endLine": 17,
+      "endColumn": 51,
+      "headline": "type constructor Shapes.area given 1 arguments, wants 0",
+      "text": "type constructor Shapes.area given 1 arguments, wants 0"
+    },
+    {
+      "chunk": 7,
+      "severity": "error",
+      "line": 19,
+      "column": 38,
+      "endLine": 19,
+      "endColumn": 51,
+      "headline": "unbound type constructor: volume in path Shapes.volume",
+      "text": "unbound type constructor: volume in path Shapes.volume"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature TABLE = sig\n  type 'a table\n  val empty : 'a table\nend"
+      ]
+    },
+    {
+      "offset": 234,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 306,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 384,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Shapes : sig\n  datatype shape = Circle of real\n  type area = real\nend"
+      ]
+    },
+    {
+      "offset": 464,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "opening Shapes\n  datatype shape = Circle of real\n  type area = real"
+      ]
+    },
+    {
+      "offset": 477,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 542,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 610,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 678,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature FIXED = sig\n  val all : shape list\n  val total : area\nend"
+      ]
+    }
+  ]
+}

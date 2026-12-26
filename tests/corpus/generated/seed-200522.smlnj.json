@@ -1,0 +1,34 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 107,
+      "endLine": 5,
+      "endColumn": 153,
+      "headline": "test expression in if is not of type bool [overload - bad instantiation]",
+      "text": "test expression in if is not of type bool [overload - bad instantiation]\n  test expression: 'Z[INT]\n  in expression: if z3 then if false then 0 else z3 else NONE"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 44,
+      "endLine": 5,
+      "endColumn": 154,
+      "headline": "case object and rules do not agree [overload - bad instantiation]",
+      "text": "case object and rules do not agree [overload - bad instantiation]\n  rule domain: 'Z[INT] * 'Y\n  object: bool * 'X[INT]\n  in expression: (case (((foldr (fn x5 => (false,7))) (false,0)) nil)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of (z3,z4) => if z3 then if false then 0 else z3 else NONE)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

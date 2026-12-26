@@ -1,0 +1,64 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 26,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: tree * int * tree\n  operand:         tree * tree\n  in expression: Node (Leaf,Leaf)"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 15,
+      "headline": "operator is not a function [tycon mismatch]",
+      "text": "operator is not a function [tycon mismatch]\n  operator: tree\n  in expression: Leaf 3"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 9,
+      "column": 11,
+      "endLine": 9,
+      "endColumn": 22,
+      "headline": "constructor and argument do not agree in pattern [tycon mismatch]",
+      "text": "constructor and argument do not agree in pattern [tycon mismatch]\n  constructor: tree * int * tree -> tree\n  argument:    'Z * 'Y\n  in pattern: Node (l,r)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype tree = Leaf | Node of tree * int * tree"
+      ]
+    },
+    {
+      "offset": 119,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 158,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 186,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

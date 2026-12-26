@@ -1,0 +1,47 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "sameFixed",
+      "type": "''a * ''a -> bool",
+      "normalized": "''a * ''a -> bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 19,
+      "headline": "duplicate variable in pattern(s): x",
+      "text": "duplicate variable in pattern(s): x"
+    },
+    {
+      "chunk": 1,
+      "severity": "warning",
+      "line": 5,
+      "column": 26,
+      "endLine": 5,
+      "endColumn": 26,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 138,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

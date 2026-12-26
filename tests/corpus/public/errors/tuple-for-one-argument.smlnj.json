@@ -1,0 +1,37 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "inc",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 19,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: int\n  operand:         'Z[INT] * 'Y[INT]\n  in expression: inc (2,3)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 76,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

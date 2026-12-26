@@ -1,0 +1,59 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "i",
+      "type": "int ref",
+      "normalized": "int ref"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 32,
+      "headline": "test expression in while is not of type bool [tycon mismatch]",
+      "text": "test expression in while is not of type bool [tycon mismatch]\n  test expression: int\n  in expression: while ! i do i := ! i + 1"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 50,
+      "headline": "right-hand-side of clause does not agree with function result type [tycon mismatch]",
+      "text": "right-hand-side of clause does not agree with function result type [tycon mismatch]\n  expression:  unit\n  result type:  int\n  in declaration: countTo = (fn n => while ! i < n do i := ! i + 1: int)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 94,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 139,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 202,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

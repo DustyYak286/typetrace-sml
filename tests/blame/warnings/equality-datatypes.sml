@@ -1,0 +1,44 @@
+(* polyEqual, measured on SML/NJ 110.99.3: datatypes with one constructor,
+   recursive datatypes, arrays and vectors, and names bound to =.
+   Written for TypeTrace. *)
+datatype one = One of int;
+fun g1 (x : one) = x = x;
+datatype two = Two of int | None;
+fun g2 (x : two) = x = x;
+datatype colour = Red | Green;
+fun g3 (x : colour) = x = x;
+datatype pair = Pair of int * int;
+fun g4 (x : pair, y) = x = y;
+datatype 'a box = Box of 'a;
+fun g5 (x : int box) = x = x;
+datatype 'a phantom = P | Q;
+fun g6 (x : ''a phantom) = x = x;
+datatype 'a maybe = Nothing | Just of 'a;
+fun g7 (x : int maybe) = x = x;
+fun g8 (x : ''a maybe) = x = x;
+datatype 'a chain = End | Link of 'a chain * int;
+fun g9 (x : ''a chain) = x = x;
+fun g10 (x : int chain) = x = x;
+datatype 'a cell = Empty | Full of 'a ref;
+fun g11 (x : ''a cell) = x = x;
+datatype tree = Leaf | Node of tree list;
+fun g12 (x : tree) = x = x;
+fun g13 (x : int array) = x = x;
+fun g14 (x : int vector) = x = x;
+fun g15 (x : int ref list) = x = x;
+fun g16 (x : int array option) = x = x;
+fun g17 (x : one list) = x = x;
+fun g18 x = (Array.length x, x = x);
+val eq = op =;
+fun g19 x = eq (x, x);
+fun g20 (x : int) = eq (x, x);
+val neq = op <>;
+fun g21 x = neq (x, x);
+val eq2 = eq;
+fun g22 x = eq2 (x, x);
+structure E = struct val same = op = end;
+fun g23 x = E.same (x, x);
+local val eq3 = op = in fun g24 x = eq3 (x, x) end;
+fun g25 x = let val eq4 = op = in eq4 (x, x) end;
+val (eq5, n) = (op =, 1);
+fun g26 x = eq5 (x, x);

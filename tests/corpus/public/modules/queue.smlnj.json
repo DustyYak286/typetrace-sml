@@ -1,0 +1,66 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "q",
+      "type": "int TwoListQueue.queue",
+      "normalized": "int TwoListQueue.queue"
+    },
+    {
+      "chunk": 3,
+      "name": "first",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "rest",
+      "type": "int TwoListQueue.queue",
+      "normalized": "int TwoListQueue.queue"
+    },
+    {
+      "chunk": 4,
+      "name": "emptyNow",
+      "type": "bool",
+      "normalized": "bool"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature QUEUE = sig\n  type 'a queue\n  exception Empty\n  val empty : 'a queue\n  val isEmpty : 'a queue -> bool\n  val enq : 'a queue * 'a -> 'a queue\n  val deq : 'a queue -> 'a * 'a queue\nend"
+      ]
+    },
+    {
+      "offset": 265,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure TwoListQueue : QUEUE"
+      ]
+    },
+    {
+      "offset": 617,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 689,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 729,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

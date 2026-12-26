@@ -1,0 +1,124 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "h",
+      "type": "suit",
+      "normalized": "suit"
+    },
+    {
+      "chunk": 4,
+      "name": "s",
+      "type": "suit",
+      "normalized": "suit"
+    },
+    {
+      "chunk": 7,
+      "name": "t",
+      "type": "string tree",
+      "normalized": "string tree"
+    },
+    {
+      "chunk": 9,
+      "name": "yes",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 11,
+      "name": "sixteen",
+      "type": "StringCvt.radix",
+      "normalized": "StringCvt.radix"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype suit = Hearts | Spades"
+      ]
+    },
+    {
+      "offset": 221,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype card = Hearts | Joker"
+      ]
+    },
+    {
+      "offset": 253,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype colour = Hearts | Spades"
+      ]
+    },
+    {
+      "offset": 361,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 378,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 394,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a tree = Leaf | Node of 'a tree * 'a * 'a tree"
+      ]
+    },
+    {
+      "offset": 453,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a forest = Leaf | Node of 'a tree * 'a * 'a tree"
+      ]
+    },
+    {
+      "offset": 486,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 519,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype answer = false | true"
+      ]
+    },
+    {
+      "offset": 553,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 578,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype base = BIN | DEC | HEX | OCT"
+      ]
+    },
+    {
+      "offset": 621,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

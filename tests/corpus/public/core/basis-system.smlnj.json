@@ -1,0 +1,176 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "successful",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 1,
+      "name": "environment",
+      "type": "string -> string option",
+      "normalized": "string -> string option"
+    },
+    {
+      "chunk": 2,
+      "name": "quit",
+      "type": "OS.Process.status -> 'a",
+      "normalized": "OS.Process.status -> 'a"
+    },
+    {
+      "chunk": 3,
+      "name": "pause",
+      "type": "Time.time -> unit",
+      "normalized": "Time.time -> unit"
+    },
+    {
+      "chunk": 4,
+      "name": "elapsed",
+      "type": "Time.time",
+      "normalized": "Time.time"
+    },
+    {
+      "chunk": 5,
+      "name": "seconds",
+      "type": "IntInf.int",
+      "normalized": "IntInf.int"
+    },
+    {
+      "chunk": 6,
+      "name": "date",
+      "type": "Date.date",
+      "normalized": "Date.date"
+    },
+    {
+      "chunk": 7,
+      "name": "year",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 8,
+      "name": "parts",
+      "type": "{arcs:string list, isAbs:bool, vol:string}",
+      "normalized": "{arcs:string list, isAbs:bool, vol:string}"
+    },
+    {
+      "chunk": 9,
+      "name": "directory",
+      "type": "unit -> string",
+      "normalized": "unit -> string"
+    },
+    {
+      "chunk": 10,
+      "name": "descriptor",
+      "type": "OS.IO.iodesc -> ?.OS_IO.poll_desc option",
+      "normalized": "OS.IO.iodesc -> ?.OS_IO.poll_desc option"
+    },
+    {
+      "chunk": 11,
+      "name": "args",
+      "type": "unit -> string list",
+      "normalized": "unit -> string list"
+    },
+    {
+      "chunk": 12,
+      "name": "fixed",
+      "type": "Int64.int",
+      "normalized": "Int64.int"
+    },
+    {
+      "chunk": 13,
+      "name": "systemWord",
+      "type": "Word64.word",
+      "normalized": "Word64.word"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 122,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 159,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 187,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 217,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 268,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 306,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 344,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 371,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 409,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 444,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 477,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 511,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 543,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

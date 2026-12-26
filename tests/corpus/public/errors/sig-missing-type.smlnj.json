@@ -1,0 +1,32 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 8,
+      "column": 1,
+      "endLine": 11,
+      "endColumn": 4,
+      "headline": "unmatched type specification: shape",
+      "text": "unmatched type specification: shape"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature SHAPE = sig\n  type shape\n  val area : shape -> real\nend"
+      ]
+    },
+    {
+      "offset": 140,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

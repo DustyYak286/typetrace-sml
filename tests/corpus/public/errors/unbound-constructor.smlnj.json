@@ -1,0 +1,48 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 9,
+      "endLine": 4,
+      "endColumn": 13,
+      "headline": "unbound variable or constructor: Blue",
+      "text": "unbound variable or constructor: Blue"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 7,
+      "column": 12,
+      "endLine": 7,
+      "endColumn": 20,
+      "headline": "non-constructor applied to argument in pattern: Purple",
+      "text": "non-constructor applied to argument in pattern: Purple"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype color = Green | Red"
+      ]
+    },
+    {
+      "offset": 89,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 115,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

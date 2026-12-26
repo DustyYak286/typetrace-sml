@@ -1,0 +1,175 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "f",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    },
+    {
+      "chunk": 1,
+      "name": "g",
+      "type": "bool -> int",
+      "normalized": "bool -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "h",
+      "type": "''a * ''a * string -> string",
+      "normalized": "''a * ''a * string -> string"
+    },
+    {
+      "chunk": 3,
+      "name": "k",
+      "type": "(int -> int) -> int",
+      "normalized": "(int -> int) -> int"
+    },
+    {
+      "chunk": 4,
+      "name": "compose",
+      "type": "('a -> 'b) -> ('c -> 'a) -> 'c -> 'b",
+      "normalized": "('a -> 'b) -> ('c -> 'a) -> 'c -> 'b"
+    },
+    {
+      "chunk": 5,
+      "name": "pipe",
+      "type": "'a -> ('a -> 'b) -> 'b",
+      "normalized": "'a -> ('a -> 'b) -> 'b"
+    },
+    {
+      "chunk": 6,
+      "name": "pairWith",
+      "type": "'a -> 'b -> 'a * 'b",
+      "normalized": "'a -> 'b -> 'a * 'b"
+    },
+    {
+      "chunk": 7,
+      "name": "first",
+      "type": "'a * 'b -> 'a",
+      "normalized": "'a * 'b -> 'a"
+    },
+    {
+      "chunk": 8,
+      "name": "applyTwice",
+      "type": "('a -> 'a) -> 'a -> 'a",
+      "normalized": "('a -> 'a) -> 'a -> 'a"
+    },
+    {
+      "chunk": 9,
+      "name": "fold",
+      "type": "('a * 'b -> 'b) -> 'b -> 'a list -> 'b",
+      "normalized": "('a * 'b -> 'b) -> 'b -> 'a list -> 'b"
+    },
+    {
+      "chunk": 10,
+      "name": "zipWith",
+      "type": "('a * 'b -> 'c) -> 'a list * 'b list -> 'c list",
+      "normalized": "('a * 'b -> 'c) -> 'a list * 'b list -> 'c list"
+    },
+    {
+      "chunk": 11,
+      "name": "count",
+      "type": "('a -> bool) -> 'a list -> int",
+      "normalized": "('a -> bool) -> 'a list -> int"
+    },
+    {
+      "chunk": 12,
+      "name": "unzip",
+      "type": "('a * 'b) list -> 'a list * 'b list",
+      "normalized": "('a * 'b) list -> 'a list * 'b list"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 2,
+      "severity": "warning",
+      "line": 4,
+      "column": 24,
+      "endLine": 4,
+      "endColumn": 24,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 90,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 120,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 168,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 187,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 216,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 236,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 263,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 285,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 321,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 386,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 507,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 587,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

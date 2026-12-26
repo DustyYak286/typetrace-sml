@@ -1,0 +1,87 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "swap'",
+      "type": "'a * 'b -> 'b * 'a * ('a * 'b)",
+      "normalized": "'a * 'b -> 'b * 'a * ('a * 'b)"
+    },
+    {
+      "chunk": 3,
+      "name": "whole'",
+      "type": "int * int",
+      "normalized": "int * int"
+    },
+    {
+      "chunk": 3,
+      "name": "c'",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "d'",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 4,
+      "column": 11,
+      "endLine": 4,
+      "endColumn": 24,
+      "headline": "parentheses illegal around variable in AS pattern",
+      "text": "parentheses illegal around variable in AS pattern"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 34,
+      "headline": "illegal (multiple?) type constraints in AS pattern",
+      "text": "illegal (multiple?) type constraints in AS pattern"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 34,
+      "headline": "parentheses illegal around variable in AS pattern",
+      "text": "parentheses illegal around variable in AS pattern"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 170,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 226,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 263,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

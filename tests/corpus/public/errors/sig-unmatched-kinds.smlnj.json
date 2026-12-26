@@ -1,0 +1,152 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 4,
+      "column": 1,
+      "endLine": 4,
+      "endColumn": 77,
+      "headline": "unmatched exception specification: Stop",
+      "text": "unmatched exception specification: Stop"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 8,
+      "column": 1,
+      "endLine": 8,
+      "endColumn": 96,
+      "headline": "unmatched exception specification: Stop",
+      "text": "unmatched exception specification: Stop"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 11,
+      "column": 1,
+      "endLine": 12,
+      "endColumn": 50,
+      "headline": "datatype color does not match specification",
+      "text": "datatype color does not match specification\n   constructors in spec only: Red\n   constructors in actual only: Blue"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 11,
+      "column": 1,
+      "endLine": 12,
+      "endColumn": 50,
+      "headline": "unmatched constructor specification: Red",
+      "text": "unmatched constructor specification: Red"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 17,
+      "column": 1,
+      "endLine": 17,
+      "endColumn": 83,
+      "headline": "unmatched type specification: t",
+      "text": "unmatched type specification: t"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 17,
+      "column": 1,
+      "endLine": 17,
+      "endColumn": 83,
+      "headline": "unmatched value specification: default",
+      "text": "unmatched value specification: default"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 17,
+      "column": 1,
+      "endLine": 17,
+      "endColumn": 83,
+      "headline": "unmatched exception specification: Bad",
+      "text": "unmatched exception specification: Bad"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 19,
+      "column": 1,
+      "endLine": 19,
+      "endColumn": 80,
+      "headline": "unmatched type specification: t",
+      "text": "unmatched type specification: t"
+    },
+    {
+      "chunk": 6,
+      "severity": "error",
+      "line": 21,
+      "column": 1,
+      "endLine": 22,
+      "endColumn": 50,
+      "headline": "tycon arity for t does not match specified arity",
+      "text": "tycon arity for t does not match specified arity"
+    },
+    {
+      "chunk": 6,
+      "severity": "error",
+      "line": 21,
+      "column": 1,
+      "endLine": 22,
+      "endColumn": 50,
+      "headline": "unmatched exception specification: Bad",
+      "text": "unmatched exception specification: Bad"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 231,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype answer = Stop of int"
+      ]
+    },
+    {
+      "offset": 263,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 372,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 485,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 721,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 814,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "byte",
+      "type": "Word8.word",
+      "normalized": "Word8.word"
+    },
+    {
+      "chunk": 1,
+      "name": "big",
+      "type": "IntInf.int",
+      "normalized": "IntInf.int"
+    },
+    {
+      "chunk": 2,
+      "name": "huge",
+      "type": "IntInf.int",
+      "normalized": "IntInf.int"
+    },
+    {
+      "chunk": 3,
+      "name": "w32",
+      "type": "Word32.word",
+      "normalized": "Word32.word"
+    },
+    {
+      "chunk": 4,
+      "name": "i32",
+      "type": "Int32.int",
+      "normalized": "Int32.int"
+    },
+    {
+      "chunk": 5,
+      "name": "large",
+      "type": "IntInf.int",
+      "normalized": "IntInf.int"
+    },
+    {
+      "chunk": 6,
+      "name": "position",
+      "type": "Int64.int",
+      "normalized": "Int64.int"
+    },
+    {
+      "chunk": 7,
+      "name": "largeWord",
+      "type": "Word64.word",
+      "normalized": "Word64.word"
+    },
+    {
+      "chunk": 8,
+      "name": "sum",
+      "type": "?.intinf",
+      "normalized": "?.intinf"
+    },
+    {
+      "chunk": 9,
+      "name": "bytes",
+      "type": "?.word8",
+      "normalized": "?.word8"
+    },
+    {
+      "chunk": 10,
+      "name": "widened",
+      "type": "?.intinf",
+      "normalized": "?.intinf"
+    },
+    {
+      "chunk": 11,
+      "name": "i32sum",
+      "type": "?.int32",
+      "normalized": "?.int32"
+    },
+    {
+      "chunk": 12,
+      "name": "bigs",
+      "type": "?.intinf list",
+      "normalized": "?.intinf list"
+    },
+    {
+      "chunk": 13,
+      "name": "mixed",
+      "type": "?.intinf * IntInf.int -> ?.intinf * string * bool",
+      "normalized": "?.intinf * IntInf.int -> ?.intinf * string * bool"
+    },
+    {
+      "chunk": 14,
+      "name": "addBig",
+      "type": "IntInf.int -> ?.intinf",
+      "normalized": "IntInf.int -> ?.intinf"
+    },
+    {
+      "chunk": 15,
+      "name": "toLarge",
+      "type": "int -> IntInf.int",
+      "normalized": "int -> IntInf.int"
+    },
+    {
+      "chunk": 16,
+      "name": "fromLarge",
+      "type": "IntInf.int -> int",
+      "normalized": "IntInf.int -> int"
+    },
+    {
+      "chunk": 17,
+      "name": "pow",
+      "type": "IntInf.int * int -> IntInf.int",
+      "normalized": "IntInf.int * int -> IntInf.int"
+    },
+    {
+      "chunk": 18,
+      "name": "shift",
+      "type": "Word8.word * word -> Word8.word",
+      "normalized": "Word8.word * word -> Word8.word"
+    },
+    {
+      "chunk": 19,
+      "name": "roundDown",
+      "type": "real -> IntInf.int",
+      "normalized": "real -> IntInf.int"
+    },
+    {
+      "chunk": 20,
+      "name": "back",
+      "type": "IntInf.int -> real",
+      "normalized": "IntInf.int -> real"
+    },
+    {
+      "chunk": 21,
+      "name": "mode",
+      "type": "IEEEReal.rounding_mode",
+      "normalized": "IEEEReal.rounding_mode"
+    },
+    {
+      "chunk": 22,
+      "name": "sorted",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 23,
+      "name": "unique",
+      "type": "int list -> int list",
+      "normalized": "int list -> int list"
+    },
+    {
+      "chunk": 24,
+      "name": "load",
+      "type": "string -> unit",
+      "normalized": "string -> unit"
+    },
+    {
+      "chunk": 25,
+      "name": "span",
+      "type": "exn",
+      "normalized": "exn"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 197,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 223,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 281,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 318,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 353,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 383,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 416,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 454,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 486,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 521,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 554,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 588,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 625,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 679,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 737,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 764,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 795,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 817,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 839,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 891,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 921,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 953,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1017,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1068,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1084,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

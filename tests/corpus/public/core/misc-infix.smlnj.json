@@ -1,0 +1,204 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "++",
+      "type": "(int * int) * (int * int) -> int * int",
+      "normalized": "(int * int) * (int * int) -> int * int"
+    },
+    {
+      "chunk": 2,
+      "name": "v",
+      "type": "int * int",
+      "normalized": "int * int"
+    },
+    {
+      "chunk": 5,
+      "name": "st",
+      "type": "int stack",
+      "normalized": "int stack"
+    },
+    {
+      "chunk": 6,
+      "name": "depth",
+      "type": "'a stack -> int",
+      "normalized": "'a stack -> int"
+    },
+    {
+      "chunk": 8,
+      "name": "|>",
+      "type": "'a * ('a -> 'b) -> 'b",
+      "normalized": "'a * ('a -> 'b) -> 'b"
+    },
+    {
+      "chunk": 9,
+      "name": "piped",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 10,
+      "name": "plus",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    },
+    {
+      "chunk": 11,
+      "name": "seven",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 12,
+      "name": "consed",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 13,
+      "name": "%%",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    },
+    {
+      "chunk": 14,
+      "name": "m",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 16,
+      "name": "v2",
+      "type": "int * int",
+      "normalized": "int * int"
+    },
+    {
+      "chunk": 17,
+      "name": "composed",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "infix 6 ++"
+      ]
+    },
+    {
+      "offset": 69,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 108,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 134,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "infixr 5 :::"
+      ]
+    },
+    {
+      "offset": 148,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a stack = ::: of 'a * 'a stack | Bottom"
+      ]
+    },
+    {
+      "offset": 199,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 228,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 290,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "infix 3 |>"
+      ]
+    },
+    {
+      "offset": 302,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 320,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 376,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 393,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 418,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 447,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 475,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 497,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "nonfix ++"
+      ]
+    },
+    {
+      "offset": 508,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 538,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

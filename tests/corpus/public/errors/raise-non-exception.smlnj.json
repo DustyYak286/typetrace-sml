@@ -1,0 +1,77 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "fail3",
+      "type": "unit -> 'a",
+      "normalized": "unit -> 'a"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 22,
+      "endLine": 3,
+      "endColumn": 33,
+      "headline": "argument of raise is not an exception [tycon mismatch]",
+      "text": "argument of raise is not an exception [tycon mismatch]\n  raised: string\n  in expression: raise \"bad input\""
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 22,
+      "endLine": 5,
+      "endColumn": 26,
+      "headline": "argument of raise is not an exception [tycon mismatch]",
+      "text": "argument of raise is not an exception [tycon mismatch]\n  raised: string -> exn\n  in expression: raise Fail"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 9,
+      "column": 22,
+      "endLine": 9,
+      "endColumn": 29,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: int\n  operand:         string\n  in expression: Bad \"x\""
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 132,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 171,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 210,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "exception Bad of int"
+      ]
+    },
+    {
+      "offset": 232,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

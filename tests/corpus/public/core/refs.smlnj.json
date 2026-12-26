@@ -1,0 +1,131 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "counter",
+      "type": "int ref",
+      "normalized": "int ref"
+    },
+    {
+      "chunk": 1,
+      "name": "tick",
+      "type": "unit -> int",
+      "normalized": "unit -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "r",
+      "type": "?.X1 list ref",
+      "normalized": "?.X1 list ref"
+    },
+    {
+      "chunk": 3,
+      "name": "idList",
+      "type": "?.X1 list -> ?.X1 list",
+      "normalized": "?.X1 list -> ?.X1 list"
+    },
+    {
+      "chunk": 4,
+      "name": "swapRefs",
+      "type": "'a ref * 'a ref -> unit",
+      "normalized": "'a ref * 'a ref -> unit"
+    },
+    {
+      "chunk": 5,
+      "name": "cell",
+      "type": "string ref",
+      "normalized": "string ref"
+    },
+    {
+      "chunk": 7,
+      "name": "nothing",
+      "type": "'a option",
+      "normalized": "'a option"
+    },
+    {
+      "chunk": 8,
+      "name": "pairOfIds",
+      "type": "('a -> 'a) * ('b -> 'b)",
+      "normalized": "('a -> 'a) * ('b -> 'b)"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 2,
+      "severity": "warning",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 15,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 3,
+      "severity": "warning",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 29,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 64,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 115,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 131,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 161,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 224,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 244,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 265,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 285,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

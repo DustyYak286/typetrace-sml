@@ -1,0 +1,188 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "squares",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 1,
+      "name": "evens",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 2,
+      "name": "total",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "reversed",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 4,
+      "name": "copied",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 5,
+      "name": "joined",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 6,
+      "name": "sumOfSquares",
+      "type": "int list -> int",
+      "normalized": "int list -> int"
+    },
+    {
+      "chunk": 7,
+      "name": "countIf",
+      "type": "('a -> bool) -> 'a list -> int",
+      "normalized": "('a -> bool) -> 'a list -> int"
+    },
+    {
+      "chunk": 8,
+      "name": "maxAll",
+      "type": "int list -> int option",
+      "normalized": "int list -> int option"
+    },
+    {
+      "chunk": 9,
+      "name": "flatMap",
+      "type": "('a -> 'b list) -> 'a list -> 'b list",
+      "normalized": "('a -> 'b list) -> 'a list -> 'b list"
+    },
+    {
+      "chunk": 10,
+      "name": "pairs",
+      "type": "(int * bool) list",
+      "normalized": "(int * bool) list"
+    },
+    {
+      "chunk": 11,
+      "name": "mapPartial",
+      "type": "('a -> 'b option) -> 'a list -> 'b list",
+      "normalized": "('a -> 'b option) -> 'a list -> 'b list"
+    },
+    {
+      "chunk": 12,
+      "name": "parsed",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 13,
+      "name": "anyNeg",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 14,
+      "name": "allPos",
+      "type": "bool",
+      "normalized": "bool"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 114,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 174,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 212,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 255,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 296,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 360,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 423,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 469,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 540,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 583,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 645,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 689,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 745,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 798,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

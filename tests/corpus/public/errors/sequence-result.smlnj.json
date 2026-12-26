@@ -1,0 +1,55 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "fine",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 45,
+      "endLine": 3,
+      "endColumn": 45,
+      "headline": "overloaded variable not defined at type",
+      "text": "overloaded variable not defined at type\n  symbol: +\n  type: string"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 27,
+      "headline": "pattern and expression in val dec do not agree [tycon mismatch]",
+      "text": "pattern and expression in val dec do not agree [tycon mismatch]\n  pattern:    int\n  expression:    string\n  in declaration: n : int = (3, \"three\")"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 163,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 203,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "ok"
+      ]
+    }
+  ]
+}

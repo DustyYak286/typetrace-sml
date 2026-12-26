@@ -1,0 +1,88 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 7,
+      "name": "c1",
+      "type": "order",
+      "normalized": "order"
+    },
+    {
+      "chunk": 8,
+      "name": "c2",
+      "type": "order",
+      "normalized": "order"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ORD = sig\n  type t\n  val compare : t * t -> order\nend"
+      ]
+    },
+    {
+      "offset": 121,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor PairOrd(<param>: sig\n  structure A : <sig>\n  structure B : <sig>\nend) : sig\n  type t\n  val compare : t * t -> order\nend"
+      ]
+    },
+    {
+      "offset": 339,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Reverse(O: sig\n  type t\n  val compare : t * t -> order\nend) : sig\n  type t\n  val compare : t * t -> order\nend"
+      ]
+    },
+    {
+      "offset": 440,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntOrd : ORD"
+      ]
+    },
+    {
+      "offset": 516,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure StrOrd : ORD"
+      ]
+    },
+    {
+      "offset": 598,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntStr : ORD"
+      ]
+    },
+    {
+      "offset": 670,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Desc : ORD"
+      ]
+    },
+    {
+      "offset": 705,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 751,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

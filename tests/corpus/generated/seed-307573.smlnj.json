@@ -1,0 +1,34 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 53,
+      "endLine": 5,
+      "endColumn": 91,
+      "headline": "case object and rules do not agree [tycon mismatch]",
+      "text": "case object and rules do not agree [tycon mismatch]\n  rule domain: 'Z * bool\n  object: real\n  in expression: (case 3.0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of (z10,z11) => true * z11)"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 85,
+      "endLine": 5,
+      "endColumn": 85,
+      "headline": "overloaded variable not defined at type",
+      "text": "overloaded variable not defined at type\n  symbol: *\n  type: bool"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

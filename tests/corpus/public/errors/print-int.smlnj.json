@@ -1,0 +1,48 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 5,
+      "endLine": 3,
+      "endColumn": 17,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: string\n  operand:         'Z[INT]\n  in expression: print 42"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 45,
+      "endLine": 6,
+      "endColumn": 59,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: int\n  operand:         string\n  in expression: Int.toString n"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 78,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "42"
+      ]
+    },
+    {
+      "offset": 118,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

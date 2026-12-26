@@ -1,0 +1,49 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "abs'",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "b",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 16,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[OL(-)] * 'Z[OL(-)]\n  operand:         (int -> int) * 'Y[INT]\n  in expression: abs' - 1"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 121,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 150,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

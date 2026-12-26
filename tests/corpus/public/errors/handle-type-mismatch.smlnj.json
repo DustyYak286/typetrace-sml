@@ -1,0 +1,53 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "safeDivFixed",
+      "type": "int * int -> int option",
+      "normalized": "int * int -> int option"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 24,
+      "endLine": 3,
+      "endColumn": 27,
+      "headline": "overloaded variable not defined at type",
+      "text": "overloaded variable not defined at type\n  symbol: div\n  type: string"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 42,
+      "headline": "expression and handler do not agree [overload - bad instantiation]",
+      "text": "expression and handler do not agree [overload - bad instantiation]\n  body:          'Z[INT]\n  handler range:          string\n  in expression: hd (1 :: 2 :: nil)\n  handle                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           Empty => \"empty\"| exn => raise exn"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 157,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 218,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

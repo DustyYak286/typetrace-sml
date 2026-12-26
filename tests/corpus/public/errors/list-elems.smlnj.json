@@ -1,0 +1,40 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 13,
+      "endLine": 3,
+      "endColumn": 28,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[INT] * 'Z[INT] list\n  operand:         'Z[INT] * string list\n  in expression: 2 :: \"three\" :: nil"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 14,
+      "endLine": 5,
+      "endColumn": 22,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[INT] list * 'Z[INT] list list\n  operand:         'Z[INT] list * 'Y[INT] list\n  in expression: (1 :: nil) :: 2 :: nil"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 100,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

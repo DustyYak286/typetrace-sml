@@ -1,0 +1,81 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "snoc",
+      "type": "'a * 'a list -> 'a list",
+      "normalized": "'a * 'a list -> 'a list"
+    },
+    {
+      "chunk": 2,
+      "name": "addFront",
+      "type": "'a * 'a list list -> 'a list list",
+      "normalized": "'a * 'a list list -> 'a list list"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 26,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[INT] list * 'Z[INT] list list\n  operand:         'Z[INT] list * 'Y[INT]\n  in expression: snoc (1 :: 2 :: nil,3)"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 7,
+      "column": 5,
+      "endLine": 7,
+      "endColumn": 30,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[INT] * 'Z[INT] list list\n  operand:         'Z[INT] * 'Y[INT] list\n  in expression: addFront (0,1 :: 2 :: nil)"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 9,
+      "column": 5,
+      "endLine": 9,
+      "endColumn": 20,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[INT] list * 'Z[INT] list\n  operand:         'Z[INT] list * 'Y[INT]\n  in expression: (1 :: 2 :: nil) @ 3"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 103,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 142,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 176,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 219,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

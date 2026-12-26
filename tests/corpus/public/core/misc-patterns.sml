@@ -1,0 +1,27 @@
+(* Patterns: constants, chars, strings, nested constructors, layered and wildcard. *)
+fun isZero 0 = true
+  | isZero _ = false;
+fun vowel #"a" = true
+  | vowel #"e" = true
+  | vowel #"i" = true
+  | vowel #"o" = true
+  | vowel #"u" = true
+  | vowel _ = false;
+fun greet "admin" = "welcome back"
+  | greet name = "hello " ^ name;
+datatype expr = Num of int | Neg of expr | Add of expr * expr;
+fun simplify (Neg (Neg e)) = simplify e
+  | simplify (Add (Num 0, e)) = simplify e
+  | simplify (Add (e, Num 0)) = simplify e
+  | simplify (Add (a, b)) = Add (simplify a, simplify b)
+  | simplify (Neg e) = Neg (simplify e)
+  | simplify e = e;
+fun firstPair ((a, b) :: _) = SOME (a, b)
+  | firstPair [] = NONE;
+fun keepBoth (whole as (x, y)) = (whole, x, y);
+fun optPair (SOME x, SOME y) = SOME (x, y)
+  | optPair _ = NONE;
+fun unitArg () = 1;
+fun truthy true = 1
+  | truthy false = 0;
+val s = simplify (Add (Num 0, Neg (Neg (Num 4))));

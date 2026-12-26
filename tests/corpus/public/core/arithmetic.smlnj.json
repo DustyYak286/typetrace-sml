@@ -1,0 +1,224 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "a",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 1,
+      "name": "b",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 2,
+      "name": "c",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "d",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 4,
+      "name": "e",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 5,
+      "name": "f",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 6,
+      "name": "g",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 7,
+      "name": "h",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 8,
+      "name": "double",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 9,
+      "name": "doubleReal",
+      "type": "real -> real",
+      "normalized": "real -> real"
+    },
+    {
+      "chunk": 10,
+      "name": "square",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 11,
+      "name": "cube",
+      "type": "real -> real",
+      "normalized": "real -> real"
+    },
+    {
+      "chunk": 12,
+      "name": "avg",
+      "type": "real * real -> real",
+      "normalized": "real * real -> real"
+    },
+    {
+      "chunk": 13,
+      "name": "inc",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 14,
+      "name": "big",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 15,
+      "name": "absolute",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 16,
+      "name": "realAbs",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 17,
+      "name": "power",
+      "type": "real",
+      "normalized": "real"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 109,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 127,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 147,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 166,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 190,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 212,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 267,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 298,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 320,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 355,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 377,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 410,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 442,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 461,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 500,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 524,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 553,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

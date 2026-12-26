@@ -1,0 +1,61 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "double",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "it",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "yFixed",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 7,
+      "column": 1,
+      "endLine": 7,
+      "endColumn": 4,
+      "headline": "syntax error: replacing  VAL with  EQUALOP",
+      "text": "syntax error: replacing  VAL with  EQUALOP"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 177,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 218,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 270,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

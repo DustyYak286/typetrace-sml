@@ -1,0 +1,34 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 75,
+      "endLine": 5,
+      "endColumn": 113,
+      "headline": "types of rules do not agree [overload - bad instantiation]",
+      "text": "types of rules do not agree [overload - bad instantiation]\n  earlier rule(s): 'Z option -> 'Y[INT]\n  this rule: 'Z option -> string\n  in rule: SOME z9 => \"b\""
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 75,
+      "endLine": 5,
+      "endColumn": 113,
+      "headline": "case object and rules do not agree [overload - bad instantiation]",
+      "text": "case object and rules do not agree [overload - bad instantiation]\n  rule domain: 'Z option\n  object: 'Y[INT]\n  in expression: (case 0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of NONE => 0   | SOME z9 => \"b\")"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

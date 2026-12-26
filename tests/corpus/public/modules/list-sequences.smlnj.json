@@ -1,0 +1,84 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "s",
+      "type": "int ListSeq.seq",
+      "normalized": "int ListSeq.seq"
+    },
+    {
+      "chunk": 3,
+      "name": "n",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 4,
+      "name": "third",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 5,
+      "name": "total",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 6,
+      "name": "evens",
+      "type": "int ListSeq.seq",
+      "normalized": "int ListSeq.seq"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature SEQ = sig\n  type 'a seq\n  val empty : unit -> 'a seq\n  val singleton : 'a -> 'a seq\n  val length : 'a seq -> int\n  val nth : 'a seq -> int -> 'a\n  val tabulate : (int -> 'a) -> int -> 'a seq\n  val fromList : 'a list -> 'a seq\n  val map : ('a -> 'b) -> 'a seq -> 'b seq\n  val filter : ('a -> bool) -> 'a seq -> 'a seq\n  val reduce : ('a * 'a -> 'a) -> 'a -> 'a seq -> 'a\n  val append : 'a seq * 'a seq -> 'a seq\nend"
+      ]
+    },
+    {
+      "offset": 477,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure ListSeq : SEQ"
+      ]
+    },
+    {
+      "offset": 807,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 851,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 877,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 906,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 945,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

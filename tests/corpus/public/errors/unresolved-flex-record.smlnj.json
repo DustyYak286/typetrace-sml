@@ -1,0 +1,53 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "getNameFixed",
+      "type": "{age:int, name:string} -> string",
+      "normalized": "{age:int, name:string} -> string"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 1,
+      "endLine": 3,
+      "endColumn": 24,
+      "headline": "unresolved flex record",
+      "text": "unresolved flex record\n   (can't tell what fields there are besides #name)"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 1,
+      "endLine": 6,
+      "endColumn": 28,
+      "headline": "unresolved flex record",
+      "text": "unresolved flex record\n   (can't tell what fields there are besides #age)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 124,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 185,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

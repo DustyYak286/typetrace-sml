@@ -1,0 +1,188 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "add",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    },
+    {
+      "chunk": 1,
+      "name": "addReal",
+      "type": "real * real -> real",
+      "normalized": "real * real -> real"
+    },
+    {
+      "chunk": 2,
+      "name": "addReal2",
+      "type": "real * real -> real",
+      "normalized": "real * real -> real"
+    },
+    {
+      "chunk": 3,
+      "name": "lessThan",
+      "type": "int * int -> bool",
+      "normalized": "int * int -> bool"
+    },
+    {
+      "chunk": 4,
+      "name": "lessString",
+      "type": "string * string -> bool",
+      "normalized": "string * string -> bool"
+    },
+    {
+      "chunk": 5,
+      "name": "negate",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 6,
+      "name": "scale",
+      "type": "real -> real",
+      "normalized": "real -> real"
+    },
+    {
+      "chunk": 7,
+      "name": "absDiff",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    },
+    {
+      "chunk": 8,
+      "name": "absDiffReal",
+      "type": "real * real -> real",
+      "normalized": "real * real -> real"
+    },
+    {
+      "chunk": 9,
+      "name": "sumList",
+      "type": "int list -> int",
+      "normalized": "int list -> int"
+    },
+    {
+      "chunk": 10,
+      "name": "sumReals",
+      "type": "real list -> real",
+      "normalized": "real list -> real"
+    },
+    {
+      "chunk": 11,
+      "name": "maxOf",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    },
+    {
+      "chunk": 12,
+      "name": "maxChar",
+      "type": "char * char -> char",
+      "normalized": "char * char -> char"
+    },
+    {
+      "chunk": 13,
+      "name": "w",
+      "type": "word",
+      "normalized": "word"
+    },
+    {
+      "chunk": 14,
+      "name": "addWord",
+      "type": "word * word -> word",
+      "normalized": "word * word -> word"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 114,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 149,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 184,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 213,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 253,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 272,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 295,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 329,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 374,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 433,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 497,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 540,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 592,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 611,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

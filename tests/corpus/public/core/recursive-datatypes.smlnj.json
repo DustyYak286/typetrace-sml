@@ -1,0 +1,120 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "toInt",
+      "type": "nat -> int",
+      "normalized": "nat -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "fromInt",
+      "type": "int -> nat",
+      "normalized": "int -> nat"
+    },
+    {
+      "chunk": 3,
+      "name": "add",
+      "type": "nat * nat -> nat",
+      "normalized": "nat * nat -> nat"
+    },
+    {
+      "chunk": 4,
+      "name": "mult",
+      "type": "nat * nat -> nat",
+      "normalized": "nat * nat -> nat"
+    },
+    {
+      "chunk": 6,
+      "name": "sum",
+      "type": "intList -> int",
+      "normalized": "intList -> int"
+    },
+    {
+      "chunk": 7,
+      "name": "fromList",
+      "type": "int list -> intList",
+      "normalized": "int list -> intList"
+    },
+    {
+      "chunk": 8,
+      "name": "three",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 9,
+      "name": "total",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype nat = Succ of nat | Zero"
+      ]
+    },
+    {
+      "offset": 112,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 165,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 226,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 289,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 360,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype intList = Cons of int * intList | Nil"
+      ]
+    },
+    {
+      "offset": 408,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 465,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 535,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 583,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

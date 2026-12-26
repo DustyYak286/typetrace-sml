@@ -1,0 +1,40 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 4,
+      "column": 21,
+      "endLine": 4,
+      "endColumn": 30,
+      "headline": "operator and operand do not agree [circularity]",
+      "text": "operator and operand do not agree [circularity]\n  operator domain: 'Z list\n  operand:         'Z\n  in expression: len x"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 7,
+      "column": 25,
+      "endLine": 7,
+      "endColumn": 39,
+      "headline": "operator and operand do not agree [circularity]",
+      "text": "operator and operand do not agree [circularity]\n  operator domain: 'Z list\n  operand:         'Z\n  in expression: flatten x"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 137,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

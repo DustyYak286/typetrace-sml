@@ -1,0 +1,81 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "safeDiv",
+      "type": "int * int -> int option",
+      "normalized": "int * int -> int option"
+    },
+    {
+      "chunk": 2,
+      "name": "xFixed",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 28,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[OL(+)] * 'Z[OL(+)]\n  operand:         int option * 'Y[INT]\n  in expression: safeDiv (10,2) + 1"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 18,
+      "endLine": 8,
+      "endColumn": 64,
+      "headline": "types of rules do not agree [overload - bad instantiation]",
+      "text": "types of rules do not agree [overload - bad instantiation]\n  earlier rule(s): 'Z[INT] option -> 'Z[INT] option\n  this rule: 'Z[INT] option -> 'Y[INT]\n  in rule: NONE => 0"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 10,
+      "column": 5,
+      "endLine": 10,
+      "endColumn": 29,
+      "headline": "pattern and expression in val dec do not agree [overload - bad instantiation]",
+      "text": "pattern and expression in val dec do not agree [overload - bad instantiation]\n  pattern:    int option\n  expression:    'Z[INT]\n  in declaration: wrapped : int option = 5"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 128,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 169,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 211,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 288,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

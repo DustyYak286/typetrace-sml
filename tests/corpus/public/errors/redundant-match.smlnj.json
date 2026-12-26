@@ -1,0 +1,53 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "lenFixed",
+      "type": "'a list -> int",
+      "normalized": "'a list -> int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 3,
+      "endLine": 7,
+      "endColumn": 16,
+      "headline": "match redundant",
+      "text": "match redundant\n          _ => ...\n    -->   0 => ...\n  "
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 9,
+      "column": 5,
+      "endLine": 11,
+      "endColumn": 31,
+      "headline": "match redundant",
+      "text": "match redundant\n          nil => ...\n          xs => ...\n    -->   _ :: xs => ...\n  "
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 208,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 282,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

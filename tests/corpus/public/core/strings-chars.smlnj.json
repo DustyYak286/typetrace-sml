@@ -1,0 +1,224 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "greeting",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 1,
+      "name": "len",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 2,
+      "name": "firstChar",
+      "type": "char",
+      "normalized": "char"
+    },
+    {
+      "chunk": 3,
+      "name": "letters",
+      "type": "char list",
+      "normalized": "char list"
+    },
+    {
+      "chunk": 4,
+      "name": "word",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 5,
+      "name": "code",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 6,
+      "name": "back",
+      "type": "char",
+      "normalized": "char"
+    },
+    {
+      "chunk": 7,
+      "name": "oneCharString",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 8,
+      "name": "joined",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 9,
+      "name": "upper",
+      "type": "char",
+      "normalized": "char"
+    },
+    {
+      "chunk": 10,
+      "name": "isDigit",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 11,
+      "name": "shout",
+      "type": "string -> string",
+      "normalized": "string -> string"
+    },
+    {
+      "chunk": 12,
+      "name": "initial",
+      "type": "string -> char",
+      "normalized": "string -> char"
+    },
+    {
+      "chunk": 13,
+      "name": "reverseString",
+      "type": "string -> string",
+      "normalized": "string -> string"
+    },
+    {
+      "chunk": 14,
+      "name": "cmp",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 15,
+      "name": "sameText",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 16,
+      "name": "escaped",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 17,
+      "name": "numberText",
+      "type": "string",
+      "normalized": "string"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 114,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 139,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 181,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 210,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 249,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 270,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 289,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 319,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 363,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 394,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 427,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 450,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 502,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 551,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 581,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 611,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 661,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

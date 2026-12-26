@@ -1,0 +1,69 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "evensFixed",
+      "type": "int list",
+      "normalized": "int list"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 5,
+      "endLine": 3,
+      "endColumn": 30,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: string list\n  operand:         'Z[INT] list\n  in expression: (map size) (1 :: 2 :: 3 :: nil)"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 42,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[INT] list\n  operand:         string list\n  in expression: (map (fn x => x + 1)) (\"a\" :: \"b\" :: nil)"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 7,
+      "column": 5,
+      "endLine": 7,
+      "endColumn": 52,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[INT] -> bool\n  operand:         'Z[INT] -> 'Z[INT]\n  in expression: List.filter (fn x => x mod 2)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 145,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 200,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 265,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "len",
+      "type": "'a list -> int",
+      "normalized": "'a list -> int"
+    },
+    {
+      "chunk": 1,
+      "name": "odd",
+      "type": "int -> bool",
+      "normalized": "int -> bool"
+    },
+    {
+      "chunk": 1,
+      "name": "even",
+      "type": "int -> bool",
+      "normalized": "int -> bool"
+    },
+    {
+      "chunk": 2,
+      "name": "classify",
+      "type": "int -> string",
+      "normalized": "int -> string"
+    },
+    {
+      "chunk": 3,
+      "name": "first",
+      "type": "'a * 'b -> 'a",
+      "normalized": "'a * 'b -> 'a"
+    },
+    {
+      "chunk": 4,
+      "name": "swapAll",
+      "type": "('a * 'b) list -> ('b * 'a) list",
+      "normalized": "('a * 'b) list -> ('b * 'a) list"
+    },
+    {
+      "chunk": 5,
+      "name": "swapped",
+      "type": "(string * int) list",
+      "normalized": "(string * int) list"
+    },
+    {
+      "chunk": 6,
+      "name": "pick",
+      "type": "int option -> int",
+      "normalized": "int option -> int"
+    },
+    {
+      "chunk": 7,
+      "name": "describe",
+      "type": "int -> string",
+      "normalized": "int -> string"
+    },
+    {
+      "chunk": 8,
+      "name": "d",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 9,
+      "name": "l",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 121,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 213,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 271,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 299,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 344,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 388,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 427,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 580,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 601,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

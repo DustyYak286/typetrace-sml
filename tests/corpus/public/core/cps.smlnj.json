@@ -1,0 +1,124 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "sumK",
+      "type": "int tree * (int -> 'a) -> 'a",
+      "normalized": "int tree * (int -> 'a) -> 'a"
+    },
+    {
+      "chunk": 2,
+      "name": "findK",
+      "type": "('a -> bool) * 'a tree * ('a -> 'b) * (unit -> 'b) -> 'b",
+      "normalized": "('a -> bool) * 'a tree * ('a -> 'b) * (unit -> 'b) -> 'b"
+    },
+    {
+      "chunk": 3,
+      "name": "t",
+      "type": "int tree",
+      "normalized": "int tree"
+    },
+    {
+      "chunk": 4,
+      "name": "total",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 5,
+      "name": "firstOdd",
+      "type": "int option",
+      "normalized": "int option"
+    },
+    {
+      "chunk": 6,
+      "name": "asString",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 7,
+      "name": "lengthK",
+      "type": "'a list * (int -> 'b) -> 'b",
+      "normalized": "'a list * (int -> 'b) -> 'b"
+    },
+    {
+      "chunk": 8,
+      "name": "mapK",
+      "type": "('a -> 'b) * 'a list * ('b list -> 'c) -> 'c",
+      "normalized": "('a -> 'b) * 'a list * ('b list -> 'c) -> 'c"
+    },
+    {
+      "chunk": 9,
+      "name": "doubled",
+      "type": "int list",
+      "normalized": "int list"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a tree = Leaf | Node of 'a tree * 'a * 'a tree"
+      ]
+    },
+    {
+      "offset": 140,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 247,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 400,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 462,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 495,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 563,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 635,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 721,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 813,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

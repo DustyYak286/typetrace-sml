@@ -1,0 +1,121 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "area'",
+      "type": "shape -> real",
+      "normalized": "shape -> real"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 6,
+      "column": 11,
+      "endLine": 6,
+      "endColumn": 19,
+      "headline": "non-constructor applied to argument in pattern: Circle",
+      "text": "non-constructor applied to argument in pattern: Circle"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 6,
+      "column": 34,
+      "endLine": 6,
+      "endColumn": 34,
+      "headline": "unbound variable or constructor: r",
+      "text": "unbound variable or constructor: r"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 6,
+      "column": 30,
+      "endLine": 6,
+      "endColumn": 30,
+      "headline": "unbound variable or constructor: r",
+      "text": "unbound variable or constructor: r"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 7,
+      "column": 11,
+      "endLine": 7,
+      "endColumn": 22,
+      "headline": "non-constructor applied to argument in pattern: Rect",
+      "text": "non-constructor applied to argument in pattern: Rect"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 7,
+      "column": 30,
+      "endLine": 7,
+      "endColumn": 30,
+      "headline": "unbound variable or constructor: h",
+      "text": "unbound variable or constructor: h"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 7,
+      "column": 26,
+      "endLine": 7,
+      "endColumn": 26,
+      "headline": "unbound variable or constructor: w",
+      "text": "unbound variable or constructor: w"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 10,
+      "column": 12,
+      "endLine": 10,
+      "endColumn": 18,
+      "headline": "constant constructor applied to argument in pattern:NONE",
+      "text": "constant constructor applied to argument in pattern:NONE"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 10,
+      "column": 22,
+      "endLine": 10,
+      "endColumn": 22,
+      "headline": "unbound variable or constructor: x",
+      "text": "unbound variable or constructor: x"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 269,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 380,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype shape = Circle of real | Rect of real * real"
+      ]
+    },
+    {
+      "offset": 436,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

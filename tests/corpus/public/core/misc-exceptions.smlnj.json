@@ -1,0 +1,196 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "check",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 4,
+      "name": "safeCheck",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 5,
+      "name": "a",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 6,
+      "name": "b",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 7,
+      "name": "describe",
+      "type": "exn -> string",
+      "normalized": "exn -> string"
+    },
+    {
+      "chunk": 8,
+      "name": "d",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 9,
+      "name": "safeHd",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 10,
+      "name": "safeDiv",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 11,
+      "name": "safeSub",
+      "type": "char",
+      "normalized": "char"
+    },
+    {
+      "chunk": 12,
+      "name": "failMsg",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 14,
+      "name": "viaAlias",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 15,
+      "name": "anyType",
+      "type": "unit -> 'a",
+      "normalized": "unit -> 'a"
+    },
+    {
+      "chunk": 16,
+      "name": "e",
+      "type": "exn",
+      "normalized": "exn"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "exception Negative"
+      ]
+    },
+    {
+      "offset": 106,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "exception TooBig of int"
+      ]
+    },
+    {
+      "offset": 131,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "exception Parse of string * int"
+      ]
+    },
+    {
+      "offset": 164,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 251,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 321,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 343,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 366,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 533,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 562,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 614,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 657,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 720,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 778,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "exception Alias = TooBig"
+      ]
+    },
+    {
+      "offset": 804,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 857,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 895,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

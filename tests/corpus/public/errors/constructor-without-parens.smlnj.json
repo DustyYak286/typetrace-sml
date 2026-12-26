@@ -1,0 +1,55 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "areaFixed",
+      "type": "shape -> real",
+      "normalized": "shape -> real"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 10,
+      "endLine": 4,
+      "endColumn": 16,
+      "headline": "data constructor Circle used without argument in pattern",
+      "text": "data constructor Circle used without argument in pattern"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 10,
+      "endLine": 5,
+      "endColumn": 16,
+      "headline": "data constructor Square used without argument in pattern",
+      "text": "data constructor Square used without argument in pattern"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype shape = Circle of real | Square of real"
+      ]
+    },
+    {
+      "offset": 137,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 209,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

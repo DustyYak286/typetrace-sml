@@ -1,0 +1,171 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "r",
+      "type": "?.X1 list ref",
+      "normalized": "?.X1 list ref"
+    },
+    {
+      "chunk": 1,
+      "name": "s",
+      "type": "?.X1 list ref",
+      "normalized": "?.X1 list ref"
+    },
+    {
+      "chunk": 2,
+      "name": "same",
+      "type": "unit",
+      "normalized": "unit"
+    },
+    {
+      "chunk": 3,
+      "name": "f",
+      "type": "?.X1 -> ?.X1",
+      "normalized": "?.X1 -> ?.X1"
+    },
+    {
+      "chunk": 4,
+      "name": "g",
+      "type": "unit -> ?.X1",
+      "normalized": "unit -> ?.X1"
+    },
+    {
+      "chunk": 5,
+      "name": "u",
+      "type": "?.X1 list ref * ?.X2 option ref",
+      "normalized": "?.X1 list ref * ?.X2 option ref"
+    },
+    {
+      "chunk": 6,
+      "name": "p",
+      "type": "?.X1 list ref * ?.X2 option ref",
+      "normalized": "?.X1 list ref * ?.X2 option ref"
+    },
+    {
+      "chunk": 6,
+      "name": "q",
+      "type": "?.X2 option ref * ?.X1 list ref",
+      "normalized": "?.X1 option ref * ?.X2 list ref"
+    },
+    {
+      "chunk": 7,
+      "name": "t",
+      "type": "?.X1 list * ?.X1 list ref",
+      "normalized": "?.X1 list * ?.X1 list ref"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 3,
+      "column": 5,
+      "endLine": 3,
+      "endColumn": 15,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 1,
+      "severity": "warning",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 15,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 3,
+      "severity": "warning",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 32,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 5,
+      "severity": "warning",
+      "line": 8,
+      "column": 5,
+      "endLine": 8,
+      "endColumn": 27,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 6,
+      "severity": "warning",
+      "line": 9,
+      "column": 5,
+      "endLine": 9,
+      "endColumn": 73,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 7,
+      "severity": "warning",
+      "line": 10,
+      "column": 5,
+      "endLine": 10,
+      "endColumn": 21,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 161,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 177,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 197,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 230,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 260,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 288,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 362,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

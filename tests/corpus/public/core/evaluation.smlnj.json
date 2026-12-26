@@ -1,0 +1,187 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "inc",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 1,
+      "name": "add",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "addC",
+      "type": "int -> int -> int",
+      "normalized": "int -> int -> int"
+    },
+    {
+      "chunk": 3,
+      "name": "add5",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 4,
+      "name": "eight",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 5,
+      "name": "fact",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 6,
+      "name": "apply",
+      "type": "('a -> 'b) * 'a -> 'b",
+      "normalized": "('a -> 'b) * 'a -> 'b"
+    },
+    {
+      "chunk": 7,
+      "name": "twelve",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 8,
+      "name": "isZero",
+      "type": "int -> bool",
+      "normalized": "int -> bool"
+    },
+    {
+      "chunk": 9,
+      "name": "compose",
+      "type": "('a -> 'b) * ('c -> 'a) -> 'c -> 'b",
+      "normalized": "('a -> 'b) * ('c -> 'a) -> 'c -> 'b"
+    },
+    {
+      "chunk": 10,
+      "name": "incTwice",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 11,
+      "name": "k",
+      "type": "?.X1 -> int",
+      "normalized": "?.X1 -> int"
+    },
+    {
+      "chunk": 12,
+      "name": "delayed",
+      "type": "unit -> int",
+      "normalized": "unit -> int"
+    },
+    {
+      "chunk": 13,
+      "name": "forced",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 11,
+      "severity": "warning",
+      "line": 13,
+      "column": 5,
+      "endLine": 13,
+      "endColumn": 30,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 100,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 130,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 164,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 183,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 203,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 253,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 283,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 322,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 362,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 406,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 441,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 472,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 502,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

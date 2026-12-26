@@ -1,0 +1,48 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 1,
+      "endLine": 3,
+      "endColumn": 5,
+      "headline": "syntax error: replacing  TYPE with  DATATYPE",
+      "text": "syntax error: replacing  TYPE with  DATATYPE"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 7,
+      "column": 1,
+      "endLine": 7,
+      "endColumn": 1,
+      "headline": "syntax error found at SEMICOLON",
+      "text": "syntax error found at SEMICOLON"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 135,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype color = Green | Red"
+      ]
+    },
+    {
+      "offset": 165,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    }
+  ]
+}

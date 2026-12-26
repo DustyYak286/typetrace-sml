@@ -1,0 +1,32 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 10,
+      "column": 1,
+      "endLine": 16,
+      "endColumn": 4,
+      "headline": "value type in structure does not match signature spec",
+      "text": "value type in structure does not match signature spec\n    name: inc\n  spec:   int -> int\n  actual: int * int -> int"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature COUNTER = sig\n  type t\n  val zero : t\n  val inc : t -> t\n  val show : t -> string\nend"
+      ]
+    },
+    {
+      "offset": 180,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

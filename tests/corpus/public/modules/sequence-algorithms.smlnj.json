@@ -1,0 +1,100 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "reverse",
+      "type": "'a Seq.seq -> 'a Seq.seq",
+      "normalized": "'a Seq.seq -> 'a Seq.seq"
+    },
+    {
+      "chunk": 2,
+      "name": "transpose",
+      "type": "'a Seq.seq Seq.seq -> 'a Seq.seq Seq.seq",
+      "normalized": "'a Seq.seq Seq.seq -> 'a Seq.seq Seq.seq"
+    },
+    {
+      "chunk": 3,
+      "name": "count",
+      "type": "('a -> bool) -> 'a vector -> int",
+      "normalized": "('a -> bool) -> 'a vector -> int"
+    },
+    {
+      "chunk": 4,
+      "name": "v",
+      "type": "int vector",
+      "normalized": "int vector"
+    },
+    {
+      "chunk": 5,
+      "name": "rv",
+      "type": "int Seq.seq",
+      "normalized": "int Seq.seq"
+    },
+    {
+      "chunk": 6,
+      "name": "m",
+      "type": "int Seq.seq Seq.seq",
+      "normalized": "int Seq.seq Seq.seq"
+    },
+    {
+      "chunk": 7,
+      "name": "odds",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Seq : sig\n  type 'a seq = 'a vector\n  val length : 'a vector -> int\n  val nth : 'a vector -> int -> 'a\n  val tabulate : (int -> 'a) -> int -> 'a vector\n  val fromList : 'a list -> 'a vector\n  val map : ('a -> 'b) -> 'a vector -> 'b vector\n  val reduce : ('a * 'b -> 'b) -> 'b -> 'a vector -> 'b\nend"
+      ]
+    },
+    {
+      "offset": 360,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 478,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 659,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 739,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 771,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 791,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 868,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

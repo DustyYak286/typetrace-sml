@@ -1,0 +1,53 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "doubleFixed",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 14,
+      "endLine": 3,
+      "endColumn": 16,
+      "headline": "syntax error: replacing  DARROW with  EQUALOP",
+      "text": "syntax error: replacing  DARROW with  EQUALOP"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 7,
+      "column": 3,
+      "endLine": 7,
+      "endColumn": 12,
+      "headline": "syntax error: deleting  CASE IDA OF",
+      "text": "syntax error: deleting  CASE IDA OF"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 124,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 151,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    }
+  ]
+}

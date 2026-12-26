@@ -1,0 +1,65 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "applyBothFixed",
+      "type": "(int -> 'a) * (string -> 'b) -> 'a * 'b",
+      "normalized": "(int -> 'a) * (string -> 'b) -> 'a * 'b"
+    },
+    {
+      "chunk": 2,
+      "name": "ok",
+      "type": "int * string",
+      "normalized": "int * string"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 4,
+      "column": 19,
+      "endLine": 4,
+      "endColumn": 33,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[INT]\n  operand:         string\n  in expression: f \"one\""
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 13,
+      "column": 20,
+      "endLine": 13,
+      "endColumn": 33,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[INT]\n  operand:         bool\n  in expression: g true"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 210,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 254,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 319,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

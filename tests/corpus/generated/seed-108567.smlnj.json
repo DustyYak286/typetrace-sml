@@ -1,0 +1,34 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 62,
+      "headline": "case object and rules do not agree [overload - bad instantiation]",
+      "text": "case object and rules do not agree [overload - bad instantiation]\n  rule domain: 'a list * int list\n  object: 'Z[INT] * 'Y\n  in expression: (case (arg,arg)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of (x0 : 'a list,x1 : int list) => if f0 0 then 0 else 0)"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 62,
+      "headline": "right-hand-side of clause does not agree with function result type [tycon mismatch]",
+      "text": "right-hand-side of clause does not agree with function result type [tycon mismatch]\n  expression:  'Z -> _\n  result type:  bool\n  in declaration: f0 = (fn arg => (fn arg => (case (arg,arg)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of (x0 : 'a list,x1 : int list) => if f0 0 then 0 else 0)))"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

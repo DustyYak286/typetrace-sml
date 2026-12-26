@@ -1,0 +1,117 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "f2",
+      "type": "real -> int",
+      "normalized": "real -> int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 12,
+      "endLine": 3,
+      "endColumn": 15,
+      "headline": "syntax error: replacing  REAL with  WILD",
+      "text": "syntax error: replacing  REAL with  WILD"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 7,
+      "endLine": 6,
+      "endColumn": 7,
+      "headline": "syntax error: inserting  EQUALOP",
+      "text": "syntax error: inserting  EQUALOP"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 1,
+      "endLine": 8,
+      "endColumn": 4,
+      "headline": "syntax error: replacing  VAL with  EQUALOP",
+      "text": "syntax error: replacing  VAL with  EQUALOP"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 10,
+      "column": 10,
+      "endLine": 10,
+      "endColumn": 10,
+      "headline": "syntax error: inserting  EQUALOP",
+      "text": "syntax error: inserting  EQUALOP"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 12,
+      "column": 19,
+      "endLine": 12,
+      "endColumn": 22,
+      "headline": "syntax error: replacing  REAL with  WILD",
+      "text": "syntax error: replacing  REAL with  WILD"
+    },
+    {
+      "chunk": 6,
+      "severity": "error",
+      "line": 14,
+      "column": 23,
+      "endLine": 14,
+      "endColumn": 26,
+      "headline": "syntax error: replacing  REAL with  WILD",
+      "text": "syntax error: replacing  REAL with  WILD"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 136,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 188,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 225,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 262,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 299,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    },
+    {
+      "offset": 347,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    }
+  ]
+}

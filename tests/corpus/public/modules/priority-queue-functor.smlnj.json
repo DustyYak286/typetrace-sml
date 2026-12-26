@@ -1,0 +1,136 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 5,
+      "name": "p1",
+      "type": "P.pq",
+      "normalized": "P.pq"
+    },
+    {
+      "chunk": 6,
+      "name": "m1",
+      "type": "IntOrd.t option",
+      "normalized": "IntOrd.t option"
+    },
+    {
+      "chunk": 10,
+      "name": "same",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 13,
+      "name": "f2",
+      "type": "IntOrd.t -> bool",
+      "normalized": "IntOrd.t -> bool"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ORD = sig\n  type t\n  val le : t * t -> bool\nend"
+      ]
+    },
+    {
+      "offset": 160,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature PQ = sig\n  structure Elem : sig\n                     type t\n                     val le : t * t -> bool\n                   end\n  type pq\n  val empty : pq\n  val insert : Elem.t * pq -> pq\n  val min : pq -> Elem.t option\nend"
+      ]
+    },
+    {
+      "offset": 289,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor ListPQ(O: sig\n  type t\n  val le : t * t -> bool\nend) : sig\n  structure Elem : <sig>\n  type pq\n  val empty : pq\n  val insert : Elem.t * pq -> pq\n  val min : pq -> Elem.t option\nend"
+      ]
+    },
+    {
+      "offset": 578,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntOrd : sig\n  type t = int\n  val le : int * int -> bool\nend"
+      ]
+    },
+    {
+      "offset": 651,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure P : PQ?"
+      ]
+    },
+    {
+      "offset": 682,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 728,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 747,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature TWO = sig\n  structure A : sig\n                  type t\n                  val le : t * t -> bool\n                end\n  structure B : sig\n                  type t\n                  val le : t * t -> bool\n                end\n  \n  sharing type B.t = A.t\nend"
+      ]
+    },
+    {
+      "offset": 831,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Merge(X: sig\n  structure A : <sig>\n  structure B : <sig>\n  \n  sharing type B.t = A.t\nend) : sig\n  val both : X.t * X.t -> bool\nend"
+      ]
+    },
+    {
+      "offset": 939,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure M : sig\n  val both : X.t * X.t -> bool\nend"
+      ]
+    },
+    {
+      "offset": 1015,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1041,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Merge2(<param>: sig\n  structure A : <sig>\n  structure B : <sig>\n  \n  sharing type B.t = A.t\nend) : sig\n  val f : t -> bool\nend"
+      ]
+    },
+    {
+      "offset": 1167,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure M2 : sig\n  val f : t -> bool\nend"
+      ]
+    },
+    {
+      "offset": 1234,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

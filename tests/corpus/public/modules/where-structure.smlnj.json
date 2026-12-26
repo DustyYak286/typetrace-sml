@@ -1,0 +1,204 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 5,
+      "name": "p",
+      "type": "IntPoly.poly",
+      "normalized": "IntPoly.poly"
+    },
+    {
+      "chunk": 6,
+      "name": "c0",
+      "type": "IntCoeff.t",
+      "normalized": "IntCoeff.t"
+    },
+    {
+      "chunk": 7,
+      "name": "sum",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 8,
+      "name": "shown",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 12,
+      "name": "l",
+      "type": "IntCoeff.t",
+      "normalized": "IntCoeff.t"
+    },
+    {
+      "chunk": 13,
+      "name": "l1",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 17,
+      "name": "clear",
+      "type": "Clear.poly * int -> Other.t",
+      "normalized": "Clear.poly * int -> Other.t"
+    },
+    {
+      "chunk": 18,
+      "name": "sealed",
+      "type": "Sealed.poly * int -> IntCoeff.t",
+      "normalized": "Sealed.poly * int -> IntCoeff.t"
+    },
+    {
+      "chunk": 19,
+      "name": "z",
+      "type": "IntCoeff.t",
+      "normalized": "IntCoeff.t"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature COEFF = sig\n  type t\n  val zero : t\n  val plus : t * t -> t\n  val show : t -> string\nend"
+      ]
+    },
+    {
+      "offset": 206,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntCoeff : sig\n  type t = int\n  val zero : int\n  val plus : int * int -> int\n  val show : int -> string\nend"
+      ]
+    },
+    {
+      "offset": 322,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature POLY = sig\n  structure C : sig\n                  type t\n                  val zero : t\n                  val plus : t * t -> t\n                  val show : t -> string\n                end\n  type poly\n  val const : C.t -> poly\n  val add : poly * poly -> poly\n  val coeff : poly * int -> C.t\nend"
+      ]
+    },
+    {
+      "offset": 473,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor ListPoly(Co: sig\n  type t\n  val zero : t\n  val plus : t * t -> t\n  val show : t -> string\nend) : sig\n  structure C : <sig>\n  type poly\n  val const : C.t -> poly\n  val add : poly * poly -> poly\n  val coeff : poly * int -> C.t\nend"
+      ]
+    },
+    {
+      "offset": 810,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntPoly : POLY?"
+      ]
+    },
+    {
+      "offset": 852,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 908,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 939,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 975,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1006,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature PAIR = sig\n  structure C : sig\n                  type t\n                  val zero : t\n                  val plus : t * t -> t\n                  val show : t -> string\n                end\n  structure P : sig\n                  structure C : <sig>\n                  type poly\n                  val const : C.t -> poly\n                  val add : poly * poly -> poly\n                  val coeff : poly * int -> C.t\n                end\n  val lead : P.poly -> C.t\nend"
+      ]
+    },
+    {
+      "offset": 1178,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor MkPair(Co: sig\n  type t\n  val zero : t\n  val plus : t * t -> t\n  val show : t -> string\nend) : sig\n  structure C : <sig>\n  structure P : <sig>\n  val lead : P.poly -> C.t\nend"
+      ]
+    },
+    {
+      "offset": 1347,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntPair : PAIR?"
+      ]
+    },
+    {
+      "offset": 1387,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1429,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1476,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Other : sig\n  type t = int\n  val zero : int\n  val plus : int * int -> int\n  val show : int -> string\nend"
+      ]
+    },
+    {
+      "offset": 1656,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Clear : POLY?"
+      ]
+    },
+    {
+      "offset": 1839,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Sealed : POLY?"
+      ]
+    },
+    {
+      "offset": 2024,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 2049,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 2076,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

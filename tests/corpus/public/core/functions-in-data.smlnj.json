@@ -1,0 +1,160 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "ops",
+      "type": "(int * int -> int) list",
+      "normalized": "(int * int -> int) list"
+    },
+    {
+      "chunk": 1,
+      "name": "results",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 2,
+      "name": "namedOps",
+      "type": "(string * (int * int -> int)) list",
+      "normalized": "(string * (int * int -> int)) list"
+    },
+    {
+      "chunk": 3,
+      "name": "applyNamed",
+      "type": "string * int * int -> int option",
+      "normalized": "string * int * int -> int option"
+    },
+    {
+      "chunk": 4,
+      "name": "r",
+      "type": "int option",
+      "normalized": "int option"
+    },
+    {
+      "chunk": 5,
+      "name": "calculator",
+      "type": "{double:int -> int, negate:int -> int}",
+      "normalized": "{double:int -> int, negate:int -> int}"
+    },
+    {
+      "chunk": 6,
+      "name": "d",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 8,
+      "name": "transforms",
+      "type": "transform list",
+      "normalized": "transform list"
+    },
+    {
+      "chunk": 9,
+      "name": "runAll",
+      "type": "int -> (string * int) list",
+      "normalized": "int -> (string * int) list"
+    },
+    {
+      "chunk": 10,
+      "name": "out",
+      "type": "(string * int) list",
+      "normalized": "(string * int) list"
+    },
+    {
+      "chunk": 11,
+      "name": "pipeline",
+      "type": "('a -> 'a) list -> 'a -> 'a",
+      "normalized": "('a -> 'a) list -> 'a -> 'a"
+    },
+    {
+      "chunk": 12,
+      "name": "p",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 93,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 135,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 182,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 318,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 353,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 417,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 448,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype transform = T of string * (int -> int)"
+      ]
+    },
+    {
+      "offset": 497,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 571,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 634,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 654,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 709,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

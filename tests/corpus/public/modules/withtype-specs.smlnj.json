@@ -1,0 +1,128 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "t",
+      "type": "int Tree.tree",
+      "normalized": "int Tree.tree"
+    },
+    {
+      "chunk": 3,
+      "name": "n",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 4,
+      "name": "b",
+      "type": "int Tree.branch",
+      "normalized": "int Tree.branch"
+    },
+    {
+      "chunk": 7,
+      "name": "w",
+      "type": "W.t",
+      "normalized": "W.t"
+    },
+    {
+      "chunk": 10,
+      "name": "eqOnly",
+      "type": "''a -> ''a",
+      "normalized": "''a -> ''a"
+    },
+    {
+      "chunk": 11,
+      "name": "same",
+      "type": "Ints.t",
+      "normalized": "Ints.t"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature TREE = sig\n  datatype 'a tree = Leaf | Node of 'a branch\n  type 'a branch = 'a tree * 'a * 'a tree\n  val size : 'a tree -> int\nend"
+      ]
+    },
+    {
+      "offset": 282,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Tree : TREE"
+      ]
+    },
+    {
+      "offset": 482,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 528,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 549,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 594,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature WRAP = sig\n  datatype t = C of u\n  type u = int\n  type v = bool\nend"
+      ]
+    },
+    {
+      "offset": 748,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure W : WRAP"
+      ]
+    },
+    {
+      "offset": 830,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 845,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature INTS = sig\n  datatype t = I of u\n  type u = int list\nend"
+      ]
+    },
+    {
+      "offset": 980,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Ints : INTS"
+      ]
+    },
+    {
+      "offset": 1062,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1088,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

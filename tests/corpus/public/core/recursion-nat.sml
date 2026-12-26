@@ -1,0 +1,20 @@
+(* Recursion on natural numbers. *)
+fun fact 0 = 1
+  | fact n = n * fact (n - 1);
+fun fib 0 = 0
+  | fib 1 = 1
+  | fib n = fib (n - 1) + fib (n - 2);
+fun pow (b, 0) = 1
+  | pow (b, e) = b * pow (b, e - 1);
+fun gcd (a, 0) = a
+  | gcd (a, b) = gcd (b, a mod b);
+fun sumTo 0 = 0
+  | sumTo n = n + sumTo (n - 1);
+fun double 0 = 0
+  | double n = 2 + double (n - 1);
+fun digits n = if n < 10 then 1 else 1 + digits (n div 10);
+fun repeat (s, 0) = ""
+  | repeat (s, n) = s ^ repeat (s, n - 1);
+val f5 = fact 5;
+val fib10 = fib 10;
+val g = gcd (48, 18);

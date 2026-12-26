@@ -1,0 +1,188 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "n",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 1,
+      "name": "r",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 2,
+      "name": "s",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 3,
+      "name": "c",
+      "type": "char",
+      "normalized": "char"
+    },
+    {
+      "chunk": 4,
+      "name": "b",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 5,
+      "name": "pair",
+      "type": "int * string",
+      "normalized": "int * string"
+    },
+    {
+      "chunk": 6,
+      "name": "triple",
+      "type": "int * bool * string",
+      "normalized": "int * bool * string"
+    },
+    {
+      "chunk": 7,
+      "name": "square",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 8,
+      "name": "abs'",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 9,
+      "name": "diagonal",
+      "type": "real * real -> real",
+      "normalized": "real * real -> real"
+    },
+    {
+      "chunk": 10,
+      "name": "sumTo",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 11,
+      "name": "area",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 12,
+      "name": "max3",
+      "type": "int * int * int -> int",
+      "normalized": "int * int * int -> int"
+    },
+    {
+      "chunk": 13,
+      "name": "u",
+      "type": "unit",
+      "normalized": "unit"
+    },
+    {
+      "chunk": 14,
+      "name": "total",
+      "type": "real",
+      "normalized": "real"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 71,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 90,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 123,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 137,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 173,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 192,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 221,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 257,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 295,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 344,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 398,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 465,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 515,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 527,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

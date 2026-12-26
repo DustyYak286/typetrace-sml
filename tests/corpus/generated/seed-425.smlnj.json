@@ -1,0 +1,34 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 44,
+      "endLine": 5,
+      "endColumn": 46,
+      "headline": "unbound variable or constructor: y6",
+      "text": "unbound variable or constructor: y6"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 11,
+      "endLine": 5,
+      "endColumn": 40,
+      "headline": "types of if branches do not agree [tycon mismatch]",
+      "text": "types of if branches do not agree [tycon mismatch]\n  then branch: string\n  else branch: bool\n  in expression: if true then \"sml\" else false"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "h",
+      "type": "IntHeap.heap",
+      "normalized": "IntHeap.heap"
+    },
+    {
+      "chunk": 4,
+      "name": "m",
+      "type": "int option",
+      "normalized": "int option"
+    },
+    {
+      "chunk": 5,
+      "name": "isEmpty",
+      "type": "IntHeap.heap -> bool",
+      "normalized": "IntHeap.heap -> bool"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ELEM = sig\n  type t\n  val le : t * t -> bool\nend"
+      ]
+    },
+    {
+      "offset": 141,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Heap(E: sig\n  type t\n  val le : t * t -> bool\nend) : sig\n  type heap\n  val merge : <resultStr>.heap * <resultStr>.heap -> <resultStr>.heap\n  val insert : E.t * <resultStr>.heap -> <resultStr>.heap\n  val min : <resultStr>.heap -> E.t option\nend"
+      ]
+    },
+    {
+      "offset": 554,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntHeap : sig\n  datatype heap = Empty | Node of E.t * <resultStr>.heap * <resultStr>.heap\n  val merge : <resultStr>.heap * <resultStr>.heap -> <resultStr>.heap\n  val insert : E.t * <resultStr>.heap -> <resultStr>.heap\n  val min : <resultStr>.heap -> E.t option\nend"
+      ]
+    },
+    {
+      "offset": 629,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 712,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 735,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

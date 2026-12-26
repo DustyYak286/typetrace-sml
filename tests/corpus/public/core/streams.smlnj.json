@@ -1,0 +1,172 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "from",
+      "type": "int -> int stream",
+      "normalized": "int -> int stream"
+    },
+    {
+      "chunk": 2,
+      "name": "head",
+      "type": "'a stream -> 'a",
+      "normalized": "'a stream -> 'a"
+    },
+    {
+      "chunk": 3,
+      "name": "tail",
+      "type": "'a stream -> 'a stream",
+      "normalized": "'a stream -> 'a stream"
+    },
+    {
+      "chunk": 4,
+      "name": "take",
+      "type": "'a stream * int -> 'a list",
+      "normalized": "'a stream * int -> 'a list"
+    },
+    {
+      "chunk": 5,
+      "name": "smap",
+      "type": "('a -> 'b) -> 'a stream -> 'b stream",
+      "normalized": "('a -> 'b) -> 'a stream -> 'b stream"
+    },
+    {
+      "chunk": 6,
+      "name": "sfilter",
+      "type": "('a -> bool) -> 'a stream -> 'a stream",
+      "normalized": "('a -> bool) -> 'a stream -> 'a stream"
+    },
+    {
+      "chunk": 7,
+      "name": "zipWith",
+      "type": "('a * 'b -> 'c) -> 'a stream * 'b stream -> 'c stream",
+      "normalized": "('a * 'b -> 'c) -> 'a stream * 'b stream -> 'c stream"
+    },
+    {
+      "chunk": 8,
+      "name": "nats",
+      "type": "int stream",
+      "normalized": "int stream"
+    },
+    {
+      "chunk": 9,
+      "name": "firstFive",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 10,
+      "name": "evens",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 11,
+      "name": "squares",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 12,
+      "name": "repeat",
+      "type": "'a -> 'a stream",
+      "normalized": "'a -> 'a stream"
+    },
+    {
+      "chunk": 13,
+      "name": "ones",
+      "type": "int list",
+      "normalized": "int list"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a stream = Cons of 'a * (unit -> 'a stream)"
+      ]
+    },
+    {
+      "offset": 112,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 158,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 186,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 217,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 291,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 354,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 457,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 550,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 569,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 601,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 659,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 710,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 754,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "a1",
+      "type": "A.t",
+      "normalized": "A.t"
+    },
+    {
+      "chunk": 3,
+      "name": "a2",
+      "type": "?.A.t",
+      "normalized": "?.A.t"
+    },
+    {
+      "chunk": 4,
+      "name": "a3",
+      "type": "A.t",
+      "normalized": "A.t"
+    },
+    {
+      "chunk": 6,
+      "name": "op1",
+      "type": "Outer.Inner.e * int",
+      "normalized": "Outer.Inner.e * int"
+    },
+    {
+      "chunk": 8,
+      "name": "op2",
+      "type": "Inner.e * int",
+      "normalized": "Inner.e * int"
+    },
+    {
+      "chunk": 9,
+      "name": "op3",
+      "type": "Inner.e",
+      "normalized": "Inner.e"
+    },
+    {
+      "chunk": 11,
+      "name": "op4",
+      "type": "e",
+      "normalized": "e"
+    },
+    {
+      "chunk": 13,
+      "name": "ab",
+      "type": "Ab.pair",
+      "normalized": "Ab.pair"
+    },
+    {
+      "chunk": 14,
+      "name": "hidden",
+      "type": "?.Hidden.h",
+      "normalized": "?.Hidden.h"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure A : sig\n  datatype t = T of int\n  val mk : int -> t\nend"
+      ]
+    },
+    {
+      "offset": 157,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 174,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure A : sig\n  datatype t = U\nend"
+      ]
+    },
+    {
+      "offset": 215,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 228,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 242,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Outer : sig\n  structure Inner : <sig>\n  val pair : Inner.e * int\nend"
+      ]
+    },
+    {
+      "offset": 350,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 372,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "opening Outer\n  structure Inner : sig\n                      datatype e = E\n                      val e : e\n                    end\n  val pair : Outer.Inner.e * int"
+      ]
+    },
+    {
+      "offset": 384,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 400,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 419,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "opening Inner\n  datatype e = E\n  val e : Inner.e"
+      ]
+    },
+    {
+      "offset": 431,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 444,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Ab : sig\n  type pair = int * string\n  val p : pair\nend"
+      ]
+    },
+    {
+      "offset": 520,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 535,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

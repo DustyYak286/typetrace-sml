@@ -1,0 +1,45 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "n",
+      "type": "number",
+      "normalized": "number"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 1,
+      "endLine": 5,
+      "endColumn": 31,
+      "headline": "rhs of datatype replication not a datatype",
+      "text": "rhs of datatype replication not a datatype"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 181,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type number = int"
+      ]
+    },
+    {
+      "offset": 201,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

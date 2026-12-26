@@ -1,0 +1,149 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 9,
+      "name": "az",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 15,
+      "name": "cc",
+      "type": "char",
+      "normalized": "char"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Shape : sig\n  datatype t = Circle of real | Square of real\nend"
+      ]
+    },
+    {
+      "offset": 226,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Drawing : sig\n  datatype t = Circle of real | Square of real\n  val unit : Shape.t\nend"
+      ]
+    },
+    {
+      "offset": 319,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Seen : sig\n  datatype t = Circle of real | Square of real\nend"
+      ]
+    },
+    {
+      "offset": 444,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Hidden : sig\n  datatype shape = Circle of real | Square of real\nend"
+      ]
+    },
+    {
+      "offset": 572,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Copy(X: sig end) : sig\n  type shape\nend"
+      ]
+    },
+    {
+      "offset": 648,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Copied : sig\n  datatype t = Circle of real | Square of real\nend"
+      ]
+    },
+    {
+      "offset": 686,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a box = Empty | Full of 'a"
+      ]
+    },
+    {
+      "offset": 725,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Boxes : sig\n  datatype 'a box = Empty | Full of 'a\n  val fill : 'a -> 'a box\nend"
+      ]
+    },
+    {
+      "offset": 801,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure A : sig\n  val x : int\nend",
+        "structure B : sig\n  val y : int\nend",
+        "structure A : sig\n  val z : int\nend"
+      ]
+    },
+    {
+      "offset": 896,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 910,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ONE = sig\n  val x : int\nend",
+        "signature ONE = sig\n  val x : bool\nend"
+      ]
+    },
+    {
+      "offset": 979,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure One : ONE"
+      ]
+    },
+    {
+      "offset": 1026,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Make(X: sig end) : sig\n  val x : int\nend",
+        "functor Make(X: sig end) : sig\n  val x : string\nend"
+      ]
+    },
+    {
+      "offset": 1128,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Made : sig\n  val x : string\nend"
+      ]
+    },
+    {
+      "offset": 1164,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure C : sig\n  val c : int\nend",
+        "structure C : sig\n  val c : char\nend"
+      ]
+    },
+    {
+      "offset": 1256,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

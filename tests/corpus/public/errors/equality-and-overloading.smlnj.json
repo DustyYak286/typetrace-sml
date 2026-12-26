@@ -1,0 +1,81 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "both",
+      "type": "int * int -> bool * int",
+      "normalized": "int * int -> bool * int"
+    },
+    {
+      "chunk": 3,
+      "name": "letters",
+      "type": "char * char -> bool * bool * char",
+      "normalized": "char * char -> bool * bool * char"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 6,
+      "column": 19,
+      "endLine": 6,
+      "endColumn": 43,
+      "headline": "expression does not match constraint [equality type required]",
+      "text": "expression does not match constraint [equality type required]\n  expression: ''Z[OL(+)]\n  constraint: real\n  in expression: x: real"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 9,
+      "column": 23,
+      "endLine": 9,
+      "endColumn": 47,
+      "headline": "expression does not match constraint [equality type required]",
+      "text": "expression does not match constraint [equality type required]\n  expression: ''Z[OL(<)]\n  constraint: real\n  in expression: x: real"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 18,
+      "column": 30,
+      "endLine": 18,
+      "endColumn": 30,
+      "headline": "overloaded variable not defined at type",
+      "text": "overloaded variable not defined at type\n  symbol: +\n  type: string"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 238,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 299,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 381,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 463,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

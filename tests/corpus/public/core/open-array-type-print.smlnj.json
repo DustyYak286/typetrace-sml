@@ -1,0 +1,72 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "cells",
+      "type": "int array",
+      "normalized": "int array"
+    },
+    {
+      "chunk": 2,
+      "name": "contents",
+      "type": "int vector",
+      "normalized": "int vector"
+    },
+    {
+      "chunk": 4,
+      "name": "values",
+      "type": "int vector",
+      "normalized": "int vector"
+    },
+    {
+      "chunk": 5,
+      "name": "count",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "opening Array\n  type 'a array = 'a ?.array\n  type 'a vector = 'a ?.vector\n  val maxLen : int\n  val array : int * 'a -> 'a array\n  val fromList : 'a list -> 'a array\n  val tabulate : int * (int -> 'a) -> 'a array\n  val length : 'a array -> int\n  val sub : 'a array * int -> 'a\n  val update : 'a array * int * 'a -> unit\n  val vector : 'a array -> 'a vector\n  val copy : {di:int, dst:'a array, src:'a array} -> unit\n  val copyVec : {di:int, dst:'a array, src:'a vector} -> unit\n  val appi : (int * 'a -> unit) -> 'a array -> unit\n  val app : ('a -> unit) -> 'a array -> unit\n  val modifyi : (int * 'a -> 'a) -> 'a array -> unit\n  val modify : ('a -> 'a) -> 'a array -> unit\n  val foldli : (int * 'a * 'b -> 'b) -> 'b -> 'a array -> 'b\n  val foldri : (int * 'a * 'b -> 'b) -> 'b -> 'a array -> 'b\n  val foldl : ('a * 'b -> 'b) -> 'b -> 'a array -> 'b\n  val foldr : ('a * 'b -> 'b) -> 'b -> 'a array -> 'b\n  val findi : (int * 'a -> bool) -> 'a array -> (int * 'a) option\n  val find : ('a -> bool) -> 'a array -> 'a option\n  val exists : ('a -> bool) -> 'a array -> bool\n  val all : ('a -> bool) -> 'a array -> bool\n  val collate : ('a * 'a -> order) -> 'a array * 'a array -> order\n  val toList : 'a array -> 'a list\n  val fromVector : 'a vector -> 'a array\n  val toVector : 'a array -> 'a vector"
+      ]
+    },
+    {
+      "offset": 96,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 122,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 151,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "opening Vector\n  type 'a vector = 'a ?.vector\n  val maxLen : int\n  val fromList : 'a list -> 'a vector\n  val tabulate : int * (int -> 'a) -> 'a vector\n  val length : 'a vector -> int\n  val sub : 'a vector * int -> 'a\n  val update : 'a vector * int * 'a -> 'a vector\n  val concat : 'a vector list -> 'a vector\n  val appi : (int * 'a -> unit) -> 'a vector -> unit\n  val app : ('a -> unit) -> 'a vector -> unit\n  val mapi : (int * 'a -> 'b) -> 'a vector -> 'b vector\n  val map : ('a -> 'b) -> 'a vector -> 'b vector\n  val foldli : (int * 'a * 'b -> 'b) -> 'b -> 'a vector -> 'b\n  val foldri : (int * 'a * 'b -> 'b) -> 'b -> 'a vector -> 'b\n  val foldl : ('a * 'b -> 'b) -> 'b -> 'a vector -> 'b\n  val foldr : ('a * 'b -> 'b) -> 'b -> 'a vector -> 'b\n  val findi : (int * 'a -> bool) -> 'a vector -> (int * 'a) option\n  val find : ('a -> bool) -> 'a vector -> 'a option\n  val exists : ('a -> bool) -> 'a vector -> bool\n  val all : ('a -> bool) -> 'a vector -> bool\n  val collate : ('a * 'a -> order) -> 'a vector * 'a vector -> order\n  val toList : 'a vector -> 'a list\n  val append : 'a vector * 'a -> 'a vector\n  val prepend : 'a * 'a vector -> 'a vector"
+      ]
+    },
+    {
+      "offset": 164,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 194,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

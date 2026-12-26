@@ -1,0 +1,65 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "repeat",
+      "type": "string * int -> string",
+      "normalized": "string * int -> string"
+    },
+    {
+      "chunk": 3,
+      "name": "y",
+      "type": "real",
+      "normalized": "real"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 27,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: string * int\n  operand:         string * real\n  in expression: repeat (\"ab\",2.0)"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 17,
+      "headline": "pattern and expression in val dec do not agree [overload - bad instantiation]",
+      "text": "pattern and expression in val dec do not agree [overload - bad instantiation]\n  pattern:    real\n  expression:    'Z[INT]\n  in declaration: x : real = 3"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 142,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 182,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 212,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

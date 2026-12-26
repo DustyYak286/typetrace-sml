@@ -1,0 +1,21 @@
+(* List patterns: nested, layered (as), wildcards and fixed-length lists. *)
+fun isEmpty [] = true
+  | isEmpty _ = false;
+fun single [x] = SOME x
+  | single _ = NONE;
+fun firstTwo (x :: y :: _) = SOME (x, y)
+  | firstTwo _ = NONE;
+fun dupFirst (all as x :: _) = x :: all
+  | dupFirst [] = [];
+fun pairUp (a :: b :: rest) = (a, b) :: pairUp rest
+  | pairUp _ = [];
+fun sumPairs [] = 0
+  | sumPairs ((a, b) :: rest) = a + b + sumPairs rest;
+fun heads [] = []
+  | heads ([] :: rest) = heads rest
+  | heads ((x :: _) :: rest) = x :: heads rest;
+fun lastOf [x] = x
+  | lastOf (_ :: xs) = lastOf xs
+  | lastOf [] = 0;
+fun three [a, b, c] = a + b + c
+  | three _ = 0;

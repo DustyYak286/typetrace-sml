@@ -1,0 +1,275 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "biggest",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 1,
+      "name": "smallest",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 6,
+      "name": "hexSmallest",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 7,
+      "name": "biggestWord",
+      "type": "word",
+      "normalized": "word"
+    },
+    {
+      "chunk": 12,
+      "name": "biggestReal",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 15,
+      "name": "tiny",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 16,
+      "name": "subnormal",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 17,
+      "name": "zero",
+      "type": "real",
+      "normalized": "real"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 14,
+      "endLine": 6,
+      "endColumn": 33,
+      "headline": "literal '4611686018427387904' is too large for type int",
+      "text": "literal '4611686018427387904' is too large for type int"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 16,
+      "endLine": 8,
+      "endColumn": 36,
+      "headline": "literal '~4611686018427387905' is too large for type int",
+      "text": "literal '~4611686018427387905' is too large for type int"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 10,
+      "column": 12,
+      "endLine": 10,
+      "endColumn": 39,
+      "headline": "literal '999999999999999999999999999' is too large for type int",
+      "text": "literal '999999999999999999999999999' is too large for type int"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 12,
+      "column": 17,
+      "endLine": 12,
+      "endColumn": 35,
+      "headline": "literal '0x4000000000000000' is too large for type int",
+      "text": "literal '0x4000000000000000' is too large for type int"
+    },
+    {
+      "chunk": 8,
+      "severity": "error",
+      "line": 16,
+      "column": 18,
+      "endLine": 16,
+      "endColumn": 39,
+      "headline": "literal '0w9223372036854775808' is too large for type word",
+      "text": "literal '0w9223372036854775808' is too large for type word"
+    },
+    {
+      "chunk": 9,
+      "severity": "error",
+      "line": 18,
+      "column": 21,
+      "endLine": 18,
+      "endColumn": 52,
+      "headline": "literal '0wxFFFFFFFFFFFFFFFFFFFFFFFFFFFF' is too large for type word",
+      "text": "literal '0wxFFFFFFFFFFFFFFFFFFFFFFFFFFFF' is too large for type word"
+    },
+    {
+      "chunk": 10,
+      "severity": "error",
+      "line": 20,
+      "column": 11,
+      "endLine": 20,
+      "endColumn": 30,
+      "headline": "literal '4611686018427387904' is too large for type int",
+      "text": "literal '4611686018427387904' is too large for type int"
+    },
+    {
+      "chunk": 11,
+      "severity": "error",
+      "line": 23,
+      "column": 13,
+      "endLine": 23,
+      "endColumn": 32,
+      "headline": "literal '4611686018427387904' is too large for type int",
+      "text": "literal '4611686018427387904' is too large for type int"
+    },
+    {
+      "chunk": 13,
+      "severity": "error",
+      "line": 26,
+      "column": 18,
+      "endLine": 26,
+      "endColumn": 23,
+      "headline": "real literal '1E309' is too large",
+      "text": "real literal '1E309' is too large"
+    },
+    {
+      "chunk": 14,
+      "severity": "error",
+      "line": 28,
+      "column": 21,
+      "endLine": 28,
+      "endColumn": 29,
+      "headline": "real literal '~1.8E308' is too large",
+      "text": "real literal '~1.8E308' is too large"
+    },
+    {
+      "chunk": 15,
+      "severity": "warning",
+      "line": 29,
+      "column": 12,
+      "endLine": 29,
+      "endColumn": 18,
+      "headline": "real literal '1E~400' is too small and will be rounded to 0.0",
+      "text": "real literal '1E~400' is too small and will be rounded to 0.0"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 170,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 207,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 253,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 302,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 354,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 402,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 441,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 480,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 532,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 597,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 667,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 720,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 762,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 798,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 840,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 859,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 883,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

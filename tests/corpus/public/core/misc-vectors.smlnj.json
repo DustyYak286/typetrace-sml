@@ -1,0 +1,199 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "v",
+      "type": "int vector",
+      "normalized": "int vector"
+    },
+    {
+      "chunk": 1,
+      "name": "empty",
+      "type": "'a vector",
+      "normalized": "'a vector"
+    },
+    {
+      "chunk": 2,
+      "name": "nested",
+      "type": "int vector list",
+      "normalized": "int vector list"
+    },
+    {
+      "chunk": 3,
+      "name": "pairs",
+      "type": "(int * string) vector",
+      "normalized": "(int * string) vector"
+    },
+    {
+      "chunk": 4,
+      "name": "fns",
+      "type": "('a -> 'a) vector",
+      "normalized": "('a -> 'a) vector"
+    },
+    {
+      "chunk": 5,
+      "name": "fromList",
+      "type": "real vector",
+      "normalized": "real vector"
+    },
+    {
+      "chunk": 6,
+      "name": "fromVector",
+      "type": "char vector",
+      "normalized": "char vector"
+    },
+    {
+      "chunk": 7,
+      "name": "size",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 8,
+      "name": "second",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 9,
+      "name": "sum2",
+      "type": "int vector -> int",
+      "normalized": "int vector -> int"
+    },
+    {
+      "chunk": 10,
+      "name": "isEmpty",
+      "type": "'a vector -> bool",
+      "normalized": "'a vector -> bool"
+    },
+    {
+      "chunk": 11,
+      "name": "first",
+      "type": "string vector -> string",
+      "normalized": "string vector -> string"
+    },
+    {
+      "chunk": 12,
+      "name": "answer",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 13,
+      "name": "r",
+      "type": "int vector",
+      "normalized": "int vector"
+    },
+    {
+      "chunk": 14,
+      "name": "cell",
+      "type": "?.X1 vector ref",
+      "normalized": "?.X1 vector ref"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 14,
+      "severity": "warning",
+      "line": 19,
+      "column": 5,
+      "endLine": 19,
+      "endColumn": 19,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 94,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 111,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 137,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 176,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 200,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 243,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 281,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 309,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 341,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 382,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 428,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 486,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 533,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 559,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

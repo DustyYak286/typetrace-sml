@@ -1,0 +1,109 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "idList",
+      "type": "?.X1 list -> ?.X1 list",
+      "normalized": "?.X1 list -> ?.X1 list"
+    },
+    {
+      "chunk": 2,
+      "name": "idListFixed",
+      "type": "'a list -> 'a list",
+      "normalized": "'a list -> 'a list"
+    },
+    {
+      "chunk": 3,
+      "name": "ok",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 4,
+      "name": "r",
+      "type": "?.X1 list ref",
+      "normalized": "?.X1 list ref"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 3,
+      "column": 5,
+      "endLine": 3,
+      "endColumn": 29,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 28,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: ?.X1 list\n  operand:         'Z[INT] list\n  in expression: idList (1 :: 2 :: 3 :: nil)"
+    },
+    {
+      "chunk": 4,
+      "severity": "warning",
+      "line": 8,
+      "column": 5,
+      "endLine": 8,
+      "endColumn": 15,
+      "headline": "type vars not generalized because of",
+      "text": "type vars not generalized because of\n   value restriction are instantiated to dummy types (X1,X2,...)"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 10,
+      "column": 5,
+      "endLine": 10,
+      "endColumn": 17,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: ?.X1 list ref * ?.X1 list\n  operand:         ?.X1 list ref * 'Z[INT] list\n  in expression: r := 1 :: nil"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 167,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 208,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 255,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 287,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 303,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

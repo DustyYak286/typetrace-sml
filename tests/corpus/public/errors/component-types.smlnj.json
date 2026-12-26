@@ -1,0 +1,173 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "k2",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 4,
+      "name": "n2",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 8,
+      "name": "r2",
+      "type": "(int * string) list",
+      "normalized": "(int * string) list"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 9,
+      "endLine": 3,
+      "endColumn": 47,
+      "headline": "case object and rules do not agree [overload - bad instantiation]",
+      "text": "case object and rules do not agree [overload - bad instantiation]\n  rule domain: bool option\n  object: 'Z[INT] option\n  in expression: (case (SOME 1)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of SOME true => 1   | _ => 2)"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 29,
+      "headline": "expression does not match constraint [overload - bad instantiation]",
+      "text": "expression does not match constraint [overload - bad instantiation]\n  expression: 'Z[INT] option\n  constraint: bool option\n  in expression: SOME 1: bool option"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 5,
+      "endLine": 8,
+      "endColumn": 19,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[INT] list * 'Z[INT] list list\n  operand:         'Z[INT] list * 'Y[INT] list\n  in expression: (1 :: nil) :: 2 :: nil"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 11,
+      "column": 9,
+      "endLine": 11,
+      "endColumn": 41,
+      "headline": "case object and rules do not agree [overload - bad instantiation]",
+      "text": "case object and rules do not agree [overload - bad instantiation]\n  rule domain: bool list\n  object: 'Z[INT] list\n  in expression: (case (1 :: nil)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        of true :: nil => 1   | _ => 2)"
+    },
+    {
+      "chunk": 6,
+      "severity": "error",
+      "line": 13,
+      "column": 9,
+      "endLine": 13,
+      "endColumn": 23,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: string * string list\n  operand:         string * bool list\n  in expression: \"a\" :: true :: nil"
+    },
+    {
+      "chunk": 7,
+      "severity": "error",
+      "line": 15,
+      "column": 9,
+      "endLine": 15,
+      "endColumn": 29,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: ('Z[INT] * string) * ('Z[INT] * string) list\n  operand:         ('Z[INT] * string) * (string * 'Y[INT]) list\n  in expression: (1,\"a\") :: (\"b\",2) :: nil"
+    },
+    {
+      "chunk": 9,
+      "severity": "error",
+      "line": 18,
+      "column": 7,
+      "endLine": 18,
+      "endColumn": 27,
+      "headline": "constructor and argument do not agree in pattern [overload - bad instantiation]",
+      "text": "constructor and argument do not agree in pattern [overload - bad instantiation]\n  constructor: 'a * 'a list -> 'a list\n  argument:    ('Z[INT] * string) * (string * 'Y[INT]) list\n  in pattern: (1,\"a\") :: (\"b\",2) :: nil"
+    },
+    {
+      "chunk": 10,
+      "severity": "error",
+      "line": 21,
+      "column": 7,
+      "endLine": 21,
+      "endColumn": 18,
+      "headline": "constructor and argument do not agree in pattern [overload - bad instantiation]",
+      "text": "constructor and argument do not agree in pattern [overload - bad instantiation]\n  constructor: 'a * 'a list -> 'a list\n  argument:    'Z[INT] * string list\n  in pattern: 1 :: \"b\" :: nil"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 146,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 192,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 234,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 266,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 285,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 339,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 375,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 417,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 448,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 504,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

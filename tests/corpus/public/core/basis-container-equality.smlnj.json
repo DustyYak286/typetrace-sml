@@ -1,0 +1,97 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "sameChars",
+      "type": "CharArray.array -> bool",
+      "normalized": "CharArray.array -> bool"
+    },
+    {
+      "chunk": 1,
+      "name": "sameBytes",
+      "type": "Word8Array.array -> bool",
+      "normalized": "Word8Array.array -> bool"
+    },
+    {
+      "chunk": 2,
+      "name": "sameVector",
+      "type": "Word8Vector.vector -> bool",
+      "normalized": "Word8Vector.vector -> bool"
+    },
+    {
+      "chunk": 3,
+      "name": "sameMatrix",
+      "type": "int Array2.array -> bool",
+      "normalized": "int Array2.array -> bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 2,
+      "column": 41,
+      "endLine": 2,
+      "endColumn": 41,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 1,
+      "severity": "warning",
+      "line": 3,
+      "column": 42,
+      "endLine": 3,
+      "endColumn": 42,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 2,
+      "severity": "warning",
+      "line": 4,
+      "column": 45,
+      "endLine": 4,
+      "endColumn": 45,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 3,
+      "severity": "warning",
+      "line": 5,
+      "column": 43,
+      "endLine": 5,
+      "endColumn": 43,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 115,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 161,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 210,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

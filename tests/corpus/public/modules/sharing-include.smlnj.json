@@ -1,0 +1,84 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "b1",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 6,
+      "name": "b2",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 7,
+      "name": "b3",
+      "type": "bool",
+      "normalized": "bool"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature EQ = sig\n  type t\n  val eq : t * t -> bool\nend"
+      ]
+    },
+    {
+      "offset": 108,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ORDERED = sig\n  type t\n  val eq : t * t -> bool\n  val lt : t * t -> bool\nend"
+      ]
+    },
+    {
+      "offset": 176,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntOrdered : ORDERED"
+      ]
+    },
+    {
+      "offset": 297,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 329,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature PAIR = sig\n  structure Fst : sig\n                    type t\n                    val eq : t * t -> bool\n                  end\n  structure Snd : sig\n                    type t\n                    val eq : t * t -> bool\n                  end\n  type t\n  \n  sharing type Fst.t = t\nend"
+      ]
+    },
+    {
+      "offset": 432,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure P : PAIR"
+      ]
+    },
+    {
+      "offset": 586,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 613,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

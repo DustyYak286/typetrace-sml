@@ -1,0 +1,81 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "fst3",
+      "type": "'a * 'b * 'c -> 'a",
+      "normalized": "'a * 'b * 'c -> 'a"
+    },
+    {
+      "chunk": 3,
+      "name": "addPair",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 20,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: 'Z * 'Y * 'X\n  operand:         'W[INT] * 'V[INT]\n  in expression: fst3 (1,2)"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 18,
+      "headline": "operator and operand do not agree [record labels]",
+      "text": "operator and operand do not agree [record labels]\n  operator domain: {3:'Y; 'Z}\n  operand:         'X[INT] * 'W[INT]\n  in expression: (fn {3=3,...} => 3) (1,2)"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 9,
+      "column": 5,
+      "endLine": 9,
+      "endColumn": 26,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: int * int\n  operand:         'Z[INT] * 'Y[INT] * 'X[INT]\n  in expression: addPair (1,2,3)"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 83,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 116,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 147,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 175,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

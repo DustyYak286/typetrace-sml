@@ -1,0 +1,68 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "outer",
+      "type": "'a -> int * 'a",
+      "normalized": "'a -> int * 'a"
+    },
+    {
+      "chunk": 1,
+      "name": "firstOf",
+      "type": "'a -> string",
+      "normalized": "'a -> string"
+    },
+    {
+      "chunk": 2,
+      "name": "escape",
+      "type": "'a -> 'a",
+      "normalized": "'a -> 'a"
+    },
+    {
+      "chunk": 3,
+      "name": "search",
+      "type": "('a -> bool) -> 'a list -> 'a option",
+      "normalized": "('a -> bool) -> 'a list -> 'a option"
+    },
+    {
+      "chunk": 4,
+      "name": "firstEven",
+      "type": "int option",
+      "normalized": "int option"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 366,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 475,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 645,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 821,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

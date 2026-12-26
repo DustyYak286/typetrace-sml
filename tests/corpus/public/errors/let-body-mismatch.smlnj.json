@@ -1,0 +1,40 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 5,
+      "endLine": 8,
+      "endColumn": 6,
+      "headline": "right-hand-side of clause does not agree with function result type [tycon mismatch]",
+      "text": "right-hand-side of clause does not agree with function result type [tycon mismatch]\n  expression:  string\n  result type:  int\n  in declaration: area = (fn (w,h) => let val a = w * h in Int.toString a end: int)"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 14,
+      "column": 5,
+      "endLine": 14,
+      "endColumn": 12,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: string * string\n  operand:         'Z[INT] * string\n  in expression: y ^ \"!\""
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 172,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+(* Arithmetic on int and real, conversions, and how overloaded operators default to int. *)
+val a = 17 div 5;
+val b = 17 mod 5;
+val c = ~3 * 4 - 2;
+val d = 7.5 / 2.5;
+val e = 1.5e~3 + 2.0E2;
+val f = real 3 + 0.5;
+val g = floor 3.7 + ceil 2.1 + round 2.5 + trunc ~1.9;
+val h = Real.fromInt 10 / 4.0;
+fun double x = x + x;
+fun doubleReal (x : real) = x + x;
+fun square x = x * x;
+fun cube (x : real) = x * x * x;
+fun avg (a, b) = (a + b) / 2.0;
+fun inc x = x + 1;
+val big = Int.max (Int.min (3, 9), 5);
+val absolute = abs ~42;
+val realAbs = Real.abs ~4.2;
+val power = Math.pow (2.0, 10.0);

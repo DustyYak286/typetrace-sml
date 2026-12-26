@@ -1,0 +1,71 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "d",
+      "type": "int StringTable.table",
+      "normalized": "int StringTable.table"
+    },
+    {
+      "chunk": 3,
+      "name": "two",
+      "type": "int option",
+      "normalized": "int option"
+    },
+    {
+      "chunk": 4,
+      "name": "missing",
+      "type": "int option",
+      "normalized": "int option"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "warning",
+      "line": 17,
+      "column": 42,
+      "endLine": 17,
+      "endColumn": 42,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature TABLE = sig\n  eqtype key\n  type 'a table\n  val empty : 'a table\n  val insert : 'a table * key * 'a -> 'a table\n  val lookup : 'a table * key -> 'a option\nend"
+      ]
+    },
+    {
+      "offset": 258,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure StringTable : TABLE?"
+      ]
+    },
+    {
+      "offset": 543,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 632,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 673,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

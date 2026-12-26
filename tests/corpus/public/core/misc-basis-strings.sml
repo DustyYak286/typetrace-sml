@@ -1,0 +1,22 @@
+(* The String, Char and Int structures: substrings, tokens and conversions. *)
+val s = "the quick brown fox";
+val sub = String.substring (s, 4, 5);
+val ext = String.extract (s, 10, NONE);
+val words = String.tokens Char.isSpace s;
+val fields = String.fields (fn c => c = #",") "a,,b";
+val starts = String.isPrefix "the" s;
+val ends = String.isSuffix "fox" s;
+val upper = String.map Char.toUpper s;
+val trans = String.translate (fn #" " => "_" | c => str c) s;
+val joined = String.concatWith "-" ["a", "b", "c"];
+val parsed = Int.fromString "123";
+val bad = Int.fromString "x1";
+val asReal = Real.fromString "2.5";
+val digit = Char.isDigit #"5";
+val alpha = Char.isAlpha #"5";
+val code = Char.ord #"a";
+val fromCode = Char.chr 98;
+val cmp = String.compare ("abc", "abd");
+val shown = Int.toString ~5;
+val rounded = Real.round 2.6;
+val fmt = Real.fmt (StringCvt.FIX (SOME 2)) 3.14159;

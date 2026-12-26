@@ -1,0 +1,65 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "inc",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "add",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 5,
+      "endLine": 4,
+      "endColumn": 18,
+      "headline": "operator is not a function [tycon mismatch]",
+      "text": "operator is not a function [tycon mismatch]\n  operator: int\n  in expression: (inc 1) 1"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 7,
+      "column": 5,
+      "endLine": 7,
+      "endColumn": 23,
+      "headline": "operator is not a function [tycon mismatch]",
+      "text": "operator is not a function [tycon mismatch]\n  operator: int\n  in expression: (add (1,2)) 3"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 81,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 112,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 136,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

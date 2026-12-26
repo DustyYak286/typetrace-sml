@@ -1,0 +1,24 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 45,
+      "endLine": 5,
+      "endColumn": 71,
+      "headline": "test expression in if is not of type bool [overload - bad instantiation]",
+      "text": "test expression in if is not of type bool [overload - bad instantiation]\n  test expression: 'Z[INT]\n  in expression: if 0 then (f0 0) 0 else true"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "c1",
+      "type": "Color.color",
+      "normalized": "Color.color"
+    },
+    {
+      "chunk": 2,
+      "name": "c2",
+      "type": "Color.color",
+      "normalized": "Color.color"
+    },
+    {
+      "chunk": 4,
+      "name": "p",
+      "type": "Color.color list",
+      "normalized": "Color.color list"
+    },
+    {
+      "chunk": 5,
+      "name": "c3",
+      "type": "Color.color",
+      "normalized": "Color.color"
+    },
+    {
+      "chunk": 6,
+      "name": "eight",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 8,
+      "name": "c4",
+      "type": "color",
+      "normalized": "color"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Color : sig\n  datatype color = Blue | Green | Red\n  val next : color -> color\nend"
+      ]
+    },
+    {
+      "offset": 204,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 236,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 285,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Palette : sig\n  datatype color = Blue | Green | Red\n  val next : color -> color\n  val all : color list\nend"
+      ]
+    },
+    {
+      "offset": 362,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 384,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 421,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 519,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "opening Color\n  datatype color = Blue | Green | Red\n  val next : Color.color -> Color.color"
+      ]
+    },
+    {
+      "offset": 532,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

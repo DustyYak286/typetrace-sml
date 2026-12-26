@@ -1,0 +1,124 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "slowRev",
+      "type": "'a list -> 'a list",
+      "normalized": "'a list -> 'a list"
+    },
+    {
+      "chunk": 1,
+      "name": "fastRev",
+      "type": "'a list -> 'a list",
+      "normalized": "'a list -> 'a list"
+    },
+    {
+      "chunk": 3,
+      "name": "sumTree",
+      "type": "tree -> int",
+      "normalized": "tree -> int"
+    },
+    {
+      "chunk": 4,
+      "name": "height",
+      "type": "tree -> int",
+      "normalized": "tree -> int"
+    },
+    {
+      "chunk": 5,
+      "name": "build",
+      "type": "int -> tree",
+      "normalized": "int -> tree"
+    },
+    {
+      "chunk": 6,
+      "name": "countNodes",
+      "type": "tree -> int",
+      "normalized": "tree -> int"
+    },
+    {
+      "chunk": 7,
+      "name": "power",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    },
+    {
+      "chunk": 8,
+      "name": "t",
+      "type": "tree",
+      "normalized": "tree"
+    },
+    {
+      "chunk": 9,
+      "name": "total",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 147,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 190,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype tree = Leaf | Node of tree * int * tree"
+      ]
+    },
+    {
+      "offset": 240,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 319,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 403,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 476,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 567,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 736,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 753,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "unused",
+      "type": "unit",
+      "normalized": "unit"
+    },
+    {
+      "chunk": 2,
+      "name": "identity",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 130,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 181,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "letters",
+      "type": "CharVector.vector",
+      "normalized": "CharVector.vector"
+    },
+    {
+      "chunk": 1,
+      "name": "chars",
+      "type": "CharArray.array",
+      "normalized": "CharArray.array"
+    },
+    {
+      "chunk": 2,
+      "name": "bytes",
+      "type": "Word8Vector.vector",
+      "normalized": "Word8Vector.vector"
+    },
+    {
+      "chunk": 3,
+      "name": "octets",
+      "type": "Word8Array.array",
+      "normalized": "Word8Array.array"
+    },
+    {
+      "chunk": 4,
+      "name": "vecSlice",
+      "type": "'a vector -> 'a VectorSlice.slice",
+      "normalized": "'a vector -> 'a VectorSlice.slice"
+    },
+    {
+      "chunk": 5,
+      "name": "arrSlice",
+      "type": "'a array -> 'a ArraySlice.slice",
+      "normalized": "'a array -> 'a ArraySlice.slice"
+    },
+    {
+      "chunk": 6,
+      "name": "charsSlice",
+      "type": "CharArraySlice.slice",
+      "normalized": "CharArraySlice.slice"
+    },
+    {
+      "chunk": 7,
+      "name": "textSlice",
+      "type": "CharVectorSlice.slice",
+      "normalized": "CharVectorSlice.slice"
+    },
+    {
+      "chunk": 8,
+      "name": "bytesSlice",
+      "type": "Word8VectorSlice.slice",
+      "normalized": "Word8VectorSlice.slice"
+    },
+    {
+      "chunk": 9,
+      "name": "octetsSlice",
+      "type": "Word8ArraySlice.slice",
+      "normalized": "Word8ArraySlice.slice"
+    },
+    {
+      "chunk": 10,
+      "name": "unpack",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 11,
+      "name": "makeMatrix",
+      "type": "int * int * 'a -> 'a Array2.array",
+      "normalized": "int * int * 'a -> 'a Array2.array"
+    },
+    {
+      "chunk": 12,
+      "name": "dimensions",
+      "type": "'a Array2.array -> int * int",
+      "normalized": "'a Array2.array -> int * int"
+    },
+    {
+      "chunk": 13,
+      "name": "writeLittle",
+      "type": "Word8Array.array * int * Word64.word -> unit",
+      "normalized": "Word8Array.array * int * Word64.word -> unit"
+    },
+    {
+      "chunk": 14,
+      "name": "readBig",
+      "type": "Word8Vector.vector * int -> Word64.word",
+      "normalized": "Word8Vector.vector * int -> Word64.word"
+    },
+    {
+      "chunk": 15,
+      "name": "packReal",
+      "type": "real -> Word8Vector.vector",
+      "normalized": "real -> Word8Vector.vector"
+    },
+    {
+      "chunk": 16,
+      "name": "unpackReal",
+      "type": "Word8Vector.vector -> real",
+      "normalized": "Word8Vector.vector -> real"
+    },
+    {
+      "chunk": 17,
+      "name": "stream",
+      "type": "?.TextIO.instream",
+      "normalized": "?.TextIO.instream"
+    },
+    {
+      "chunk": 18,
+      "name": "first",
+      "type": "(TextIO.StreamIO.elem * ?.TextIO.instream) option",
+      "normalized": "(TextIO.StreamIO.elem * ?.TextIO.instream) option"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 140,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 179,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 217,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 269,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 302,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 334,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 378,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 424,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 470,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 517,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 561,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 592,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 628,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 671,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 707,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 748,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 790,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 848,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

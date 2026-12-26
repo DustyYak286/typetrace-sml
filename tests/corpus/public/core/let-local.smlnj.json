@@ -1,0 +1,92 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "x",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 1,
+      "name": "y",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 2,
+      "name": "stillTen",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "hypotenuse",
+      "type": "real * real -> real",
+      "normalized": "real * real -> real"
+    },
+    {
+      "chunk": 4,
+      "name": "useHelper",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 5,
+      "name": "nested",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 6,
+      "name": "shadow",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 76,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 144,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 162,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 266,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 353,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 459,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

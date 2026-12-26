@@ -1,0 +1,136 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "isZero",
+      "type": "int -> bool",
+      "normalized": "int -> bool"
+    },
+    {
+      "chunk": 1,
+      "name": "vowel",
+      "type": "char -> bool",
+      "normalized": "char -> bool"
+    },
+    {
+      "chunk": 2,
+      "name": "greet",
+      "type": "string -> string",
+      "normalized": "string -> string"
+    },
+    {
+      "chunk": 4,
+      "name": "simplify",
+      "type": "expr -> expr",
+      "normalized": "expr -> expr"
+    },
+    {
+      "chunk": 5,
+      "name": "firstPair",
+      "type": "('a * 'b) list -> ('a * 'b) option",
+      "normalized": "('a * 'b) list -> ('a * 'b) option"
+    },
+    {
+      "chunk": 6,
+      "name": "keepBoth",
+      "type": "'a * 'b -> ('a * 'b) * 'a * 'b",
+      "normalized": "'a * 'b -> ('a * 'b) * 'a * 'b"
+    },
+    {
+      "chunk": 7,
+      "name": "optPair",
+      "type": "'a option * 'b option -> ('a * 'b) option",
+      "normalized": "'a option * 'b option -> ('a * 'b) option"
+    },
+    {
+      "chunk": 8,
+      "name": "unitArg",
+      "type": "unit -> int",
+      "normalized": "unit -> int"
+    },
+    {
+      "chunk": 9,
+      "name": "truthy",
+      "type": "bool -> int",
+      "normalized": "bool -> int"
+    },
+    {
+      "chunk": 10,
+      "name": "s",
+      "type": "expr",
+      "normalized": "expr"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 127,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 258,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 327,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype expr = Add of expr * expr | Neg of expr | Num of int"
+      ]
+    },
+    {
+      "offset": 390,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 633,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 700,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 748,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 813,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 833,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 875,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

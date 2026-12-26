@@ -1,0 +1,79 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "warm",
+      "type": "color",
+      "normalized": "color"
+    },
+    {
+      "chunk": 0,
+      "name": "cool",
+      "type": "color",
+      "normalized": "color"
+    },
+    {
+      "chunk": 0,
+      "name": "isWarm",
+      "type": "color -> bool",
+      "normalized": "color -> bool"
+    },
+    {
+      "chunk": 3,
+      "name": "ok",
+      "type": "bool",
+      "normalized": "bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 13,
+      "column": 5,
+      "endLine": 13,
+      "endColumn": 23,
+      "headline": "operator and operand do not agree [equality type required]",
+      "text": "operator and operand do not agree [equality type required]\n  operator domain: ''Z * ''Z\n  operand:         color * color\n  in expression: warm = cool"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 16,
+      "column": 13,
+      "endLine": 16,
+      "endColumn": 17,
+      "headline": "unbound variable or constructor: Blue",
+      "text": "unbound variable or constructor: Blue"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type color"
+      ]
+    },
+    {
+      "offset": 234,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 271,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 302,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "tests/corpus/public/modules/opaque-functor-results.sml": [
+    {
+      "quirk": "opaque-functor-results-leak",
+      "chunks": [4, 6, 8]
+    }
+  ],
+  "tests/corpus/public/modules/functor-generative.sml": [
+    {
+      "quirk": "opaque-functor-results-leak",
+      "chunks": [10]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 4,
+      "name": "t",
+      "type": "StringTreeFixed.tree",
+      "normalized": "StringTreeFixed.tree"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 14,
+      "column": 24,
+      "endLine": 14,
+      "endColumn": 73,
+      "headline": "value type in structure does not match signature spec",
+      "text": "value type in structure does not match signature spec\n    name: lt\n  spec:   string * string -> bool\n  actual: int * int -> bool"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor MkTree(O: sig\n  type t\n  val lt : t * t -> bool\nend) : sig\n  type tree\n  val insert : O.t * <resultStr>.tree -> <resultStr>.tree\nend"
+      ]
+    },
+    {
+      "offset": 442,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntTree : sig\n  datatype tree = Leaf | Node of <resultStr>.tree * O.t * <resultStr>.tree\n  val insert : O.t * <resultStr>.tree -> <resultStr>.tree\nend"
+      ]
+    },
+    {
+      "offset": 511,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 598,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure StringTreeFixed : sig\n  datatype tree = Leaf | Node of <resultStr>.tree * O.t * <resultStr>.tree\n  val insert : O.t * <resultStr>.tree -> <resultStr>.tree\nend"
+      ]
+    },
+    {
+      "offset": 730,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

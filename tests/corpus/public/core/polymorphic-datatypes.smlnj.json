@@ -1,0 +1,164 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "unbox",
+      "type": "'a box -> 'a",
+      "normalized": "'a box -> 'a"
+    },
+    {
+      "chunk": 4,
+      "name": "mapBox",
+      "type": "('a -> 'b) -> 'a box -> 'b box",
+      "normalized": "('a -> 'b) -> 'a box -> 'b box"
+    },
+    {
+      "chunk": 5,
+      "name": "either",
+      "type": "('a -> 'b) * ('c -> 'b) -> ('a,'c) either -> 'b",
+      "normalized": "('a -> 'b) * ('c -> 'b) -> ('a,'c) either -> 'b"
+    },
+    {
+      "chunk": 6,
+      "name": "lefts",
+      "type": "('a,'b) either list -> 'a list",
+      "normalized": "('a,'b) either list -> 'a list"
+    },
+    {
+      "chunk": 7,
+      "name": "countPairs",
+      "type": "'a pairList -> int",
+      "normalized": "'a pairList -> int"
+    },
+    {
+      "chunk": 8,
+      "name": "b",
+      "type": "int box",
+      "normalized": "int box"
+    },
+    {
+      "chunk": 9,
+      "name": "bs",
+      "type": "string box",
+      "normalized": "string box"
+    },
+    {
+      "chunk": 10,
+      "name": "e1",
+      "type": "(int,string) either",
+      "normalized": "(int,string) either"
+    },
+    {
+      "chunk": 11,
+      "name": "mixed",
+      "type": "(int,string) either list",
+      "normalized": "(int,string) either list"
+    },
+    {
+      "chunk": 12,
+      "name": "ls",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 13,
+      "name": "nested",
+      "type": "int list box box",
+      "normalized": "int list box box"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a box = Box of 'a"
+      ]
+    },
+    {
+      "offset": 87,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype ('a,'b) either = Left of 'a | Right of 'b"
+      ]
+    },
+    {
+      "offset": 140,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a pairList = PCons of 'a * 'a * 'a pairList | PNil"
+      ]
+    },
+    {
+      "offset": 202,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 225,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 259,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 327,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 432,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 515,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 530,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 562,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 602,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 645,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 667,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

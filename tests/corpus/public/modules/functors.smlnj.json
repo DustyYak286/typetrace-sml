@@ -1,0 +1,92 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 6,
+      "name": "s",
+      "type": "IntSet.set",
+      "normalized": "IntSet.set"
+    },
+    {
+      "chunk": 7,
+      "name": "has3",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 8,
+      "name": "strs",
+      "type": "StringSet.elem list",
+      "normalized": "StringSet.elem list"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ORDERED = sig\n  type t\n  val compare : t * t -> order\nend"
+      ]
+    },
+    {
+      "offset": 137,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature SET = sig\n  type elem\n  type set\n  val empty : set\n  val insert : elem * set -> set\n  val member : elem * set -> bool\n  val toList : set -> elem list\nend"
+      ]
+    },
+    {
+      "offset": 302,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor ListSet(O: sig\n  type t\n  val compare : t * t -> order\nend) : sig\n  type elem = O.t\n  type set\n  val empty : set\n  val insert : elem * set -> set\n  val member : elem * set -> bool\n  val toList : set -> elem list\nend"
+      ]
+    },
+    {
+      "offset": 614,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntOrd : sig\n  type t = int\n  val compare : int * int -> order\nend"
+      ]
+    },
+    {
+      "offset": 684,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntSet : SET?"
+      ]
+    },
+    {
+      "offset": 721,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure StringSet : SET?"
+      ]
+    },
+    {
+      "offset": 810,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 870,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 903,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

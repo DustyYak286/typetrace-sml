@@ -1,0 +1,76 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "search",
+      "type": "'a game -> int * bool -> 'a -> int",
+      "normalized": "'a game -> int * bool -> 'a -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "nim",
+      "type": "int game",
+      "normalized": "int game"
+    },
+    {
+      "chunk": 3,
+      "name": "score",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 4,
+      "name": "bestMove",
+      "type": "'a game -> int -> 'a -> 'a option",
+      "normalized": "'a game -> int -> 'a -> 'a option"
+    },
+    {
+      "chunk": 5,
+      "name": "move",
+      "type": "int option",
+      "normalized": "int option"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type 'a game = {estimate:'a -> int, finished:'a -> bool, moves:'a -> 'a list}"
+      ]
+    },
+    {
+      "offset": 191,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 480,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 649,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 685,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 900,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

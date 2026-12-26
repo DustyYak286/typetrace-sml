@@ -1,0 +1,95 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "balance",
+      "type": "color * 'a rbt * 'a * 'a rbt -> 'a rbt",
+      "normalized": "color * 'a rbt * 'a * 'a rbt -> 'a rbt"
+    },
+    {
+      "chunk": 3,
+      "name": "insert",
+      "type": "('a * 'a -> order) -> 'a * 'a rbt -> 'a rbt",
+      "normalized": "('a * 'a -> order) -> 'a * 'a rbt -> 'a rbt"
+    },
+    {
+      "chunk": 4,
+      "name": "member",
+      "type": "('a * 'b -> order) -> 'a * 'b rbt -> bool",
+      "normalized": "('a * 'b -> order) -> 'a * 'b rbt -> bool"
+    },
+    {
+      "chunk": 5,
+      "name": "t",
+      "type": "int rbt",
+      "normalized": "int rbt"
+    },
+    {
+      "chunk": 6,
+      "name": "has8",
+      "type": "bool",
+      "normalized": "bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 3,
+      "severity": "warning",
+      "line": 17,
+      "column": 9,
+      "endLine": 17,
+      "endColumn": 31,
+      "headline": "binding not exhaustive",
+      "text": "binding not exhaustive\n          T (_,l,y,r) = ..."
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype color = Black | Red"
+      ]
+    },
+    {
+      "offset": 107,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a rbt = E | T of color * 'a rbt * 'a * 'a rbt"
+      ]
+    },
+    {
+      "offset": 164,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 655,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 965,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1151,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1229,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

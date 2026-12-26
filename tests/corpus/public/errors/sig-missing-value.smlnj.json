@@ -1,0 +1,32 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 10,
+      "column": 1,
+      "endLine": 15,
+      "endColumn": 4,
+      "headline": "unmatched value specification: pop",
+      "text": "unmatched value specification: pop"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature STACK = sig\n  type 'a t\n  val empty : 'a t\n  val push : 'a * 'a t -> 'a t\n  val pop : 'a t -> ('a * 'a t) option\nend"
+      ]
+    },
+    {
+      "offset": 197,
+      "ok": false,
+      "failure": "Bind",
+      "declarations": []
+    }
+  ]
+}

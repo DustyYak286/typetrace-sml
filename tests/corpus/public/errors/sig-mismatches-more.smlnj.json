@@ -1,0 +1,223 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 15,
+      "name": "fine",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 1,
+      "endLine": 4,
+      "endColumn": 54,
+      "headline": "tycon arity for t does not match specified arity",
+      "text": "tycon arity for t does not match specified arity"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 1,
+      "endLine": 4,
+      "endColumn": 54,
+      "headline": "value type in structure does not match signature spec",
+      "text": "value type in structure does not match signature spec\n    name: f\n  spec:   'a -> 'a [E]\n  actual: 'a -> 'a"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 1,
+      "endLine": 6,
+      "endColumn": 71,
+      "headline": "value type in structure does not match signature spec",
+      "text": "value type in structure does not match signature spec\n    name: f\n  spec:   'a -> 'a ?.B.t\n  actual: int -> int list"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 9,
+      "column": 1,
+      "endLine": 9,
+      "endColumn": 58,
+      "headline": "value type in structure does not match signature spec",
+      "text": "value type in structure does not match signature spec\n    name: Y\n  spec:   int -> ?.C.d\n  actual: string -> ?.C.d"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 11,
+      "column": 1,
+      "endLine": 11,
+      "endColumn": 59,
+      "headline": "datatype d does not match specification",
+      "text": "datatype d does not match specification\n   constructors in actual only: Z"
+    },
+    {
+      "chunk": 7,
+      "severity": "error",
+      "line": 14,
+      "column": 1,
+      "endLine": 14,
+      "endColumn": 39,
+      "headline": "unmatched structure specification: Sub",
+      "text": "unmatched structure specification: Sub"
+    },
+    {
+      "chunk": 8,
+      "severity": "error",
+      "line": 16,
+      "column": 15,
+      "endLine": 16,
+      "endColumn": 22,
+      "headline": "unbound signature: UNKNOWN",
+      "text": "unbound signature: UNKNOWN"
+    },
+    {
+      "chunk": 11,
+      "severity": "error",
+      "line": 20,
+      "column": 1,
+      "endLine": 20,
+      "endColumn": 60,
+      "headline": "value type in structure does not match signature spec",
+      "text": "value type in structure does not match signature spec\n    name: same\n  spec:   ''a * ''a -> bool\n  actual: int * int -> bool"
+    },
+    {
+      "chunk": 13,
+      "severity": "error",
+      "line": 23,
+      "column": 15,
+      "endLine": 23,
+      "endColumn": 42,
+      "headline": "unmatched type specification: t",
+      "text": "unmatched type specification: t"
+    },
+    {
+      "chunk": 14,
+      "severity": "error",
+      "line": 25,
+      "column": 15,
+      "endLine": 25,
+      "endColumn": 45,
+      "headline": "unmatched value specification: x",
+      "text": "unmatched value specification: x"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature S = sig\n  type 'a t\n  val f : 'a -> 'a t\nend"
+      ]
+    },
+    {
+      "offset": 222,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 289,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 373,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature D = sig\n  datatype d = X | Y of int\nend"
+      ]
+    },
+    {
+      "offset": 422,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 493,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 565,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature N = sig\n  structure Sub : sig\n                    val v : int\n                  end\nend"
+      ]
+    },
+    {
+      "offset": 624,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 676,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 724,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature EQ = sig\n  val same : ''a * ''a -> bool\nend"
+      ]
+    },
+    {
+      "offset": 777,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure H : EQ"
+      ]
+    },
+    {
+      "offset": 831,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 904,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Need(X: sig\n  type t\n  val x : t\nend) : sig\n  val y : X.t\nend"
+      ]
+    },
+    {
+      "offset": 974,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1029,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1087,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

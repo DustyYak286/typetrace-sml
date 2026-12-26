@@ -1,0 +1,77 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 5,
+      "name": "s",
+      "type": "string",
+      "normalized": "string"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 27,
+      "endLine": 5,
+      "endColumn": 61,
+      "headline": "duplicate specifications for variable or constructor show in signature",
+      "text": "duplicate specifications for variable or constructor show in signature"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 8,
+      "column": 23,
+      "endLine": 8,
+      "endColumn": 41,
+      "headline": "duplicate value specifications for show caused by include",
+      "text": "duplicate value specifications for show caused by include"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature SHOW = sig\n  type t\n  val show : t -> string\nend"
+      ]
+    },
+    {
+      "offset": 123,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 201,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 259,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ORDERED = sig\n  type t\n  val less : t * t -> bool\n  val show : t -> string\nend"
+      ]
+    },
+    {
+      "offset": 410,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntOrdered : ORDERED"
+      ]
+    },
+    {
+      "offset": 528,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

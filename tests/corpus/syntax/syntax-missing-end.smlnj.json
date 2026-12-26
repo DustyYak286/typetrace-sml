@@ -1,0 +1,24 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 7,
+      "column": 6,
+      "endLine": 7,
+      "endColumn": 6,
+      "headline": "syntax error: replacing  SEMICOLON with  END",
+      "text": "syntax error: replacing  SEMICOLON with  END"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    }
+  ]
+}

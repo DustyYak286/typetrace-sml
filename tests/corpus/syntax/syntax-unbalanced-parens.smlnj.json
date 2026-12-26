@@ -1,0 +1,24 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 17,
+      "endLine": 3,
+      "endColumn": 17,
+      "headline": "syntax error: replacing  SEMICOLON with  RPAREN",
+      "text": "syntax error: replacing  SEMICOLON with  RPAREN"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": false,
+      "failure": "Compile",
+      "declarations": []
+    }
+  ]
+}

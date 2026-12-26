@@ -1,0 +1,40 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 16,
+      "endLine": 3,
+      "endColumn": 19,
+      "headline": "unbound variable or constructor: sum",
+      "text": "unbound variable or constructor: sum"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 6,
+      "column": 25,
+      "endLine": 6,
+      "endColumn": 31,
+      "headline": "unbound variable or constructor: lenght",
+      "text": "unbound variable or constructor: lenght"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 109,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

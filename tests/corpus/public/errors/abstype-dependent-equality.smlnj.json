@@ -1,0 +1,73 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "empty",
+      "type": "parcel",
+      "normalized": "parcel"
+    },
+    {
+      "chunk": 0,
+      "name": "sameInside",
+      "type": "bool",
+      "normalized": "bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 6,
+      "column": 26,
+      "endLine": 6,
+      "endColumn": 26,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 9,
+      "column": 41,
+      "endLine": 9,
+      "endColumn": 53,
+      "headline": "operator and operand do not agree [equality type required]",
+      "text": "operator and operand do not agree [equality type required]\n  operator domain: ''Z * ''Z\n  operand:         parcel * 'Y\n  in expression: left = right"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 11,
+      "column": 45,
+      "endLine": 11,
+      "endColumn": 57,
+      "headline": "operator and operand do not agree [equality type required]",
+      "text": "operator and operand do not agree [equality type required]\n  operator domain: ''Z * ''Z\n  operand:         envelope * 'Y\n  in expression: left = right"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type secret",
+        "datatype parcel = Parcel of secret",
+        "datatype envelope = Envelope of parcel"
+      ]
+    },
+    {
+      "offset": 278,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 344,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

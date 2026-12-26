@@ -1,0 +1,208 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "alice",
+      "type": "{age:int, email:string, name:string}",
+      "normalized": "{age:int, email:string, name:string}"
+    },
+    {
+      "chunk": 1,
+      "name": "n",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 2,
+      "name": "getAge",
+      "type": "{age:int, email:string, name:string} -> int",
+      "normalized": "{age:int, email:string, name:string} -> int"
+    },
+    {
+      "chunk": 3,
+      "name": "birthday",
+      "type": "{age:int, email:'a, name:'b} -> {age:int, email:'a, name:'b}",
+      "normalized": "{age:int, email:'a, name:'b} -> {age:int, email:'a, name:'b}"
+    },
+    {
+      "chunk": 4,
+      "name": "older",
+      "type": "{age:int, email:string, name:string}",
+      "normalized": "{age:int, email:string, name:string}"
+    },
+    {
+      "chunk": 6,
+      "name": "greet",
+      "type": "person -> string",
+      "normalized": "person -> string"
+    },
+    {
+      "chunk": 7,
+      "name": "g",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 8,
+      "name": "nameOf",
+      "type": "person -> string",
+      "normalized": "person -> string"
+    },
+    {
+      "chunk": 9,
+      "name": "point",
+      "type": "{x:real, y:real}",
+      "normalized": "{x:real, y:real}"
+    },
+    {
+      "chunk": 10,
+      "name": "norm",
+      "type": "{x:real, y:real} -> real",
+      "normalized": "{x:real, y:real} -> real"
+    },
+    {
+      "chunk": 11,
+      "name": "len",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 12,
+      "name": "sameRecord",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 13,
+      "name": "swapXY",
+      "type": "{x:'a, y:'b} -> {x:'b, y:'a}",
+      "normalized": "{x:'a, y:'b} -> {x:'b, y:'a}"
+    },
+    {
+      "chunk": 14,
+      "name": "flipped",
+      "type": "{x:string, y:int}",
+      "normalized": "{x:string, y:int}"
+    },
+    {
+      "chunk": 15,
+      "name": "nested",
+      "type": "{outer:{inner:int}}",
+      "normalized": "{outer:{inner:int}}"
+    },
+    {
+      "chunk": 16,
+      "name": "five",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 141,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 162,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 238,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 317,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 345,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type person = {age:int, name:string}"
+      ]
+    },
+    {
+      "offset": 387,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 436,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 475,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 510,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 542,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 587,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 609,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 659,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 695,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 736,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 772,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "multiply",
+      "type": "int * int -> int",
+      "normalized": "int * int -> int"
+    },
+    {
+      "chunk": 1,
+      "name": "product",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 3,
+      "name": "identity",
+      "type": "''a -> ''a",
+      "normalized": "''a -> ''a"
+    },
+    {
+      "chunk": 4,
+      "name": "`",
+      "type": "'a -> 'a",
+      "normalized": "'a -> 'a"
+    },
+    {
+      "chunk": 5,
+      "name": "result",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 123,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 154,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type 'a `` = 'a"
+      ]
+    },
+    {
+      "offset": 171,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 206,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 235,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

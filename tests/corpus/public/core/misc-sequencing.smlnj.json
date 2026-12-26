@@ -1,0 +1,126 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "logged",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 1,
+      "name": "doubled",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 2,
+      "name": "countdown",
+      "type": "int -> unit",
+      "normalized": "int -> unit"
+    },
+    {
+      "chunk": 4,
+      "name": "last",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 5,
+      "name": "unitResult",
+      "type": "unit",
+      "normalized": "unit"
+    },
+    {
+      "chunk": 6,
+      "name": "withSideEffects",
+      "type": "int ref -> int",
+      "normalized": "int ref -> int"
+    },
+    {
+      "chunk": 7,
+      "name": "cell",
+      "type": "int ref",
+      "normalized": "int ref"
+    },
+    {
+      "chunk": 8,
+      "name": "after",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 9,
+      "name": "letSeq",
+      "type": "int list",
+      "normalized": "int list"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 133,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "got 21"
+      ]
+    },
+    {
+      "offset": 158,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 263,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "3 2 1 liftoff"
+      ]
+    },
+    {
+      "offset": 284,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 306,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 339,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 395,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 413,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 447,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

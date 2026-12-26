@@ -1,0 +1,36 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "b",
+      "type": "int Bag.bag",
+      "normalized": "int Bag.bag"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Counter : sig\n  val first : int\n  type count = int\n  val next : count -> int\n  datatype step = Down | Up\n  exception Negative\nend"
+      ]
+    },
+    {
+      "offset": 297,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Bag : sig\n  val version : int\n  val empty : 'a bag\n  val insert : 'a * 'a bag -> 'a bag\n  type count = int\n  exception Full\n  type size = int\n  type token\n  type 'a bag\n  val made : int\nend"
+      ]
+    },
+    {
+      "offset": 638,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

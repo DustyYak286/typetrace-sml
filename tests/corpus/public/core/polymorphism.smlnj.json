@@ -1,0 +1,231 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 0,
+      "name": "halved",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 2,
+      "name": "pieces",
+      "type": "'a rope -> int",
+      "normalized": "'a rope -> int"
+    },
+    {
+      "chunk": 3,
+      "name": "flip",
+      "type": "'a rope -> 'a rope",
+      "normalized": "'a rope -> 'a rope"
+    },
+    {
+      "chunk": 4,
+      "name": "total",
+      "type": "int rope -> int",
+      "normalized": "int rope -> int"
+    },
+    {
+      "chunk": 5,
+      "name": "onto",
+      "type": "'a rope * 'a list -> 'a list",
+      "normalized": "'a rope * 'a list -> 'a list"
+    },
+    {
+      "chunk": 6,
+      "name": "left",
+      "type": "'a * 'b -> 'a",
+      "normalized": "'a * 'b -> 'a"
+    },
+    {
+      "chunk": 7,
+      "name": "same",
+      "type": "'a -> 'a",
+      "normalized": "'a -> 'a"
+    },
+    {
+      "chunk": 8,
+      "name": "swap",
+      "type": "'a * 'b -> 'b * 'a",
+      "normalized": "'a * 'b -> 'b * 'a"
+    },
+    {
+      "chunk": 12,
+      "name": "goal",
+      "type": "('a,'b) trail -> 'a",
+      "normalized": "('a,'b) trail -> 'a"
+    },
+    {
+      "chunk": 13,
+      "name": "holds",
+      "type": "''a * ''a rope -> bool",
+      "normalized": "''a * ''a rope -> bool"
+    },
+    {
+      "chunk": 14,
+      "name": "r",
+      "type": "numbers",
+      "normalized": "numbers"
+    },
+    {
+      "chunk": 15,
+      "name": "way",
+      "type": "bool loop",
+      "normalized": "bool loop"
+    },
+    {
+      "chunk": 16,
+      "name": "pairs",
+      "type": "int * string",
+      "normalized": "int * string"
+    },
+    {
+      "chunk": 17,
+      "name": "twice",
+      "type": "('a -> 'a) -> 'a -> 'a",
+      "normalized": "('a -> 'a) -> 'a -> 'a"
+    },
+    {
+      "chunk": 18,
+      "name": "always",
+      "type": "'a -> 'b -> 'a",
+      "normalized": "'a -> 'b -> 'a"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 13,
+      "severity": "warning",
+      "line": 24,
+      "column": 28,
+      "endLine": 24,
+      "endColumn": 28,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 87,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a rope = Join of 'a rope * 'a rope | Nil | Piece of 'a"
+      ]
+    },
+    {
+      "offset": 153,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 245,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 341,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 446,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 562,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 598,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 626,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 652,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype ('a,'b) trail = Step of 'b * ('a,'b) trail | Stop of 'a"
+      ]
+    },
+    {
+      "offset": 720,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type numbers = int rope"
+      ]
+    },
+    {
+      "offset": 745,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type 'a loop = ('a,'a) trail"
+      ]
+    },
+    {
+      "offset": 776,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 837,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 958,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 997,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1044,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1080,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1105,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

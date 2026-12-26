@@ -1,0 +1,53 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "r",
+      "type": "M.reading",
+      "normalized": "M.reading"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 4,
+      "column": 1,
+      "endLine": 9,
+      "endColumn": 4,
+      "headline": "inconsistent equality properties in type sharing",
+      "text": "inconsistent equality properties in type sharing"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 229,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature MEASURE2 = sig\n  datatype reading = Celsius of real\n  type key\n  \n  sharing type reading = key\nend"
+      ]
+    },
+    {
+      "offset": 381,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure M : MEASURE2"
+      ]
+    },
+    {
+      "offset": 476,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

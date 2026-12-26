@@ -1,0 +1,76 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "c",
+      "type": "Shapes.shape",
+      "normalized": "Shapes.shape"
+    },
+    {
+      "chunk": 2,
+      "name": "a",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 3,
+      "name": "n",
+      "type": "string",
+      "normalized": "string"
+    },
+    {
+      "chunk": 4,
+      "name": "describe",
+      "type": "Shapes.shape -> string",
+      "normalized": "Shapes.shape -> string"
+    },
+    {
+      "chunk": 5,
+      "name": "all",
+      "type": "string list",
+      "normalized": "string list"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Shapes : sig\n  datatype shape = Circle of real | Rect of real * real\n  structure Area : <sig>\n  structure Names : <sig>\nend"
+      ]
+    },
+    {
+      "offset": 358,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 385,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 412,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 463,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 550,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "z",
+      "type": "bool",
+      "normalized": "bool"
+    },
+    {
+      "chunk": 4,
+      "name": "zs",
+      "type": "Nat.t list",
+      "normalized": "Nat.t list"
+    },
+    {
+      "chunk": 8,
+      "name": "c",
+      "type": "color",
+      "normalized": "color"
+    },
+    {
+      "chunk": 9,
+      "name": "cs",
+      "type": "color list",
+      "normalized": "color list"
+    },
+    {
+      "chunk": 12,
+      "name": "o1",
+      "type": "Point.point",
+      "normalized": "Point.point"
+    },
+    {
+      "chunk": 13,
+      "name": "o2",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature BASE = sig\n  eqtype t\n  val zero : t\nend"
+      ]
+    },
+    {
+      "offset": 120,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature MORE = sig\n  eqtype t\n  val zero : t\n  val succ : t -> t\n  val isZero : t -> bool\nend"
+      ]
+    },
+    {
+      "offset": 200,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Nat : MORE"
+      ]
+    },
+    {
+      "offset": 302,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 340,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 380,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype color = Green | Red"
+      ]
+    },
+    {
+      "offset": 410,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature COLORS = sig\n  datatype color = datatype color\n  val all : color list\nend"
+      ]
+    },
+    {
+      "offset": 491,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Colors : COLORS"
+      ]
+    },
+    {
+      "offset": 586,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 606,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 627,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature POINT = sig\n  type point = int * int\n  val origin : point\n  val move : point -> point\nend"
+      ]
+    },
+    {
+      "offset": 722,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Point : POINT"
+      ]
+    },
+    {
+      "offset": 833,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 867,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

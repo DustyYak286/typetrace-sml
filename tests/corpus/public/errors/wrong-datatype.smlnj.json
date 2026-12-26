@@ -1,0 +1,85 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "area",
+      "type": "shape -> real",
+      "normalized": "shape -> real"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 7,
+      "column": 5,
+      "endLine": 7,
+      "endColumn": 17,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: shape\n  operand:         color\n  in expression: area Red"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 9,
+      "column": 14,
+      "endLine": 9,
+      "endColumn": 31,
+      "headline": "operator and operand do not agree [tycon mismatch]",
+      "text": "operator and operand do not agree [tycon mismatch]\n  operator domain: shape * shape list\n  operand:         shape * color list\n  in expression: Circle 1.0 :: Red :: nil"
+    },
+    {
+      "chunk": 5,
+      "severity": "error",
+      "line": 11,
+      "column": 25,
+      "endLine": 11,
+      "endColumn": 71,
+      "headline": "types of rules do not agree [tycon mismatch]",
+      "text": "types of rules do not agree [tycon mismatch]\n  earlier rule(s): color -> shape\n  this rule: color -> string\n  in rule: Green => \"green\""
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype shape = Circle of real | Square of real"
+      ]
+    },
+    {
+      "offset": 132,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype color = Green | Red"
+      ]
+    },
+    {
+      "offset": 162,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 226,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 256,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 300,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

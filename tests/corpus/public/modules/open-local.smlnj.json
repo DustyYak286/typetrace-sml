@@ -1,0 +1,96 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "d1",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 2,
+      "name": "fromOrigin",
+      "type": "Geometry.point -> real",
+      "normalized": "Geometry.point -> real"
+    },
+    {
+      "chunk": 3,
+      "name": "d2",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 4,
+      "name": "total",
+      "type": "int list -> int",
+      "normalized": "int list -> int"
+    },
+    {
+      "chunk": 5,
+      "name": "t",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 7,
+      "name": "d3",
+      "type": "real",
+      "normalized": "real"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Geometry : sig\n  type point = real * real\n  val origin : real * real\n  val dist : point * point -> real\nend"
+      ]
+    },
+    {
+      "offset": 251,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 305,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 373,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 405,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 496,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 521,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure G : sig\n  type point = real * real\n  val origin : real * real\n  val dist : point * point -> real\nend"
+      ]
+    },
+    {
+      "offset": 545,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

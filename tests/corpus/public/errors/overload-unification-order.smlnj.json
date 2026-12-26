@@ -1,0 +1,95 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "savedWord",
+      "type": "word",
+      "normalized": "word"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 5,
+      "endLine": 3,
+      "endColumn": 50,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[INT]\n  operand:         string\n  in expression: (foldl (fn (item,total) => 2)) \"zero\""
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 5,
+      "endLine": 5,
+      "endColumn": 48,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: bool * bool\n  operand:         bool * 'Z[INT]\n  in expression: let val flag = true in flag end + 7"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 45,
+      "endLine": 5,
+      "endColumn": 45,
+      "headline": "overloaded variable not defined at type",
+      "text": "overloaded variable not defined at type\n  symbol: +\n  type: bool"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 7,
+      "column": 15,
+      "endLine": 7,
+      "endColumn": 27,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: string * string list\n  operand:         string * 'Z[INT] list\n  in expression: \"entry\" :: 3 :: nil"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 10,
+      "column": 5,
+      "endLine": 10,
+      "endColumn": 34,
+      "headline": "expression does not match constraint [tycon mismatch]",
+      "text": "expression does not match constraint [tycon mismatch]\n  expression: word\n  constraint: Word8.word\n  in expression: savedWord: Word8.word"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 145,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 206,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 268,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 289,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

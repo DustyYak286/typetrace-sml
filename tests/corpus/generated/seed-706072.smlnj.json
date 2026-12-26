@@ -1,0 +1,34 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 69,
+      "endLine": 5,
+      "endColumn": 92,
+      "headline": "operator and operand do not agree [circularity]",
+      "text": "operator and operand do not agree [circularity]\n  operator domain: 'Z option * 'Z\n  operand:         'Z option * ('Z option * bool)\n  in expression: getOpt (z2,(z2,true))"
+    },
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 5,
+      "column": 43,
+      "endLine": 5,
+      "endColumn": 93,
+      "headline": "types of rules do not agree [overload - bad instantiation]",
+      "text": "types of rules do not agree [overload - bad instantiation]\n  earlier rule(s): 'Z[INT] -> 'Y[INT]\n  this rule: 'X option -> _\n  in rule: z2 => getOpt (z2,(z2,true))"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

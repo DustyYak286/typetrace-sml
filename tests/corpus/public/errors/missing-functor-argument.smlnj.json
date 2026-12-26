@@ -1,0 +1,40 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 4,
+      "column": 26,
+      "endLine": 4,
+      "endColumn": 32,
+      "headline": "unbound structure: Absent",
+      "text": "unbound structure: Absent"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Read(X: sig\n  type t\n  val value : t\nend) : sig\n  val value : X.t\nend"
+      ]
+    },
+    {
+      "offset": 154,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 200,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Good : sig\n  val value : X.t\nend"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "ages",
+      "type": "(string,int) table",
+      "normalized": "(string,int) table"
+    },
+    {
+      "chunk": 3,
+      "name": "l",
+      "type": "(int,'a) either",
+      "normalized": "(int,'a) either"
+    },
+    {
+      "chunk": 4,
+      "name": "r",
+      "type": "('a,string) either",
+      "normalized": "('a,string) either"
+    },
+    {
+      "chunk": 6,
+      "name": "s",
+      "type": "(string,int) swapped",
+      "normalized": "(string,int) swapped"
+    },
+    {
+      "chunk": 8,
+      "name": "reals",
+      "type": "real bag",
+      "normalized": "real bag"
+    },
+    {
+      "chunk": 9,
+      "name": "count",
+      "type": "'a bag -> int",
+      "normalized": "'a bag -> int"
+    },
+    {
+      "chunk": 10,
+      "name": "n",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 12,
+      "name": "fns",
+      "type": "(int -> int) pairs",
+      "normalized": "(int -> int) pairs"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type ('a,'b) table = ('a * 'b) list"
+      ]
+    },
+    {
+      "offset": 266,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 327,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype ('a,'b) either = Left of 'a | Right of 'b"
+      ]
+    },
+    {
+      "offset": 395,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 412,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 435,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype ('a,'b) swapped = Swap of 'b * 'a"
+      ]
+    },
+    {
+      "offset": 499,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 525,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a bag = Add of 'a * 'a bag | Empty"
+      ]
+    },
+    {
+      "offset": 663,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 705,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 770,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 792,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "type 'a pairs = ('a * 'a) list"
+      ]
+    },
+    {
+      "offset": 837,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

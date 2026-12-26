@@ -1,0 +1,128 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "other",
+      "type": "player -> player",
+      "normalized": "player -> player"
+    },
+    {
+      "chunk": 4,
+      "name": "value",
+      "type": "tree -> int",
+      "normalized": "tree -> int"
+    },
+    {
+      "chunk": 5,
+      "name": "outcome",
+      "type": "int -> outcome",
+      "normalized": "int -> outcome"
+    },
+    {
+      "chunk": 6,
+      "name": "game",
+      "type": "tree",
+      "normalized": "tree"
+    },
+    {
+      "chunk": 7,
+      "name": "best",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 8,
+      "name": "result",
+      "type": "outcome",
+      "normalized": "outcome"
+    },
+    {
+      "chunk": 9,
+      "name": "show",
+      "type": "outcome -> string",
+      "normalized": "outcome -> string"
+    },
+    {
+      "chunk": 10,
+      "name": "text",
+      "type": "string",
+      "normalized": "string"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype player = Maxie | Minnie"
+      ]
+    },
+    {
+      "offset": 108,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype outcome = Draw | Winner of player"
+      ]
+    },
+    {
+      "offset": 152,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype tree = Choice of player * tree list | Done of int"
+      ]
+    },
+    {
+      "offset": 212,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 263,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 425,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 512,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 612,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 635,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 662,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 766,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "a",
+      "type": "Nat.t",
+      "normalized": "Nat.t"
+    },
+    {
+      "chunk": 4,
+      "name": "b",
+      "type": "Nat.t",
+      "normalized": "Nat.t"
+    },
+    {
+      "chunk": 5,
+      "name": "c",
+      "type": "TNat.t",
+      "normalized": "TNat.t"
+    },
+    {
+      "chunk": 6,
+      "name": "d",
+      "type": "TNat.t",
+      "normalized": "TNat.t"
+    },
+    {
+      "chunk": 7,
+      "name": "pair",
+      "type": "Nat.t * TNat.t",
+      "normalized": "Nat.t * TNat.t"
+    },
+    {
+      "chunk": 8,
+      "name": "listOfT",
+      "type": "Nat.t list",
+      "normalized": "Nat.t list"
+    },
+    {
+      "chunk": 9,
+      "name": "double",
+      "type": "Nat.t -> Nat.t",
+      "normalized": "Nat.t -> Nat.t"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature NUM = sig\n  type t\n  val fromInt : int -> t\n  val add : t * t -> t\n  val toInt : t -> int\nend"
+      ]
+    },
+    {
+      "offset": 193,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Nat : NUM"
+      ]
+    },
+    {
+      "offset": 327,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure TNat : NUM"
+      ]
+    },
+    {
+      "offset": 461,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 484,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 508,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 532,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 557,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 576,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 622,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

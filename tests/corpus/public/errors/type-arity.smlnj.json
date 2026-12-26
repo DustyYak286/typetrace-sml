@@ -1,0 +1,64 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 10,
+      "endLine": 3,
+      "endColumn": 14,
+      "headline": "type constructor list given 0 arguments, wants 1",
+      "text": "type constructor list given 0 arguments, wants 1"
+    },
+    {
+      "chunk": 1,
+      "severity": "error",
+      "line": 5,
+      "column": 23,
+      "endLine": 5,
+      "endColumn": 29,
+      "headline": "type constructor Assembly.option given 2 arguments, wants 1",
+      "text": "type constructor Assembly.option given 2 arguments, wants 1"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 30,
+      "endLine": 8,
+      "endColumn": 34,
+      "headline": "type constructor pair given 1 arguments, wants 2",
+      "text": "type constructor pair given 1 arguments, wants 2"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 108,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 157,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype ('a,'b) pair = Pair of 'a * 'b"
+      ]
+    },
+    {
+      "offset": 199,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

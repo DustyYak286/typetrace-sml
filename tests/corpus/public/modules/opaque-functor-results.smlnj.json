@@ -1,0 +1,96 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "one",
+      "type": "IntTable.t",
+      "normalized": "IntTable.t"
+    },
+    {
+      "chunk": 4,
+      "name": "leaked",
+      "type": "int list",
+      "normalized": "int list"
+    },
+    {
+      "chunk": 7,
+      "name": "two",
+      "type": "C.t",
+      "normalized": "C.t"
+    },
+    {
+      "chunk": 8,
+      "name": "n",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature TABLE = sig\n  type key\n  type t\n  val empty : t\n  val insert : key * t -> t\nend"
+      ]
+    },
+    {
+      "offset": 566,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor MkTable(K: sig\n  type t\nend) : sig\n  type key = K.t\n  type t\n  val empty : t\n  val insert : key * t -> t\nend"
+      ]
+    },
+    {
+      "offset": 730,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure IntTable : TABLE?"
+      ]
+    },
+    {
+      "offset": 786,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 833,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 922,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Counter(X: sig end) : sig\n  type t\n  val start : t\n  val next : t -> t\nend"
+      ]
+    },
+    {
+      "offset": 1068,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure C : sig\n  type t = int\n  val start : t\n  val next : t -> t\nend"
+      ]
+    },
+    {
+      "offset": 1104,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 1139,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

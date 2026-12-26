@@ -1,0 +1,79 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 3,
+      "name": "oneFixed",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 17,
+      "column": 5,
+      "endLine": 17,
+      "endColumn": 39,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: Counter.t * Counter.t\n  operand:         Counter.t * 'Z[INT]\n  in expression: Counter.inc Counter.zero + 1"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 17,
+      "column": 36,
+      "endLine": 17,
+      "endColumn": 36,
+      "headline": "overloaded variable not defined at type",
+      "text": "overloaded variable not defined at type\n  symbol: +\n  type: Counter.t"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 20,
+      "column": 5,
+      "endLine": 20,
+      "endColumn": 24,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: Counter.t\n  operand:         'Z[INT]\n  in expression: Counter.inc 5"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature COUNTER = sig\n  type t\n  val zero : t\n  val inc : t -> t\n  val value : t -> int\nend"
+      ]
+    },
+    {
+      "offset": 191,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Counter : COUNTER"
+      ]
+    },
+    {
+      "offset": 302,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 354,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 415,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

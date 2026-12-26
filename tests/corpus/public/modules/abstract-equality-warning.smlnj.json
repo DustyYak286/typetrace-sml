@@ -1,0 +1,71 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "sameTime",
+      "type": "Time.time -> bool",
+      "normalized": "Time.time -> bool"
+    },
+    {
+      "chunk": 2,
+      "name": "sameDate",
+      "type": "Date.date -> bool",
+      "normalized": "Date.date -> bool"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "warning",
+      "line": 2,
+      "column": 70,
+      "endLine": 2,
+      "endColumn": 70,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 1,
+      "severity": "warning",
+      "line": 3,
+      "column": 34,
+      "endLine": 3,
+      "endColumn": 34,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    },
+    {
+      "chunk": 2,
+      "severity": "warning",
+      "line": 4,
+      "column": 34,
+      "endLine": 4,
+      "endColumn": 34,
+      "headline": "calling polyEqual",
+      "text": "calling polyEqual"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "functor Equal(X: sig\n  eqtype t\nend) : sig\n  val same : X.t -> bool\nend"
+      ]
+    },
+    {
+      "offset": 158,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 196,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

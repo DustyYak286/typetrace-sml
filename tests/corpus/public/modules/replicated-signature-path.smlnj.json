@@ -1,0 +1,23 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature Container = sig\n  eqtype item\n  structure Nested : sig\n                       datatype copy = datatype item\n                     end\nend"
+      ]
+    },
+    {
+      "offset": 196,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature Defined = sig\n  datatype item = Item\n  structure Nested : sig\n                       datatype copy = datatype item\n                     end\nend"
+      ]
+    }
+  ]
+}

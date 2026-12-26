@@ -1,0 +1,137 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "i1",
+      "type": "'a -> 'a",
+      "normalized": "'a -> 'a"
+    },
+    {
+      "chunk": 3,
+      "name": "i2",
+      "type": "int * int",
+      "normalized": "int * int"
+    },
+    {
+      "chunk": 7,
+      "name": "b1",
+      "type": "int Box.box",
+      "normalized": "int Box.box"
+    },
+    {
+      "chunk": 8,
+      "name": "b2",
+      "type": "string Box.box",
+      "normalized": "string Box.box"
+    },
+    {
+      "chunk": 10,
+      "name": "b3",
+      "type": "int Box2.box",
+      "normalized": "int Box2.box"
+    },
+    {
+      "chunk": 11,
+      "name": "b4",
+      "type": "int Box2.box",
+      "normalized": "int Box2.box"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 7,
+      "column": 1,
+      "endLine": 7,
+      "endColumn": 74,
+      "headline": "value type in structure does not match signature spec",
+      "text": "value type in structure does not match signature spec\n    name: id\n  spec:   'a -> 'a\n  actual: int -> int"
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature ID = sig\n  val id : 'a -> 'a\n  val pair : 'a -> 'a * 'a\nend"
+      ]
+    },
+    {
+      "offset": 154,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Id : ID"
+      ]
+    },
+    {
+      "offset": 219,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 235,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 255,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 342,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature MAPPER = sig\n  type 'a box\n  val box : 'a -> 'a box\n  val map : ('a -> 'b) -> 'a box -> 'b box\nend"
+      ]
+    },
+    {
+      "offset": 446,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Box : MAPPER"
+      ]
+    },
+    {
+      "offset": 548,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 594,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 628,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Box2 : MAPPER"
+      ]
+    },
+    {
+      "offset": 723,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 744,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

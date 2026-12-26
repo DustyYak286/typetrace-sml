@@ -1,0 +1,185 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "f2",
+      "type": "int -> int",
+      "normalized": "int -> int"
+    },
+    {
+      "chunk": 5,
+      "name": "k2",
+      "type": "'a option -> 'a -> 'a",
+      "normalized": "'a option -> 'a -> 'a"
+    },
+    {
+      "chunk": 9,
+      "name": "w2",
+      "type": "word",
+      "normalized": "word"
+    },
+    {
+      "chunk": 11,
+      "name": "m2",
+      "type": "int -> string",
+      "normalized": "int -> string"
+    }
+  ],
+  "messages": [
+    {
+      "chunk": 0,
+      "severity": "error",
+      "line": 3,
+      "column": 9,
+      "endLine": 3,
+      "endColumn": 30,
+      "headline": "types of rules do not agree [overload - bad instantiation]",
+      "text": "types of rules do not agree [overload - bad instantiation]\n  earlier rule(s): 'Z[INT] -> 'Y[INT]\n  this rule: bool -> 'X[INT]\n  in rule: true => 1"
+    },
+    {
+      "chunk": 2,
+      "severity": "error",
+      "line": 6,
+      "column": 5,
+      "endLine": 6,
+      "endColumn": 29,
+      "headline": "types of rules do not agree [overload - bad instantiation]",
+      "text": "types of rules do not agree [overload - bad instantiation]\n  earlier rule(s): 'Z[INT] * 'Y -> 'Y\n  this rule: bool * 'X -> 'X\n  in rule: (true,y) => y"
+    },
+    {
+      "chunk": 3,
+      "severity": "error",
+      "line": 8,
+      "column": 5,
+      "endLine": 8,
+      "endColumn": 33,
+      "headline": "types of rules do not agree [overload - bad instantiation]",
+      "text": "types of rules do not agree [overload - bad instantiation]\n  earlier rule(s): 'Z[INT] * 'Y[INT] -> 'Y[INT]\n  this rule: bool * 'X -> 'X\n  in rule: (true,y) => y"
+    },
+    {
+      "chunk": 4,
+      "severity": "error",
+      "line": 10,
+      "column": 5,
+      "endLine": 10,
+      "endColumn": 33,
+      "headline": "types of rules do not agree [overload - bad instantiation]",
+      "text": "types of rules do not agree [overload - bad instantiation]\n  earlier rule(s): 'Z option * 'Y -> 'Z\n  this rule: 'X[INT] * 'W -> 'W\n  in rule: (0,y) => y"
+    },
+    {
+      "chunk": 6,
+      "severity": "error",
+      "line": 13,
+      "column": 5,
+      "endLine": 13,
+      "endColumn": 30,
+      "headline": "parameter or result constraints of clauses do not agree [tycon mismatch]",
+      "text": "parameter or result constraints of clauses do not agree [tycon mismatch]\n  this clause:      'Z option -> 'Y\n  previous clauses:      'X list -> 'Y\n  in declaration: l = (fn nil => 0  | SOME x => 1)"
+    },
+    {
+      "chunk": 7,
+      "severity": "error",
+      "line": 15,
+      "column": 5,
+      "endLine": 15,
+      "endColumn": 27,
+      "headline": "pattern and expression in val dec do not agree [tycon mismatch]",
+      "text": "pattern and expression in val dec do not agree [tycon mismatch]\n  pattern:    int list\n  expression:    bool list\n  in declaration: ys : int list = true :: nil"
+    },
+    {
+      "chunk": 8,
+      "severity": "error",
+      "line": 17,
+      "column": 5,
+      "endLine": 17,
+      "endColumn": 20,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: 'Z[WORD] * 'Z[WORD]\n  operand:         'Z[WORD] * real\n  in expression: 0w1 div 2.0"
+    },
+    {
+      "chunk": 10,
+      "severity": "error",
+      "line": 20,
+      "column": 11,
+      "endLine": 20,
+      "endColumn": 28,
+      "headline": "operator and operand do not agree [overload - bad instantiation]",
+      "text": "operator and operand do not agree [overload - bad instantiation]\n  operator domain: string * string\n  operand:         'Z[INT] * string\n  in expression: 1 - x ^ \"a\""
+    }
+  ],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 134,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 163,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 205,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 251,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 297,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 336,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 379,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 419,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 452,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 474,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 515,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 1,
+      "name": "delay",
+      "type": "(unit -> 'a) -> 'a susp ref",
+      "normalized": "(unit -> 'a) -> 'a susp ref"
+    },
+    {
+      "chunk": 2,
+      "name": "force",
+      "type": "'a susp ref -> 'a",
+      "normalized": "'a susp ref -> 'a"
+    },
+    {
+      "chunk": 3,
+      "name": "calls",
+      "type": "int ref",
+      "normalized": "int ref"
+    },
+    {
+      "chunk": 4,
+      "name": "s",
+      "type": "int susp ref",
+      "normalized": "int susp ref"
+    },
+    {
+      "chunk": 5,
+      "name": "v1",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 6,
+      "name": "v2",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 7,
+      "name": "count",
+      "type": "int",
+      "normalized": "int"
+    },
+    {
+      "chunk": 9,
+      "name": "lfrom",
+      "type": "int -> int lazyList",
+      "normalized": "int -> int lazyList"
+    },
+    {
+      "chunk": 10,
+      "name": "ltake",
+      "type": "'a lazyList * int -> 'a list",
+      "normalized": "'a lazyList * int -> 'a list"
+    },
+    {
+      "chunk": 11,
+      "name": "firstThree",
+      "type": "int list",
+      "normalized": "int list"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a susp = Forced of 'a | Susp of unit -> 'a"
+      ]
+    },
+    {
+      "offset": 125,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 153,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 254,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 273,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 328,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 346,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 364,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 384,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "datatype 'a lazyList = LCons of 'a * 'a lazyList susp ref | LNil"
+      ]
+    },
+    {
+      "offset": 450,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 507,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 619,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}

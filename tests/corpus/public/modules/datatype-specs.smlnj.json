@@ -1,0 +1,100 @@
+{
+  "smlnjVersion": "110.99.3",
+  "bindings": [
+    {
+      "chunk": 2,
+      "name": "a1",
+      "type": "real",
+      "normalized": "real"
+    },
+    {
+      "chunk": 3,
+      "name": "sq",
+      "type": "Shape.shape",
+      "normalized": "Shape.shape"
+    },
+    {
+      "chunk": 4,
+      "name": "isCircle",
+      "type": "Shape.shape -> bool",
+      "normalized": "Shape.shape -> bool"
+    },
+    {
+      "chunk": 7,
+      "name": "t",
+      "type": "string Tree.tree",
+      "normalized": "string Tree.tree"
+    },
+    {
+      "chunk": 8,
+      "name": "n",
+      "type": "int",
+      "normalized": "int"
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "offset": 0,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature SHAPE = sig\n  datatype shape = Circle of real | Rect of real * real\n  val area : shape -> real\nend"
+      ]
+    },
+    {
+      "offset": 171,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Shape : SHAPE"
+      ]
+    },
+    {
+      "offset": 337,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 378,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 410,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 471,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "signature TREE = sig\n  datatype 'a tree = Leaf | Node of 'a tree * 'a * 'a tree\n  val size : 'a tree -> int\n  exception Empty\nend"
+      ]
+    },
+    {
+      "offset": 603,
+      "ok": true,
+      "failure": null,
+      "declarations": [
+        "structure Tree : TREE"
+      ]
+    },
+    {
+      "offset": 787,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    },
+    {
+      "offset": 835,
+      "ok": true,
+      "failure": null,
+      "declarations": []
+    }
+  ]
+}
